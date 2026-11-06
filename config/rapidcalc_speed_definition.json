@@ -1,0 +1,92 @@
+{
+  "label": "Speed, distance and time",
+  "result_label": "Calculated result",
+  "hint": "Choose the missing quantity and provide the other two. Use the corresponding unit selector to choose your result unit. Constant or average speed is assumed.",
+  "fields": [
+    {
+      "name": "solve",
+      "label": "What would you like to calculate?",
+      "type": "select",
+      "default": "speed",
+      "options": {
+        "speed": "Speed",
+        "distance": "Distance",
+        "time": "Time"
+      }
+    },
+    {
+      "name": "distance",
+      "label": "Distance",
+      "default": 120,
+      "min": 0,
+      "show_when": {
+        "name": "solve",
+        "values": [
+          "speed",
+          "time"
+        ]
+      }
+    },
+    {
+      "name": "distance_unit",
+      "label": "Distance unit / output unit",
+      "type": "select",
+      "default": "km",
+      "options": {
+        "km": "Kilometres (km)",
+        "m": "Metres (m)",
+        "mi": "Miles (mi)",
+        "ft": "Feet (ft)"
+      }
+    },
+    {
+      "name": "time",
+      "label": "Duration",
+      "default": 2,
+      "min": 0,
+      "show_when": {
+        "name": "solve",
+        "values": [
+          "speed",
+          "distance"
+        ]
+      }
+    },
+    {
+      "name": "time_unit",
+      "label": "Time unit / output unit",
+      "type": "select",
+      "default": "h",
+      "options": {
+        "h": "Hours",
+        "min": "Minutes",
+        "s": "Seconds"
+      }
+    },
+    {
+      "name": "speed",
+      "label": "Speed",
+      "default": 60,
+      "min": 0,
+      "show_when": {
+        "name": "solve",
+        "values": [
+          "distance",
+          "time"
+        ]
+      }
+    },
+    {
+      "name": "speed_unit",
+      "label": "Speed unit / output unit",
+      "type": "select",
+      "default": "km/h",
+      "options": {
+        "km/h": "Kilometres per hour (km/h)",
+        "m/s": "Metres per second (m/s)",
+        "mph": "Miles per hour (mph)",
+        "ft/s": "Feet per second (ft/s)"
+      }
+    }
+  ]
+}

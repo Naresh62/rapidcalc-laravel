@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {calculate} from './engines/speed-distance-time.js';
+const base={solve:'speed',distance:120,distance_unit:'km',time:2,time_unit:'h',speed:60,speed_unit:'km/h'};
+let count=0;function check(fn){fn();count++;}
+check(()=>assert.equal(calculate(base).value,'60 km/h'));
+check(()=>assert.equal(calculate({...base,distance:100,distance_unit:'m',time:10,time_unit:'s',speed_unit:'m/s'}).value,'10 m/s'));
+check(()=>assert.equal(calculate({...base,distance:120,distance_unit:'mi',speed_unit:'mph'}).value,'60 mph'));
+check(()=>assert.equal(calculate({...base,solve:'distance'}).value,'120 km'));
+check(()=>assert.equal(calculate({...base,solve:'distance',speed_unit:'mph',distance_unit:'mi'}).value,'120 mi'));
+check(()=>assert.equal(calculate({...base,solve:'distance',speed:10,speed_unit:'m/s',time:30,time_unit:'s',distance_unit:'m'}).value,'300 m'));
+check(()=>assert.equal(calculate({...base,solve:'time'}).value,'2 h'));
+check(()=>assert.equal(calculate({...base,solve:'time',time_unit:'min'}).value,'120 min'));
+check(()=>assert.equal(calculate({...base,solve:'time',distance:100,distance_unit:'ft',speed:10,speed_unit:'ft/s',time_unit:'s'}).value,'10 s'));
+check(()=>assert.equal(calculate({...base,distance:0}).value,'0 km/h'));
+check(()=>assert.equal(calculate({...base,solve:'distance',speed:0}).value,'0 km'));
+check(()=>assert.equal(calculate({...base,solve:'distance',time:0}).value,'0 km'));
+check(()=>assert.equal(calculate({...base,solve:'time',distance:0}).value,'0 h'));
+check(()=>assert.throws(()=>calculate({...base,time:0}),/greater than zero/));
+check(()=>assert.throws(()=>calculate({...base,solve:'time',speed:0}),/greater than zero/));
+check(()=>assert.throws(()=>calculate({...base,distance:-1}),/non-negative/));
+check(()=>assert.throws(()=>calculate({...base,distance:Infinity}),/finite/));
+check(()=>assert.throws(()=>calculate({...base,distance_unit:'unknown'}),/supported unit/));
+check(()=>assert.throws(()=>calculate({...base,speed_unit:'__proto__'}),/supported unit/));
+check(()=>assert.throws(()=>calculate({...base,solve:'distance',speed:Number.MAX_VALUE,time:Number.MAX_VALUE}),/too large/));
+check(()=>assert.throws(()=>calculate({...base,solve:'unknown'}),/Choose/));
+check(()=>assert.equal(calculate({...base,distance:1,time:3}).value,'0.333333333333 km/h'));
+console.log(`Speed-distance-time: ${count} scenarios passed.`);

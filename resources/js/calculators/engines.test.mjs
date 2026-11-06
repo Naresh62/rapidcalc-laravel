@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import {calculate as ratio} from './engines/ratio.js';
+import {calculate as percent} from './engines/percentage.js';
+import {calculate as time} from './engines/time.js';
+let count=0;function check(fn){fn();count++;}
+check(()=>assert.equal(ratio({a:12,b:18,multiplier:2}).value,'2 : 3'));
+check(()=>assert.equal(ratio({a:1.5,b:2.25,multiplier:2}).value,'2 : 3'));
+check(()=>assert.equal(ratio({a:0,b:5,multiplier:2}).value,'0 : 1'));
+check(()=>assert.throws(()=>ratio({a:0,b:0,multiplier:2})));
+check(()=>assert.throws(()=>ratio({a:1,b:2,multiplier:0})));
+check(()=>assert.equal(percent({percentage:20,base:250}).value,'50'));
+check(()=>assert.equal(percent({percentage:0,base:250}).value,'0'));
+check(()=>assert.equal(percent({percentage:12.5,base:80}).value,'10'));
+check(()=>assert.equal(percent({percentage:-10,base:250}).value,'-25'));
+check(()=>assert.throws(()=>percent({percentage:Infinity,base:2})));
+check(()=>assert.throws(()=>percent({percentage:1e300,base:1e300})));
+check(()=>assert.equal(time({a:90,b:45,operation:'add'}).value,'2h 15m 0s'));
+check(()=>assert.equal(time({a:30,b:90,operation:'subtract'}).value,'-1h 0m 0s'));
+check(()=>assert.equal(time({a:90,b:2,operation:'multiply'}).value,'3h 0m 0s'));
+check(()=>assert.equal(time({a:90,b:2,operation:'divide'}).value,'0h 45m 0s'));
+check(()=>assert.equal(time({a:0,b:0,operation:'add'}).value,'0h 0m 0s'));
+check(()=>assert.equal(time({a:0.5,b:0.25,operation:'add'}).value,'0h 0m 45s'));
+check(()=>assert.equal(time({a:0.001,b:1,operation:'multiply'}).value,'0h 0m 0s'));
+check(()=>assert.throws(()=>time({a:1,b:0,operation:'divide'})));
+check(()=>assert.throws(()=>time({a:-1,b:2,operation:'add'})));
+check(()=>assert.throws(()=>time({a:1,b:2,operation:'eval'})));
+check(()=>assert.throws(()=>time({a:Number.MAX_VALUE,b:2,operation:'multiply'})));
+console.log(`Shared engines: ${count} scenarios passed.`);

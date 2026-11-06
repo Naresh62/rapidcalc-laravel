@@ -1,0 +1,210 @@
+{
+  "grade": {
+    "label": "Weighted grade and final-exam target",
+    "result_label": "Grade result",
+    "hint": "Scores are percentages from 0 to 100. Coursework weights are normalized. In final-exam mode, coursework weights describe only the non-final portion of the course.",
+    "fields": [
+      {
+        "name": "mode",
+        "label": "Calculation mode",
+        "default": "average",
+        "type": "select",
+        "options": {
+          "average": "Weighted coursework average",
+          "final": "Required final-exam score"
+        }
+      },
+      {
+        "name": "courses",
+        "label": "Coursework scores & weights",
+        "type": "repeatable",
+        "max_rows": 20,
+        "default": [
+          {
+            "score": 80,
+            "weight": 30
+          },
+          {
+            "score": 90,
+            "weight": 30
+          },
+          {
+            "score": 85,
+            "weight": 40
+          }
+        ],
+        "columns": [
+          {
+            "name": "score",
+            "label": "Score (%)",
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "weight",
+            "label": "Relative weight",
+            "min": 0,
+            "max": 1000000
+          }
+        ],
+        "hint": "Use 1\u201320 rows. Add percentage scores, not raw points. Weights need not total 100."
+      },
+      {
+        "name": "target",
+        "label": "Target overall grade (%)",
+        "default": 90,
+        "min": 0,
+        "max": 100,
+        "show_when": {
+          "name": "mode",
+          "values": [
+            "final"
+          ]
+        }
+      },
+      {
+        "name": "final_weight",
+        "label": "Final exam share of entire course (%)",
+        "default": 30,
+        "min": 1e-06,
+        "max": 99.999999,
+        "show_when": {
+          "name": "mode",
+          "values": [
+            "final"
+          ]
+        }
+      }
+    ]
+  },
+  "slope": {
+    "label": "Slope, line equation and inclination",
+    "result_label": "Slope",
+    "hint": "Enter two distinct points. Coordinates must be between \u22121 trillion and 1 trillion. Vertical slopes are undefined.",
+    "fields": [
+      {
+        "name": "x1",
+        "label": "First point: x\u2081",
+        "default": 1
+      },
+      {
+        "name": "y1",
+        "label": "First point: y\u2081",
+        "default": 2
+      },
+      {
+        "name": "x2",
+        "label": "Second point: x\u2082",
+        "default": 3
+      },
+      {
+        "name": "y2",
+        "label": "Second point: y\u2082",
+        "default": 6
+      }
+    ]
+  },
+  "volume": {
+    "label": "Solid volume: box, cube, cylinder, cone, sphere",
+    "result_label": "Volume",
+    "hint": "Use the same selected unit for every length. Enter radius, not diameter. Dimensions must be positive.",
+    "fields": [
+      {
+        "name": "shape",
+        "label": "Solid shape",
+        "default": "box",
+        "type": "select",
+        "options": {
+          "box": "Rectangular box",
+          "cube": "Cube",
+          "cylinder": "Cylinder",
+          "cone": "Cone",
+          "sphere": "Sphere"
+        }
+      },
+      {
+        "name": "unit",
+        "label": "Unit for all input lengths",
+        "default": "cm",
+        "type": "select",
+        "options": {
+          "mm": "Millimetres",
+          "cm": "Centimetres",
+          "m": "Metres",
+          "in": "Inches",
+          "ft": "Feet",
+          "yd": "Yards"
+        }
+      },
+      {
+        "name": "length",
+        "label": "Length",
+        "default": 2,
+        "min": 0,
+        "max": 1000000000.0,
+        "show_when": {
+          "name": "shape",
+          "values": [
+            "box"
+          ]
+        }
+      },
+      {
+        "name": "width",
+        "label": "Width",
+        "default": 3,
+        "min": 0,
+        "max": 1000000000.0,
+        "show_when": {
+          "name": "shape",
+          "values": [
+            "box"
+          ]
+        }
+      },
+      {
+        "name": "height",
+        "label": "Perpendicular height",
+        "default": 4,
+        "min": 0,
+        "max": 1000000000.0,
+        "show_when": {
+          "name": "shape",
+          "values": [
+            "box",
+            "cylinder",
+            "cone"
+          ]
+        }
+      },
+      {
+        "name": "side",
+        "label": "Side length",
+        "default": 3,
+        "min": 0,
+        "max": 1000000000.0,
+        "show_when": {
+          "name": "shape",
+          "values": [
+            "cube"
+          ]
+        }
+      },
+      {
+        "name": "radius",
+        "label": "Radius (half the diameter)",
+        "default": 2,
+        "min": 0,
+        "max": 1000000000.0,
+        "show_when": {
+          "name": "shape",
+          "values": [
+            "cylinder",
+            "cone",
+            "sphere"
+          ]
+        }
+      }
+    ]
+  }
+}

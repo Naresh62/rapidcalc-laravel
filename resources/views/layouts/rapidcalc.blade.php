@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4f46e5">
+  <title>{{ $seoTitle ?? 'Free Online Calculators for Everyday Decisions | RapidCalc' }}</title>
+  <meta name="description" content="{{ $seoDescription ?? 'Free easy-to-use calculators for math, finance and everyday decisions. Accurate formulas and step-by-step examples.' }}">
+  <link rel="canonical" href="{{ $canonicalUrl ?? $calculator['public_url'] ?? url(request()->path()) }}">
+  <link rel="icon" href="{{ asset('assets/brand/favicon.ico') }}" sizes="any">
+  <link rel="apple-touch-icon" href="{{ asset('assets/brand/rapidcalc-icon.png') }}">
+  @include('layouts.rapidcalc-style')
+  {{-- This is private staging until production migration; do not index it. --}}
+  <meta name="robots" content="{{ config('rapidcalc_admin.indexable') && !request()->is('admin*') ? 'index,follow' : 'noindex,nofollow' }}">
+  @stack('structured-data')
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="{{ route('rapidcalc.home') }}" class="brand" aria-label="RapidCalc homepage">
+        <img src="{{ asset('assets/brand/rapidcalc-logo.png') }}" alt="RapidCalc" width="175" height="58">
+      </a>
+      <nav aria-label="Main navigation" class="navigation">
+        <a href="{{ route('rapidcalc.home') }}">Home</a>
+        <a href="{{ route('rapidcalc.home') }}#calculators">All calculators</a>
+        <a href="{{ route('rapidcalc.guides.index') }}">Guides</a>
+      </nav>
+    </div>
+  </header>
+  <main>@yield('content')</main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© {{ date('Y') }} RapidCalc</span><span>{{ config('rapidcalc_admin.indexable') ? 'Free online calculators' : 'Staging preview' }}</span></div></footer>
+</body>
+</html>

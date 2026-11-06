@@ -1,0 +1,2 @@
+<?php $relatedGuides=\App\Models\RapidCalcGuide::where('related_calculator_id',$calculator['id'])->where('published',true)->latest('published_at')->limit(3)->get(); ?>
+@if($relatedGuides->isNotEmpty())<aside class="seo-guide"><h2>Related guides</h2><ul>@foreach($relatedGuides as $relatedGuide)<li><a href="{{ $relatedGuide->publicUrl() }}">{{ $relatedGuide->title }}</a></li>@endforeach</ul></aside>@endif
