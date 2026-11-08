@@ -26,6 +26,9 @@
 <!-- RapidCalc Age V7 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-age.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-age.css')) }}">
 <!-- /RapidCalc Age V7 -->
+<!-- RapidCalc headings V7.1 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-headings.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-headings.css')) }}">
+<!-- /RapidCalc headings V7.1 -->
 </head>
 <body>
   <header class="site-header">
