@@ -1,5 +1,5 @@
 // Developer-approved modules only; no executable formulas or remote script URLs from admin data.
-const loaders={ratio:()=>import('./engines/ratio.js'),percentage:()=>import('./engines/percentage.js'),time:()=>import('./engines/time.js'),'speed-distance-time':()=>import('./engines/speed-distance-time.js'),grade:()=>import('./engines/grade.js'),slope:()=>import('./engines/slope.js'),volume:()=>import('./engines/volume.js')};
+const loaders={age:()=>import('./engines/age.js'),ratio:()=>import('./engines/ratio.js'),percentage:()=>import('./engines/percentage.js'),time:()=>import('./engines/time.js'),'speed-distance-time':()=>import('./engines/speed-distance-time.js'),grade:()=>import('./engines/grade.js'),slope:()=>import('./engines/slope.js'),volume:()=>import('./engines/volume.js')};
 const root=document.getElementById('calculator-tool');
 if(root){
  const form=document.getElementById('calculator-inputs'),value=document.getElementById('calc-result'),rows=document.getElementById('calc-breakdown'),error=document.getElementById('calc-error'),status=document.getElementById('calc-status');
@@ -21,18 +21,23 @@ if(root){
  for(const group of repeaters){resetGroup(group);group.querySelector('[data-add-row]').addEventListener('click',()=>{const row=addRow(group);refresh();row?.querySelector('input')?.focus();});group.addEventListener('click',event=>{const button=event.target.closest('[data-remove-row]');if(button&&rowCount(group)>1){button.closest('[data-repeat-row]').remove();updateButtons(group);refresh();}});}
  form.noValidate=true;form.addEventListener('submit',event=>{event.preventDefault();refresh();const invalid=form.querySelector('[aria-invalid="true"]');if(invalid)invalid.focus();else document.querySelector('.result-panel')?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
  const reset=form.querySelector('[type=reset]');const calculate=document.createElement('button');calculate.type='submit';calculate.className='subtle-button';calculate.textContent='Calculate';if(reset)reset.before(calculate);else form.append(calculate);
+ // Date defaults come from the visitor's local calendar, never UTC today.
+ const now=new Date(),localToday=`${String(now.getFullYear()).padStart(4,'0')}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+ for(const field of form.querySelectorAll('input[data-default-today]')){field.value=localToday;field.defaultValue=localToday;}
  const load=loaders[root.dataset.engine];
  if(!load)status.textContent='Calculator unavailable.';
  else load().then(engine=>{
   function update(){
    for(const group of form.querySelectorAll('[data-when-name]')){const control=form.elements.namedItem(group.dataset.whenName);const second=group.dataset.secondName?form.elements.namedItem(group.dataset.secondName):null;const visible=control&&group.dataset.whenValues.split(',').includes(control.value)&&(!group.dataset.secondName||(second&&group.dataset.secondValues.split(',').includes(second.value)));group.hidden=!visible;for(const field of group.querySelectorAll('input,select'))field.disabled=!visible;}
    if(root.dataset.engine==='ratio'){const missing=form.elements.namedItem('mode')?.value==='missing';const unknown=form.elements.namedItem('unknown')?.value;for(const name of ['a','b','d','e']){const field=form.elements.namedItem(name);if(field){const group=field.closest('.calculator-field');if(!group.hidden){field.disabled=missing&&name===unknown;field.placeholder=field.disabled?'Calculated automatically':'';field.setAttribute('aria-label',field.disabled?'Missing value — calculated automatically':(group.querySelector('label')?.textContent||name));}}}}
+   if(root.dataset.engine==='age'&&!form.elements.namedItem('birth_date')?.value){value.textContent='—';rows.replaceChildren();status.textContent='Enter your date of birth to calculate your age.';error.hidden=true;error.textContent='';return;}
    try{
     for(const field of form.querySelectorAll('input'))field.removeAttribute('aria-invalid');
     const inputs={};
     for(const field of form.querySelectorAll('input[name],select[name]')){
      if(field.disabled||field.closest('[data-repeatable]'))continue;
      if(field.tagName==='SELECT')inputs[field.name]=field.value;
+     else if(field.type==='date'){if(!field.value||!field.validity.valid){field.setAttribute('aria-invalid','true');throw Error('Enter a complete valid '+(form.querySelector('label[for="'+field.id+'"]')?.textContent.trim()||'date')+'.');}inputs[field.name]=field.value;}
      else{if(field.value.trim()===''){if(!field.required)continue;field.setAttribute('aria-invalid','true');throw Error('Enter '+(form.querySelector('label[for="'+field.id+'"]')?.textContent.trim()||field.name)+'.');}if(!field.validity.valid){field.setAttribute('aria-invalid','true');throw Error(field.validationMessage||'Check this input.');}inputs[field.name]=Number(field.value);}
     }
     for(const group of repeaters){inputs[group.dataset.name]=[...group.querySelector('[data-rows]').children].map(row=>{const item={};for(const field of row.querySelectorAll('input[data-column]')){if(field.value.trim()==='')throw Error('Complete each coursework score and weight, or remove the unused row.');item[field.dataset.column]=Number(field.value);}return item;});}

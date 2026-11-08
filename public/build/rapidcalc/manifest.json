@@ -13,11 +13,12 @@
     "isEntry": true
   },
   "resources/js/calculators/calculator-ui.js": {
-    "file": "assets/calculator-ui-Bn7jg-t_.js",
+    "file": "assets/calculator-ui-C92gdQzt.js",
     "name": "calculator-ui",
     "src": "resources/js/calculators/calculator-ui.js",
     "isEntry": true,
     "dynamicImports": [
+      "resources/js/calculators/engines/age.js",
       "resources/js/calculators/engines/ratio.js",
       "resources/js/calculators/engines/percentage.js",
       "resources/js/calculators/engines/time.js",
@@ -26,6 +27,12 @@
       "resources/js/calculators/engines/slope.js",
       "resources/js/calculators/engines/volume.js"
     ]
+  },
+  "resources/js/calculators/engines/age.js": {
+    "file": "assets/age-D9klnKDP.js",
+    "name": "age",
+    "src": "resources/js/calculators/engines/age.js",
+    "isDynamicEntry": true
   },
   "resources/js/calculators/engines/grade.js": {
     "file": "assets/grade-j5xvl7Da.js",

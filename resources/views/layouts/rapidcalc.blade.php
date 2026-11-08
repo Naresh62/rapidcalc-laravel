@@ -23,6 +23,9 @@
 <!-- RapidCalc compact forms V6.1 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-compact.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-compact.css')) }}">
 <!-- /RapidCalc compact forms V6.1 -->
+<!-- RapidCalc Age V7 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-age.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-age.css')) }}">
+<!-- /RapidCalc Age V7 -->
 </head>
 <body>
   <header class="site-header">
