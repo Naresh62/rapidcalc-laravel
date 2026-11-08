@@ -19,18 +19,21 @@ if(root){
  }
  function resetGroup(group){group.querySelector('[data-rows]').replaceChildren();for(const seed of JSON.parse(group.dataset.defaults))addRow(group,seed);updateButtons(group);}
  for(const group of repeaters){resetGroup(group);group.querySelector('[data-add-row]').addEventListener('click',()=>{const row=addRow(group);refresh();row?.querySelector('input')?.focus();});group.addEventListener('click',event=>{const button=event.target.closest('[data-remove-row]');if(button&&rowCount(group)>1){button.closest('[data-repeat-row]').remove();updateButtons(group);refresh();}});}
- form.addEventListener('submit',event=>event.preventDefault());
+ form.noValidate=true;form.addEventListener('submit',event=>{event.preventDefault();refresh();const invalid=form.querySelector('[aria-invalid="true"]');if(invalid)invalid.focus();else document.querySelector('.result-panel')?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+ const reset=form.querySelector('[type=reset]');const calculate=document.createElement('button');calculate.type='submit';calculate.className='subtle-button';calculate.textContent='Calculate';if(reset)reset.before(calculate);else form.append(calculate);
  const load=loaders[root.dataset.engine];
  if(!load)status.textContent='Calculator unavailable.';
  else load().then(engine=>{
   function update(){
-   for(const group of form.querySelectorAll('[data-when-name]')){const control=form.elements.namedItem(group.dataset.whenName);const visible=control&&group.dataset.whenValues.split(',').includes(control.value);group.hidden=!visible;for(const field of group.querySelectorAll('input,select'))field.disabled=!visible;}
+   for(const group of form.querySelectorAll('[data-when-name]')){const control=form.elements.namedItem(group.dataset.whenName);const second=group.dataset.secondName?form.elements.namedItem(group.dataset.secondName):null;const visible=control&&group.dataset.whenValues.split(',').includes(control.value)&&(!group.dataset.secondName||(second&&group.dataset.secondValues.split(',').includes(second.value)));group.hidden=!visible;for(const field of group.querySelectorAll('input,select'))field.disabled=!visible;}
+   if(root.dataset.engine==='ratio'){const missing=form.elements.namedItem('mode')?.value==='missing';const unknown=form.elements.namedItem('unknown')?.value;for(const name of ['a','b','d','e']){const field=form.elements.namedItem(name);if(field){const group=field.closest('.calculator-field');if(!group.hidden){field.disabled=missing&&name===unknown;field.placeholder=field.disabled?'Calculated automatically':'';field.setAttribute('aria-label',field.disabled?'Missing value — calculated automatically':(group.querySelector('label')?.textContent||name));}}}}
    try{
+    for(const field of form.querySelectorAll('input'))field.removeAttribute('aria-invalid');
     const inputs={};
     for(const field of form.querySelectorAll('input[name],select[name]')){
      if(field.disabled||field.closest('[data-repeatable]'))continue;
      if(field.tagName==='SELECT')inputs[field.name]=field.value;
-     else{if(field.value.trim()==='')throw Error('Complete every visible input.');inputs[field.name]=Number(field.value);}
+     else{if(field.value.trim()===''){if(!field.required)continue;field.setAttribute('aria-invalid','true');throw Error('Enter '+(form.querySelector('label[for="'+field.id+'"]')?.textContent.trim()||field.name)+'.');}if(!field.validity.valid){field.setAttribute('aria-invalid','true');throw Error(field.validationMessage||'Check this input.');}inputs[field.name]=Number(field.value);}
     }
     for(const group of repeaters){inputs[group.dataset.name]=[...group.querySelector('[data-rows]').children].map(row=>{const item={};for(const field of row.querySelectorAll('input[data-column]')){if(field.value.trim()==='')throw Error('Complete each coursework score and weight, or remove the unused row.');item[field.dataset.column]=Number(field.value);}return item;});}
     const result=engine.calculate(inputs);value.textContent=result.value;rows.replaceChildren();
@@ -38,6 +41,6 @@ if(root){
     error.hidden=true;error.textContent='';status.textContent='';
    }catch(e){value.textContent='—';rows.replaceChildren();status.textContent='Check your inputs.';error.textContent=e.message;error.hidden=false;}
   }
-  refresh=update;form.addEventListener('input',update);form.addEventListener('change',update);form.addEventListener('reset',()=>setTimeout(()=>{for(const group of repeaters)resetGroup(group);update();},0));update();
- }).catch(()=>{status.textContent='Calculator assets could not load. Refresh or rebuild production assets.';});
+  refresh=update;let timer;form.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(update,180);});form.addEventListener('change',()=>{clearTimeout(timer);update();});form.addEventListener('reset',()=>setTimeout(()=>{for(const group of repeaters)resetGroup(group);update();},0));update();
+ }).catch(()=>{status.textContent='This calculator could not load. Refresh the page to try again.';});
 }

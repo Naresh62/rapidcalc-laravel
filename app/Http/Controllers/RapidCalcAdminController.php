@@ -24,7 +24,7 @@ class RapidCalcAdminController extends Controller {
   $data=$request->validate([
    'title'=>'required|string|max:200','description'=>'required|string|max:1000',
    'seo_title'=>'required|string|max:255','seo_description'=>'required|string|max:500',
-   'slug'=>['required','string','max:160','regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/','unique:rapidcalc_pages,slug'],
+   'slug'=>['required','string','max:160','regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/','unique:rapidcalc_pages,slug',\Illuminate\Validation\Rule::notIn(\App\Support\RapidCalcUrl::reserved())],
    'category'=>['required',\Illuminate\Validation\Rule::in(['utility','math','finance','health'])],
    'engine'=>['required',\Illuminate\Validation\Rule::in(array_keys(\App\Support\RapidCalcRegistry::all()))],
    'published'=>'sometimes|boolean','sections'=>'required|array|min:1|max:15',

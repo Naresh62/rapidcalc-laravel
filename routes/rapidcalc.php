@@ -28,23 +28,4 @@ Route::get('/sitemap.xml',function () {
 
 require __DIR__.'/rapidcalc-guides.php';
 
-Route::get('/{category}/{slug}',function(string $category,string $slug) {
- $path='/'.$category.'/'.$slug.'/';
- $query=RapidCalcPage::where('published',true);
- if($slug==='ratio-calculator' && in_array($category,['math','utility'],true)) {
-  $page=$query->where('slug','ratio-calculator')->firstOrFail();
- } else {
-  $page=$query->where(function($q)use($path,$category,$slug){
-   $q->where('public_path',$path)->orWhere(function($fallback)use($category,$slug){
-    $fallback->whereNull('public_path')->where('category',$category)->where('slug',$slug);
-   });
-  })->firstOrFail();
- }
- $data=\App\Support\RapidCalcRegistry::viewData($page);
- $canonicalPath=parse_url($data['calculator']['public_url'],PHP_URL_PATH);
- if(rtrim($path,'/')!==rtrim($canonicalPath,'/')) {
-  $suffix=request()->getQueryString();
-  return redirect($data['calculator']['public_url'].($suffix?'?'.$suffix:''),301);
- }
- return view('calculators.show',$data);
-})->where(['category'=>'[a-z-]+','slug'=>'[a-z0-9-]+'])->name('rapidcalc.calculator');
+require __DIR__.'/rapidcalc-root-urls.php';

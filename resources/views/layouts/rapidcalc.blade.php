@@ -13,6 +13,16 @@
   {{-- This is private staging until production migration; do not index it. --}}
   <meta name="robots" content="{{ config('rapidcalc_admin.indexable') && !request()->is('admin*') ? 'index,follow' : 'noindex,nofollow' }}">
   @stack('structured-data')
+<!-- RapidCalc experience V5 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-experience.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-experience.css')) }}">
+<script defer src="{{ asset('assets/js/rapidcalc-experience.js') }}?v={{ filemtime(public_path('assets/js/rapidcalc-experience.js')) }}"></script>
+<!-- /RapidCalc experience V5 -->
+<!-- RapidCalc existing calculators V6 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-existing-v6.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-existing-v6.css')) }}">
+<!-- /RapidCalc existing calculators V6 -->
+<!-- RapidCalc compact forms V6.1 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-compact.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-compact.css')) }}">
+<!-- /RapidCalc compact forms V6.1 -->
 </head>
 <body>
   <header class="site-header">

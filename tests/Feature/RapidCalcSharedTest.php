@@ -10,8 +10,8 @@ class RapidCalcSharedTest extends TestCase {
  private function data(): array {return ['slug'=>'test-percentage','category'=>'utility','engine'=>'percentage','title'=>'Percentage tool','description'=>'Calculate a portion.','seo_title'=>'Percentage tool','seo_description'=>'Find a percentage.','sections'=>[['heading'=>'Formula','body'=>'P / 100 * N']],'published'=>1];}
  public function test_admin_can_create_and_render_a_shared_page(): void {
   $this->actingAs($this->admin())->post('/admin/pages',$this->data())->assertRedirect();
-  $this->assertDatabaseHas('rapidcalc_pages',['slug'=>'test-percentage','engine'=>'percentage','public_path'=>'/utility/test-percentage/']);
-  $this->get('/utility/test-percentage/')->assertOk()->assertSee('data-engine="percentage"',false)->assertSee('calc-percentage',false);
+  $this->assertDatabaseHas('rapidcalc_pages',['slug'=>'test-percentage','engine'=>'percentage','public_path'=>'/test-percentage/']);
+  $this->get('/test-percentage/')->assertOk()->assertSee('data-engine="percentage"',false)->assertSee('calc-percentage',false);
  }
  public function test_unknown_engine_and_unsafe_slug_are_rejected(): void {
   $data=$this->data();$data['engine']='https://bad.invalid/engine.js';$data['slug']='../../admin';
@@ -26,9 +26,9 @@ class RapidCalcSharedTest extends TestCase {
   $this->artisan('rapidcalc:install-shared')->assertExitCode(0);
   $this->artisan('rapidcalc:install-shared')->assertExitCode(0);
   $this->assertDatabaseCount('rapidcalc_pages',2);
-  $this->get('/utility/time-calculator/')->assertNotFound();
+  $this->get('/time-calculator/')->assertNotFound();
   $page=RapidCalcPage::where('slug','time-calculator')->first();$page->update(['published'=>true]);
-  $this->get('/utility/time-calculator/')->assertOk()->assertSee('data-engine="time"',false);
+  $this->get('/time-calculator/')->assertOk()->assertSee('data-engine="time"',false);
  }
  public function test_engine_change_requires_draft_then_separate_publish(): void {
   $this->actingAs($this->admin())->post('/admin/pages',$this->data());

@@ -1,0 +1,1 @@
+var e=e=>{if(!Number.isFinite(e)||Math.abs(e)>2**53-1)throw Error(`Result is outside the supported numeric range.`);return String(Number(e.toPrecision(12)))};function t(e,t,n=-0xe8d4a51000,r=0xe8d4a51000){if(!Number.isFinite(e)||e<n||e>r)throw Error(`${t} must be between ${n} and ${r}.`);return e}export{e as n,t};

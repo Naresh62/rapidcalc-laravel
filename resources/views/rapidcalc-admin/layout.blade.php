@@ -6,6 +6,10 @@
  <title>RapidCalc Administration</title>
  <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-admin.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-admin.css')) }}">
  <script defer src="{{ asset('assets/js/rapidcalc-admin.js') }}?v={{ filemtime(public_path('assets/js/rapidcalc-admin.js')) }}"></script>
+<!-- RapidCalc experience V5 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-experience.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-experience.css')) }}">
+<script defer src="{{ asset('assets/js/rapidcalc-experience.js') }}?v={{ filemtime(public_path('assets/js/rapidcalc-experience.js')) }}"></script>
+<!-- /RapidCalc experience V5 -->
 </head>
 <?php $isAdmin = auth()->check() && (bool) auth()->user()->getRawOriginal('is_rapidcalc_admin'); ?>
 <body class="{{ $isAdmin ? 'admin-authenticated' : 'admin-guest' }}">

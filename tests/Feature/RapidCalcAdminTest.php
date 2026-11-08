@@ -25,8 +25,8 @@ class RapidCalcAdminTest extends TestCase {
  }
  public function test_drafts_disappear_and_admin_preview_is_private(): void {
   $page=$this->page(); $page->update(['published'=>false]);
-  $this->get('/utility/ratio-calculator/')->assertNotFound();
-  $this->get('/')->assertOk()->assertDontSee('/utility/ratio-calculator/');
+  $this->get('/ratio-calculator/')->assertNotFound();
+  $this->get('/')->assertOk()->assertDontSee('/ratio-calculator/');
   $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true])->save();
   $this->actingAs($admin)->get('/admin/pages/'.$page->id.'/preview')->assertOk()->assertHeader('X-Robots-Tag','noindex, nofollow');
  }
@@ -36,32 +36,31 @@ class RapidCalcAdminTest extends TestCase {
    'seo_description'=>'A ratio tool','sections'=>[['heading'=>'Method','body'=>'<script>alert(1)</script>']],
    'published'=>1,'updated_at'=>$page->getRawOriginal('updated_at')];
   $this->actingAs($admin)->put('/admin/pages/'.$page->id,$data)->assertRedirect();
-  $this->get('/utility/ratio-calculator/')->assertOk()->assertSee('&lt;script&gt;alert(1)&lt;/script&gt;',false)->assertDontSee('<script>alert(1)</script>',false);
+  $this->get('/ratio-calculator/')->assertOk()->assertSee('&lt;script&gt;alert(1)&lt;/script&gt;',false)->assertDontSee('<script>alert(1)</script>',false);
   $this->put('/admin/pages/'.$page->id,$data)->assertSessionHasErrors('conflict');
  }
  public function test_sitemap_only_exposes_published_pages_when_indexing_is_enabled(): void {
   $page=$this->page();
   $this->get('/sitemap.xml')->assertNotFound();
   config(['rapidcalc_admin.indexable'=>true]);
-  $this->get('/sitemap.xml')->assertOk()->assertSee('/utility/ratio-calculator/',false);
+  $this->get('/sitemap.xml')->assertOk()->assertSee('/ratio-calculator/',false);
   $page->update(['published'=>false]);
-  $this->get('/sitemap.xml')->assertOk()->assertDontSee('/utility/ratio-calculator/',false);
+  $this->get('/sitemap.xml')->assertOk()->assertDontSee('/ratio-calculator/',false);
  }
 
  public function test_legacy_ratio_urls_redirect_and_keep_query_parameters(): void {
   $this->page();
-  $this->get('/math/ratio-calculator?source=test')->assertStatus(301)
-   ->assertRedirect(rtrim(url('/utility/ratio-calculator'),'/').'/?source=test');
-  $this->get('/utility/ratio-calculator')->assertOk();
-  $this->get('/utility/ratio-calculator/')->assertOk()
-   ->assertSee('rc-guide-layout',false)->assertSee('guide-section-0',false);
+  foreach (['/math/ratio-calculator','/utility/ratio-calculator/'] as $old) {
+   $this->get($old.'?source=test')->assertStatus(301)->assertRedirect(\App\Support\RapidCalcUrl::for('math','ratio-calculator').'?source=test');
+  }
+  $this->get('/ratio-calculator/')->assertOk()->assertSee('rc-guide-layout',false)->assertSee('guide-section-0',false);
   $this->get('/finance/ratio-calculator/')->assertNotFound();
  }
  public function test_public_links_and_preview_use_the_preserved_canonical_url(): void {
   $page=$this->page();
-  $this->get('/')->assertOk()->assertSee(url('/utility/ratio-calculator/'),false);
+  $this->get('/')->assertOk()->assertSee(url('/ratio-calculator/'),false);
   $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true])->save();
   $this->actingAs($admin)->get('/admin/pages/'.$page->id.'/preview')->assertOk()
-   ->assertSee('<link rel="canonical" href="'.rtrim(url('/utility/ratio-calculator'),'/').'/">',false);
+   ->assertSee('<link rel="canonical" href="'.rtrim(url('/ratio-calculator'),'/').'/">',false);
  }
 }

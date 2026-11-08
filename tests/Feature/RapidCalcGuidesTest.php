@@ -49,6 +49,6 @@ class RapidCalcGuidesTest extends TestCase {
   $this->get('/guides/'.$guide->slug.'/')->assertOk()->assertDontSee('Open calculator');
   $calculator->update(['published'=>true]);
   $this->get('/guides/'.$guide->slug.'/')->assertOk()->assertSee('Open calculator');
-  $this->get('/utility/time-calculator/')->assertOk()->assertSee($guide->title);
+  $this->get('/time-calculator/')->assertOk()->assertSee($guide->title);
  }
 }

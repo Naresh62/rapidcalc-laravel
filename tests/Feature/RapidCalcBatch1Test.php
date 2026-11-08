@@ -23,16 +23,16 @@ class RapidCalcBatch1Test extends TestCase {
    $page=RapidCalcPage::where('engine',$engine)->firstOrFail();
    $preview=$this->get('/admin/pages/'.$page->id.'/preview')->assertOk()->assertHeader('X-Robots-Tag','noindex, nofollow')->assertSee('data-engine="'.$engine.'"',false);
    if($engine==='grade')$preview->assertSee('data-repeatable',false);
-   $this->get('/utility/'.$page->slug.'/')->assertNotFound();$page->update(['published'=>true]);
-   $this->get('/utility/'.$page->slug.'/')->assertOk()->assertSee('data-engine="'.$engine.'"',false);
+   $this->get('/'.$page->slug.'/')->assertNotFound();$page->update(['published'=>true]);
+   $this->get('/'.$page->slug.'/')->assertOk()->assertSee('data-engine="'.$engine.'"',false);
   }
  }
  public function test_published_pair_links_both_directions_and_sitemap(): void {
   $this->artisan('rapidcalc:install-batch1')->assertExitCode(0);
   $page=RapidCalcPage::where('slug','grade-calculator')->firstOrFail();$guide=RapidCalcGuide::where('related_calculator_id',$page->id)->firstOrFail();
   $page->update(['published'=>true]);$guide->update(['published'=>true,'published_at'=>now()]);
-  $this->get('/utility/grade-calculator/')->assertOk()->assertSee($guide->title);
+  $this->get('/grade-calculator/')->assertOk()->assertSee($guide->title);
   $this->get('/guides/'.$guide->slug.'/')->assertOk()->assertSee('Open calculator');
-  config(['rapidcalc_admin.indexable'=>true]);$this->get('/sitemap.xml')->assertOk()->assertSee('/utility/grade-calculator/',false)->assertSee($guide->publicUrl(),false);
+  config(['rapidcalc_admin.indexable'=>true]);$this->get('/sitemap.xml')->assertOk()->assertSee('/grade-calculator/',false)->assertSee($guide->publicUrl(),false);
  }
 }
