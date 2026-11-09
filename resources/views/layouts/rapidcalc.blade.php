@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- RapidCalc preferences boot V14 -->
+<script src="{{ asset('assets/js/preferences/bootstrap.js') }}?v=14"></script>
+<!-- /RapidCalc preferences boot V14 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4f46e5">
@@ -44,6 +47,28 @@
 <script type="module" src="{{ asset('assets/js/visuals/area-visual.js') }}?v={{ filemtime(public_path('assets/js/visuals/area-visual.js')) }}"></script>
 @endif
 <!-- /RapidCalc Area V10 -->
+<!-- RapidCalc Perimeter V11 -->
+@if(isset($calculator) && ($calculator['engine'] ?? null) === 'perimeter')
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-perimeter.css') }}?v={{ (is_file(public_path('assets/css/rapidcalc-perimeter.css')) ? filemtime(public_path('assets/css/rapidcalc-perimeter.css')) : '11') }}">
+<script type="module" src="{{ asset('assets/js/visuals/perimeter-visual.js') }}?v={{ (is_file(public_path('assets/js/visuals/perimeter-visual.js')) ? filemtime(public_path('assets/js/visuals/perimeter-visual.js')) : '11') }}"></script>
+@endif
+<!-- /RapidCalc Perimeter V11 -->
+<!-- RapidCalc Pythagorean V12 -->
+@if(isset($calculator) && ($calculator['engine'] ?? null) === 'pythagorean')
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-pythagorean.css') }}?v={{ (is_file(public_path('assets/css/rapidcalc-pythagorean.css')) ? filemtime(public_path('assets/css/rapidcalc-pythagorean.css')) : '12') }}">
+<script type="module" src="{{ asset('assets/js/visuals/pythagorean-visual.js') }}?v={{ (is_file(public_path('assets/js/visuals/pythagorean-visual.js')) ? filemtime(public_path('assets/js/visuals/pythagorean-visual.js')) : '12') }}"></script>
+@endif
+<!-- /RapidCalc Pythagorean V12 -->
+<!-- RapidCalc Compound V13 -->
+@if(isset($calculator) && ($calculator['engine'] ?? null) === 'compound')
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-compound.css') }}?v={{ (is_file(public_path('assets/css/rapidcalc-compound.css')) ? filemtime(public_path('assets/css/rapidcalc-compound.css')) : '13') }}">
+<script type="module" src="{{ asset('assets/js/visuals/compound-visual.js') }}?v={{ (is_file(public_path('assets/js/visuals/compound-visual.js')) ? filemtime(public_path('assets/js/visuals/compound-visual.js')) : '13') }}"></script>
+@endif
+<!-- /RapidCalc Compound V13 -->
+<!-- RapidCalc preferences assets V14 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-preferences.css') }}?v={{ is_file(public_path('assets/css/rapidcalc-preferences.css')) ? filemtime(public_path('assets/css/rapidcalc-preferences.css')) : '14' }}">
+<script type="module" src="{{ asset('assets/js/preferences/preferences.js') }}?v=14"></script>
+<!-- /RapidCalc preferences assets V14 -->
 </head>
 <body>
   <header class="site-header">
@@ -56,6 +81,9 @@
         <a href="{{ route('rapidcalc.home') }}#calculators">All calculators</a>
         <a href="{{ route('rapidcalc.guides.index') }}">Guides</a>
       </nav>
+      <!-- RapidCalc preferences controls V14 -->
+      @include('layouts.rapidcalc-preferences')
+      <!-- /RapidCalc preferences controls V14 -->
     </div>
   </header>
   <main>@yield('content')</main>
