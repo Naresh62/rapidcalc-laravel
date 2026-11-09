@@ -1,5 +1,5 @@
 // Developer-approved modules only; no executable formulas or remote script URLs from admin data.
-const loaders={age:()=>import('./engines/age.js'),ratio:()=>import('./engines/ratio.js'),percentage:()=>import('./engines/percentage.js'),time:()=>import('./engines/time.js'),'speed-distance-time':()=>import('./engines/speed-distance-time.js'),grade:()=>import('./engines/grade.js'),slope:()=>import('./engines/slope.js'),volume:()=>import('./engines/volume.js')};
+const loaders={compound:()=>import('./engines/compound.js'),pythagorean:()=>import('./engines/pythagorean.js'),perimeter:()=>import('./engines/perimeter.js'),area:()=>import('./engines/area.js'),'date-difference':()=>import('./engines/date-difference.js'),age:()=>import('./engines/age.js'),ratio:()=>import('./engines/ratio.js'),percentage:()=>import('./engines/percentage.js'),time:()=>import('./engines/time.js'),'speed-distance-time':()=>import('./engines/speed-distance-time.js'),grade:()=>import('./engines/grade.js'),slope:()=>import('./engines/slope.js'),volume:()=>import('./engines/volume.js')};
 const root=document.getElementById('calculator-tool');
 if(root){
  const form=document.getElementById('calculator-inputs'),value=document.getElementById('calc-result'),rows=document.getElementById('calc-breakdown'),error=document.getElementById('calc-error'),status=document.getElementById('calc-status');
@@ -24,6 +24,16 @@ if(root){
  // Date defaults come from the visitor's local calendar, never UTC today.
  const now=new Date(),localToday=`${String(now.getFullYear()).padStart(4,'0')}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
  for(const field of form.querySelectorAll('input[data-default-today]')){field.value=localToday;field.defaultValue=localToday;}
+ if(root.dataset.engine==='date-difference'){
+  const start=form.elements.namedItem('start_date'),end=form.elements.namedItem('end_date');
+  const shortcuts=document.createElement('div');shortcuts.className='date-shortcuts';shortcuts.setAttribute('role','group');shortcuts.setAttribute('aria-label','Date shortcuts');
+  const notice=document.createElement('span');notice.className='date-action-status';notice.setAttribute('role','status');
+  const localDate=()=>{const d=new Date();return `${String(d.getFullYear()).padStart(4,'0')}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
+  const actions=[['Start: Today','Set start date to today',()=>{start.value=localDate();return 'Start date set to today.';}],['End: Today','Set end date to today',()=>{end.value=localDate();return 'End date set to today.';}],['Swap dates','Swap start and end dates',()=>{const old=start.value;start.value=end.value;end.value=old;return 'Start and end dates swapped.';}]];
+  for(const [text,label,act] of actions){const button=document.createElement('button');button.type='button';button.className='subtle-button';button.textContent=text;button.setAttribute('aria-label',label);button.addEventListener('click',()=>{notice.textContent=act();refresh();});shortcuts.append(button);}
+  shortcuts.append(notice);const hint=form.querySelector(':scope > .field-note');if(hint)hint.before(shortcuts);else form.append(shortcuts);
+  form.addEventListener('reset',()=>{notice.textContent='';});
+ }
  const load=loaders[root.dataset.engine];
  if(!load)status.textContent='Calculator unavailable.';
  else load().then(engine=>{

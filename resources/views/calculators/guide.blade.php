@@ -18,8 +18,12 @@
       <h2>{{ $section['heading'] }}</h2>
       @foreach($blocks as $block)
         <?php $lines = preg_split('/\R/u', $block); ?>
-        @if($kind === 'faq' && count($lines) > 1 && str_ends_with(trim($lines[0]), '?'))
-          <details class="rc-faq"><summary>{{ array_shift($lines) }}</summary><div><p>{{ implode("\n", $lines) }}</p></div></details>
+        <?php /* RapidCalc FAQ V12.1: keep content escaped; accept question + answer on one or multiple lines. */
+          $faqMatch=[];
+          $hasFaqAnswer=$kind === 'faq' && preg_match('/^(.{1,500}?\?)[\s]+(\S.*)$/us', trim($block), $faqMatch) === 1;
+        ?>
+        @if($hasFaqAnswer)
+          <details class="rc-faq"><summary>{{ trim($faqMatch[1]) }}</summary><div><p>{{ trim($faqMatch[2]) }}</p></div></details>
         @elseif($kind === 'steps' && count($lines) > 0 && count(array_filter($lines, fn ($line) => preg_match('/^\d+[.)]\s+/', trim($line)))) === count($lines))
           <ol class="rc-steps">@foreach($lines as $line)<li>{{ preg_replace('/^\d+[.)]\s+/', '', trim($line)) }}</li>@endforeach</ol>
         @else

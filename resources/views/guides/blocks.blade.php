@@ -2,7 +2,9 @@
 @foreach($blocks as $block)
  <?php
  $lines=preg_split('/\R/u',$block);
- $isQuestion=$sectionKind==='faq'&&count($lines)>1&&str_ends_with(trim($lines[0]),'?');
+ /* RapidCalc FAQ V12.1 */
+ $faqMatch=[];
+ $isQuestion=$sectionKind==='faq'&&preg_match('/^(.{1,500}?\?)[\s]+(\S.*)$/us',trim($block),$faqMatch)===1;
  $isDefinitionList=count($lines)>=2;
  foreach($lines as $line){if(!preg_match('/^([^:]{1,70}):\s*(.+)$/u',trim($line)))$isDefinitionList=false;}
  $isFormula=count($lines)===1&&str_contains($block,'=')&&mb_strlen($block)<220;
@@ -10,8 +12,7 @@
  foreach($lines as $line){if(!preg_match('/^\d+[.)]\s+/u',trim($line)))$isNumbered=false;}
  ?>
  @if($isQuestion)
- <?php $question=array_shift($lines); ?>
- <details class="article-faq"><summary>{{ $question }}</summary><div><p>{{ implode("\n",$lines) }}</p></div></details>
+ <details class="article-faq"><summary>{{ trim($faqMatch[1]) }}</summary><div><p>{{ trim($faqMatch[2]) }}</p></div></details>
  @elseif($isDefinitionList)
  <dl class="article-values">@foreach($lines as $line)<?php [$label,$value]=explode(':',$line,2); ?><div><dt>{{ trim($label) }}</dt><dd>{{ trim($value) }}</dd></div>@endforeach</dl>
  @elseif($isFormula)
