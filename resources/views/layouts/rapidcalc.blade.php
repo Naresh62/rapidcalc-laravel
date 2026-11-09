@@ -29,6 +29,21 @@
 <!-- RapidCalc headings V7.1 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-headings.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-headings.css')) }}">
 <!-- /RapidCalc headings V7.1 -->
+<!-- RapidCalc Date Difference V8 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-date-difference.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-date-difference.css')) }}">
+<!-- /RapidCalc Date Difference V8 -->
+<!-- RapidCalc Volume Visual V9 -->
+@if(isset($calculator) && ($calculator['engine'] ?? null) === 'volume')
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-volume-visual.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-volume-visual.css')) }}">
+<script type="module" src="{{ asset('assets/js/visuals/volume-visual.js') }}?v={{ filemtime(public_path('assets/js/visuals/volume-visual.js')) }}"></script>
+@endif
+<!-- /RapidCalc Volume Visual V9 -->
+<!-- RapidCalc Area V10 -->
+@if(isset($calculator) && ($calculator['engine'] ?? null) === 'area')
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-area.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-area.css')) }}">
+<script type="module" src="{{ asset('assets/js/visuals/area-visual.js') }}?v={{ filemtime(public_path('assets/js/visuals/area-visual.js')) }}"></script>
+@endif
+<!-- /RapidCalc Area V10 -->
 </head>
 <body>
   <header class="site-header">
