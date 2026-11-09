@@ -69,6 +69,10 @@
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-preferences.css') }}?v={{ is_file(public_path('assets/css/rapidcalc-preferences.css')) ? filemtime(public_path('assets/css/rapidcalc-preferences.css')) : '14' }}">
 <script type="module" src="{{ asset('assets/js/preferences/preferences.js') }}?v=14"></script>
 <!-- /RapidCalc preferences assets V14 -->
+<!-- RapidCalc mobile menu V14.1 -->
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-mobile-menu.css') }}?v=141">
+<script type="module" src="{{ asset('assets/js/preferences/mobile-menu.js') }}?v=141"></script>
+<!-- /RapidCalc mobile menu V14.1 -->
 </head>
 <body>
   <header class="site-header">
