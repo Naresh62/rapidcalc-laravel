@@ -27,7 +27,7 @@ class RapidCalcSetup extends Command {
    $user = new User;
    $user->forceFill(['name'=>'RapidCalc Admin','email'=>$email,'password'=>Hash::make($password)])->save();
   }
-  DB::table('users')->where('id',$user->id)->update(['is_rapidcalc_admin'=>true]);
+  DB::table('users')->where('id',$user->id)->update(['is_rapidcalc_admin'=>true,'admin_role'=>'owner','admin_must_change_password'=>false]);
   $this->info('Ready. Open /admin/login. Existing content has not been overwritten.');
   return self::SUCCESS;
  }

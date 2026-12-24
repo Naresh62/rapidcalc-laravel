@@ -6,7 +6,7 @@ use App\Models\RapidCalcGuide;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 class RapidCalcGuidesTest extends TestCase {
  use RefreshDatabase;
- private function admin(): User {$u=User::factory()->create();$u->forceFill(['is_rapidcalc_admin'=>true])->save();return $u;}
+ private function admin(): User {$u=User::factory()->create();$u->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();return $u;}
  private function data(): array {return ['slug'=>'how-to-scale-a-recipe','title'=>'How to Scale a Recipe','excerpt'=>'A practical ratio example.','seo_title'=>'Scale a Recipe | RapidCalc','seo_description'=>'Use ratios to scale recipes.','sections'=>[['heading'=>'Worked example','body'=>'<script>alert(1)</script>']],'published'=>0];}
  public function test_guide_admin_is_protected(): void {
   $this->get('/admin/guides')->assertRedirect('/admin/login');

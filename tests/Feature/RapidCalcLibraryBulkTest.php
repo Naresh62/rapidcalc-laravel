@@ -7,7 +7,7 @@ use App\Models\RapidCalcGuide;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 class RapidCalcLibraryBulkTest extends TestCase {
  use RefreshDatabase;
- private function admin(): User {$u=User::factory()->create();$u->forceFill(['is_rapidcalc_admin'=>true])->save();return $u;}
+ private function admin(): User {$u=User::factory()->create();$u->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();return $u;}
  private function page(string $slug='bulk-ratio',bool $published=false): RapidCalcPage {$p=new RapidCalcPage;$p->forceFill(['slug'=>$slug,'category'=>'math','engine'=>'ratio','title'=>ucwords(str_replace('-',' ',$slug)),'description'=>'Simplify a ratio.','seo_title'=>'Ratio tool','seo_description'=>'Calculate a ratio with steps.','sections'=>[['heading'=>'Method','body'=>'Divide by the greatest common divisor.']],'published'=>$published])->save();return $p->fresh();}
  private function payload(array $pages,string $action='publish'): array {return ['ids'=>array_map(fn($p)=>$p->id,$pages),'versions'=>collect($pages)->mapWithKeys(fn($p)=>[$p->id=>$p->getRawOriginal('updated_at')])->all(),'action'=>$action];}
  public function test_bulk_endpoint_is_protected(): void {$p=$this->page();$this->post('/admin/library/pages/bulk',$this->payload([$p]))->assertRedirect('/admin/login');$this->actingAs(User::factory()->create())->post('/admin/library/pages/bulk',$this->payload([$p]))->assertForbidden();$this->assertFalse($p->fresh()->published);}

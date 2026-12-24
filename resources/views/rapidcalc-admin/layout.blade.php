@@ -3,7 +3,7 @@
 <head>
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0e5745">
- <title>RapidCalc Administration</title>
+ <title>CalculatorGrove Administration</title>
  <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-admin.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-admin.css')) }}">
  <script defer src="{{ asset('assets/js/rapidcalc-admin.js') }}?v={{ filemtime(public_path('assets/js/rapidcalc-admin.js')) }}"></script>
 <!-- RapidCalc experience V5 -->
@@ -32,8 +32,9 @@
   <link rel="icon" href="{{ asset('favicon.ico') }}?v=cg143" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/svg+xml" href="{{ asset('assets/brand/calculatorgrove-favicon.svg') }}" sizes="any">
   <link rel="apple-touch-icon" href="{{ asset('assets/brand/calculatorgrove-apple-touch-icon.png') }}" sizes="180x180">
+<link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-team-v154.css') }}?v=154">
 </head>
-<?php $isAdmin = auth()->check() && (bool) auth()->user()->getRawOriginal('is_rapidcalc_admin'); ?>
+<?php $isAdmin = \App\Support\CalculatorGroveAccess::role(auth()->user()) !== null; ?>
 <body class="{{ $isAdmin ? 'admin-authenticated' : 'admin-guest' }}">
 <a class="skip-link" href="#admin-content">Skip to content</a>
 @if($isAdmin)
@@ -41,27 +42,48 @@
  <a class="brand" href="{{ route('rapidcalc.admin.index') }}"><span><img src="{{ asset('assets/brand/calculatorgrove-logo.svg') }}" alt="CalculatorGrove" width="235" height="40" decoding="async" style="display:block;width:175px;max-width:100%;height:auto"><small>ADMIN WORKSPACE</small></span></a>
  <p class="nav-label">WORKSPACE</p>
  <nav class="side-nav">
-<a href="{{ route('rapidcalc.support.index') }}" @if(request()->routeIs('rapidcalc.support.*')) aria-current="page" @endif><span aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v12H9l-5 4V4Z"/><path d="M8 8h8m-8 4h5"/></svg></span> Contact & bug reports</a>
-  <a class="{{ request()->routeIs('rapidcalc.admin.index') ? 'active' : '' }}" href="{{ route('rapidcalc.admin.index') }}" @if(request()->routeIs('rapidcalc.admin.index')) aria-current="page" @endif><span aria-hidden="true">▦</span> Calculator library</a>
-  <a class="{{ request()->routeIs('rapidcalc.admin.create') ? 'active' : '' }}" href="{{ route('rapidcalc.admin.create') }}"><span aria-hidden="true">＋</span> Add calculator</a>
-  <a class="{{ request()->routeIs('rapidcalc.admin.guides.*') ? 'active' : '' }}" href="{{ route('rapidcalc.admin.guides.index') }}"><span aria-hidden="true">¶</span> Guides & tutorials</a>
-  <a href="{{ route('rapidcalc.admin.ads.index') }}"><span aria-hidden="true">▤</span> Ads & placements</a>
-  <a href="{{ route('rapidcalc.home') }}" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> Public website</a>
+ @php $rcCan=fn($ability)=>\App\Support\CalculatorGroveAccess::allows(auth()->user(),$ability); @endphp
+ @if(!(bool)auth()->user()->getRawOriginal('admin_must_change_password'))
+ @if($rcCan('calculators'))
+ <a href="{{ route('rapidcalc.admin.index') }}" @if(request()->routeIs('rapidcalc.admin.index')) aria-current="page" @endif>Calculator library</a>
+ <a href="{{ route('rapidcalc.admin.create') }}" @if(request()->routeIs('rapidcalc.admin.create')) aria-current="page" @endif>Add calculator</a>
+ @endif
+ @if($rcCan('blog'))<a href="{{ route('rapidcalc.admin.blog.index') }}" @if(request()->routeIs('rapidcalc.admin.blog.*')) aria-current="page" @endif>Blog articles</a>@endif
+ @if($rcCan('guides'))<a href="{{ route('rapidcalc.admin.guides.index') }}" @if(request()->routeIs('rapidcalc.admin.guides.*')) aria-current="page" @endif>Guides & tutorials</a>@endif
+ @if($rcCan('ads'))<a href="{{ route('rapidcalc.admin.ads.index') }}">Ads & placements</a>@endif
+ @if($rcCan('support'))<a href="{{ route('rapidcalc.support.index') }}">Contact & bug reports</a>@endif
+ @if($rcCan('users'))<a href="{{ route('rapidcalc.admin.users.index') }}" @if(request()->routeIs('rapidcalc.admin.users.*')) aria-current="page" @endif>Users & roles</a>@endif
+ @if($rcCan('activity'))<a href="{{ route('rapidcalc.admin.activity') }}">Activity log</a>@endif
+ @endif
+ @unless(\App\Support\CalculatorGroveImpersonation::active(request()))
+ <a href="{{ route('rapidcalc.admin.account') }}">My account</a>
+ @endunless
+ <a href="{{ route('rapidcalc.home') }}" target="_blank" rel="noopener">Public website ↗</a>
  </nav>
  <div class="sidebar-note"><span class="live-dot"></span> Shared calculator system<p>Manage content, SEO and approved engines in one place.</p></div>
 </aside>
 <div class="main-shell">
- <header class="topbar"><span class="workspace-name">RapidCalc <span>/ Administration</span></span><div class="account"><span class="account-email">{{ auth()->user()->email }}</span><form method="post" action="{{ route('rapidcalc.admin.logout') }}">@csrf<button class="button button-small" type="submit">Sign out</button></form></div></header>
+ <header class="topbar"><span class="workspace-name">CalculatorGrove <span>/ Administration</span></span><div class="account"><span class="account-email">{{ auth()->user()->email }} · {{ \App\Support\CalculatorGroveAccess::ROLES[\App\Support\CalculatorGroveAccess::role(auth()->user())] }}</span><form method="post" action="{{ route('rapidcalc.admin.logout') }}">@csrf<button class="button button-small" type="submit">Sign out</button></form></div></header>
 @else
 <div class="guest-brand"><a class="brand" href="{{ route('rapidcalc.home') }}"><img src="{{ asset('assets/brand/calculatorgrove-logo.svg') }}" alt="CalculatorGrove" width="235" height="40" decoding="async" style="display:block;width:175px;max-width:100%;height:auto"></a></div>
 <div class="main-shell">
 @endif
 <main id="admin-content" class="content">
+@if($isAdmin && \App\Support\CalculatorGroveImpersonation::active(request()))
+<div class="cg-switch-banner" role="status">
+    <div><strong>Owner session · Logged in as {{ auth()->user()->name }}</strong>
+    <p>Using this team member’s permissions. Changes are attributed to the owner. Session lasts up to 30 minutes.</p></div>
+    <form method="post" action="{{ route('rapidcalc.admin.impersonation.stop') }}">
+        @csrf
+        <button class="button primary" type="submit">Return to Owner</button>
+    </form>
+</div>
+@endif
 @if(session('status'))<div class="alert success" role="status"><strong>Saved successfully</strong><p>{{ session('status') }}</p></div>@endif
 @if($errors->any())<div class="alert error" role="alert"><strong>Please check the following</strong><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
 @yield('content')
 </main>
-<footer class="admin-footer">RapidCalc administration <span>Content and calculator management</span></footer>
+<footer class="admin-footer">CalculatorGrove administration <span>Content and calculator management</span></footer>
 </div>
 <!-- RapidCalc Engine Search V168 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-engine-search.css') }}?v=calculatorgrove-142">

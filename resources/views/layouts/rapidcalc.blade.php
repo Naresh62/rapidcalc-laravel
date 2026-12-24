@@ -40,7 +40,7 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 @php ob_start(); @endphp
   @include('layouts.rapidcalc-style')
   {{-- This is private staging until production migration; do not index it. --}}
-  <meta name="robots" content="{{ config('rapidcalc_admin.indexable') && !request()->is('admin*') ? 'index,follow' : 'noindex,nofollow' }}">
+  <meta name="robots" content="{{ config('rapidcalc_admin.indexable') && empty($forceNoindex) && !request()->is('admin*') ? 'index,follow' : 'noindex,nofollow' }}">
   @stack('structured-data')
 <!-- RapidCalc experience V5 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-experience.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-experience.css')) }}">
@@ -1882,6 +1882,7 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
         <a href="{{ route('rapidcalc.home') }}">Home</a>
         <a href="{{ route('rapidcalc.home') }}#calculators">All calculators</a>
         <a href="{{ route('rapidcalc.guides.index') }}">Guides</a>
+        <a href="{{ route('calculatorgrove.blog.index') }}">Blog</a>
       </nav>
       <!-- RapidCalc preferences controls V14 -->
       @include('layouts.rapidcalc-preferences')

@@ -1,6 +1,7 @@
 <?php
 require __DIR__.'/rapidcalc-ads.php';
 require __DIR__.'/rapidcalc-library.php';
+require __DIR__.'/calculatorgrove-team-blog.php';
 use App\Models\RapidCalcPage;
 use App\Http\Controllers\RapidCalcAdminController;
 use Illuminate\Support\Facades\Route;
@@ -24,7 +25,8 @@ Route::get('/sitemap.xml',function () {
  abort_unless(config('rapidcalc_admin.indexable'),404);
  $pages=RapidCalcPage::where('published',true)->get();
  $guides=\App\Models\RapidCalcGuide::where('published',true)->get();
- return response()->view('rapidcalc-sitemap',compact('pages','guides'))->header('Content-Type','application/xml');
+ $posts=\App\Models\CalculatorGrovePost::where('published',true)->get();
+ return response()->view('rapidcalc-sitemap',compact('pages','guides','posts'))->header('Content-Type','application/xml');
 });
 
 
