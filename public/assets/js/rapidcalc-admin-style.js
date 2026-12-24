@@ -5,7 +5,7 @@ for(const link of document.querySelectorAll('.side-nav a')){
  const url=new URL(link.href,location.href),p=url.pathname;let name='library';
  if(p.includes('/admin/ads'))name='ads';else if(p.includes('/admin/guides'))name='guides';else if(p.includes('/pages/create'))name='add';else if(!p.startsWith('/admin'))name='external';
  const old=link.querySelector(':scope>span[aria-hidden]');if(old)old.replaceWith(svg(name));else if(!link.querySelector('.rc-admin-outline-icon'))link.prepend(svg(name));
- if(p===location.pathname||(p==='/admin/ads'&&location.pathname.startsWith('/admin/ads/'))||(p==='/admin/guides'&&location.pathname.startsWith('/admin/guides/'))){link.classList.add('active');link.setAttribute('aria-current','page');}
+ if(p===location.pathname||(p==='/admin/ads'&&location.pathname.startsWith('/admin/ads/')&&!location.pathname.startsWith('/admin/ads/partnerships'))||(p==='/admin/ads/partnerships'&&location.pathname.startsWith('/admin/ads/partnerships/'))||(p==='/admin/guides'&&location.pathname.startsWith('/admin/guides/'))){link.classList.add('active');link.setAttribute('aria-current','page');}
 }
 for(const mark of document.querySelectorAll('.brand-mark,.tool-symbol'))mark.replaceChildren(svg('calculator'));
 for(const control of document.querySelectorAll('.button')){

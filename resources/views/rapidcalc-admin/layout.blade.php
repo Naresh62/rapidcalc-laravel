@@ -22,7 +22,7 @@
 <script defer src="{{ asset('assets/js/rapidcalc-admin-ads.js') }}?v=162"></script>
 <!-- RapidCalc Admin Style V16.3 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-admin-style.css') }}?v=calculatorgrove-142">
-<script defer src="{{ asset('assets/js/rapidcalc-admin-style.js') }}?v=163"></script>
+<script defer src="{{ asset('assets/js/rapidcalc-admin-style.js') }}?v=166"></script>
 <!-- /RapidCalc Admin Style V16.3 -->
 <!-- RapidCalc Support V174 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-support.css') }}?v=calculatorgrove-142">
@@ -50,7 +50,10 @@
  @endif
  @if($rcCan('blog'))<a href="{{ route('rapidcalc.admin.blog.index') }}" @if(request()->routeIs('rapidcalc.admin.blog.*')) aria-current="page" @endif>Blog articles</a>@endif
  @if($rcCan('guides'))<a href="{{ route('rapidcalc.admin.guides.index') }}" @if(request()->routeIs('rapidcalc.admin.guides.*')) aria-current="page" @endif>Guides & tutorials</a>@endif
- @if($rcCan('ads'))<a href="{{ route('rapidcalc.admin.ads.index') }}">Ads & placements</a>@endif
+ @if($rcCan('ads'))
+ <a href="{{ route('rapidcalc.admin.ads.index') }}">Ads & placements</a>
+ <a href="{{ route('rapidcalc.admin.ads.partnerships.index') }}" @if(request()->routeIs('rapidcalc.admin.ads.partnerships.*')) aria-current="page" @endif>Brand partnerships</a>
+ @endif
  @if($rcCan('support'))<a href="{{ route('rapidcalc.support.index') }}">Contact & bug reports</a>@endif
  @if($rcCan('users'))<a href="{{ route('rapidcalc.admin.users.index') }}" @if(request()->routeIs('rapidcalc.admin.users.*')) aria-current="page" @endif>Users & roles</a>@endif
  @if($rcCan('activity'))<a href="{{ route('rapidcalc.admin.activity') }}">Activity log</a>@endif

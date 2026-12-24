@@ -11,12 +11,25 @@ $rcAssetGuide177 = request()->is('guides', 'guides/*');
 $rcAssetSupport177 = request()->is('contact-us', 'report-a-bug');
 $rcAssetAds177 = false;
 if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\RapidCalcAds::class) && method_exists(\App\Support\RapidCalcAds::class, 'slot')) {
-    $rcPlacements177 = $rcAssetHome177 ? ['home_after'] : ($rcAssetCalculator177 ? ['calculator_after','calculator_content'] : ($rcAssetGuide177 ? ['guide_content'] : []));
+    $rcPlacements177 = $rcAssetHome177 ? ['home_top','home_after'] : ($rcAssetCalculator177 ? ['calculator_after','calculator_content'] : ($rcAssetGuide177 ? ['guide_content'] : (request()->routeIs('calculatorgrove.blog.show') ? ['blog_content'] : (request()->routeIs('rapidcalc.category','rapidcalc.subcategory') ? ['category_content'] : []))));
     foreach ($rcPlacements177 as $rcPlacement177) {
         if (\App\Support\RapidCalcAds::slot($rcPlacement177)) { $rcAssetAds177 = true; break; }
     }
 }
 @endphp
+
+{{-- CalculatorGrove AdSense connection V169 --}}
+@php
+    $cgAdsPublisher169 = \App\Support\RapidCalcAds::headPublisherId();
+    $cgAdsSettings169 = \App\Support\RapidCalcAds::settings();
+    $cgAdsPage169 = $rcAssetHome177 || $rcAssetCalculator177 || request()->routeIs('rapidcalc.category','rapidcalc.subcategory','calculatorgrove.blog.*','rapidcalc.guides.*');
+@endphp
+@if($cgAdsPublisher169)
+<meta name="google-adsense-account" content="{{ $cgAdsPublisher169 }}">
+@if($cgAdsPage169 && config('rapidcalc_admin.indexable') && empty($forceNoindex) && !\App\Support\RapidCalcDemoAds190::enabled() && $cgAdsSettings169?->consent_mode === 'provider_head')
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $cgAdsPublisher169 }}" crossorigin="anonymous"></script>
+@endif
+@endif
 
 <!-- RapidCalc preferences boot V14 -->
 @include('layouts.rapidcalc-theme-boot183')
@@ -271,7 +284,7 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 <!-- RapidCalc Ads V16.2 -->
 {{-- V177 scope: assets/css/rapidcalc-ads.css --}}
 @if($rcAssetAds177)
-<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-ads.css') }}?v=calculatorgrove-142">
+<link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-ads.css') }}?v=166">
 @endif
 {{-- V177 scope: assets/js/rapidcalc-ads.js --}}
 @if($rcAssetAds177)

@@ -16,6 +16,9 @@ $featured=$calculators->get('ratio-calculator') ?? $calculators->first();
 @endpush
 @section('content')
 <div class="home-page">
+<div class="shell cg-home-top-ad">
+@include('components.rapidcalc-ad',['placement'=>'home_top'])
+</div>
 <section class="home-hero"><div class="shell home-hero-inner home-live-hero"><div class="home-live-intro"><span class="home-kicker">FREE TO USE · NO ACCOUNT NEEDED</span><h1>Everyday numbers. <span>Simply solved.</span></h1><p>Calculate right here, or choose a dedicated tool for your next question.</p></div>
 @include('home.calculator')
 @include('components.rapidcalc-ad',['placement'=>'home_after'])

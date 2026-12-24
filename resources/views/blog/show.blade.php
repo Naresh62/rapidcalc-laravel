@@ -41,6 +41,7 @@ $breadcrumbs=['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemLi
     @if($section['heading']!=='')<h2>{{ $section['heading'] }}</h2>@endif
     {!! $section['html'] !!}
    </section>
+   @if($loop->index===1 && count($editorial['sections'])>=4) @include('components.rapidcalc-ad',['placement'=>'blog_content']) @endif
    @endforeach
    @include('components.cg-editorial-tool',['compact'=>false])
    <nav class="cg-editorial-bottom" aria-label="Article navigation"><a href="{{ route('calculatorgrove.blog.index') }}">← All articles</a><a href="#article-top">Back to top ↑</a></nav>

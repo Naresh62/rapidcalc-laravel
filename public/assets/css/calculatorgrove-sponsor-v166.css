@@ -1,0 +1,17 @@
+.cg-sponsor-v166{margin:24px 0;min-width:0;max-width:100%;clear:both}
+.cg-sponsor-label{color:#536c60;font-size:.78rem;line-height:1.5;margin:0 0 9px;text-align:center;overflow-wrap:anywhere}
+.cg-sponsor-label span{font-weight:500}
+.cg-sponsor-card{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#eaf6f0;color:#173c2d;border:1px solid #c9e4d4;border-radius:14px;padding:18px;min-width:0}
+.cg-sponsor-card strong{font-size:1.12rem;overflow-wrap:anywhere}
+.cg-sponsor-card p{font-size:.92rem;color:#466759;line-height:1.5;margin:4px 0 0;overflow-wrap:anywhere}
+.cg-sponsor-card a{background:#135844;color:#fff;border-radius:9px;padding:10px 14px;text-decoration:none!important;font-weight:600;flex:none;max-width:100%;overflow-wrap:anywhere}
+.cg-sponsor-image{display:block;text-align:center;text-decoration:none}
+.cg-sponsor-image picture{display:block}
+.cg-sponsor-image img{display:block;max-width:100%;height:auto;margin:auto;border-radius:6px}
+.cg-sponsor-mobile{display:none}
+html[data-rc-theme=dark] .cg-sponsor-label{color:#afc9bc}
+html[data-rc-theme=dark] .cg-sponsor-card{color:#e4f6eb;background:#203a30;border-color:#395e4b}
+html[data-rc-theme=dark] .cg-sponsor-card p{color:#b9d1c3}
+html[data-rc-theme=dark] .cg-sponsor-card a{background:#c9e9d3;color:#123e2c}
+@media(max-width:720px){.cg-sponsor-desktop{display:none}.cg-sponsor-mobile{display:block}.cg-sponsor-card{align-items:flex-start;flex-direction:column}.cg-sponsor-v166{margin:20px 0}}
+@media print{.cg-sponsor-v166{display:none!important}}
