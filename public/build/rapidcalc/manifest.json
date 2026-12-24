@@ -3,8 +3,28 @@
     "file": "assets/batch-utils-CO78waO1.js",
     "name": "batch-utils"
   },
+  "_cgfactoryv148-runtime-CCVMJEWw.js": {
+    "file": "assets/cgfactoryv148-runtime-CCVMJEWw.js",
+    "name": "cgfactoryv148-runtime"
+  },
+  "_cgfactoryv149-runtime-CCVMJEWw.js": {
+    "file": "assets/cgfactoryv149-runtime-CCVMJEWw.js",
+    "name": "cgfactoryv149-runtime"
+  },
+  "_cgfactoryv150-runtime-D6KUa-pb.js": {
+    "file": "assets/cgfactoryv150-runtime-D6KUa-pb.js",
+    "name": "cgfactoryv150-runtime"
+  },
+  "_cgfactoryv151-runtime-D6KUa-pb.js": {
+    "file": "assets/cgfactoryv151-runtime-D6KUa-pb.js",
+    "name": "cgfactoryv151-runtime"
+  },
+  "_cgfactoryv152-runtime-D6KUa-pb.js": {
+    "file": "assets/cgfactoryv152-runtime-D6KUa-pb.js",
+    "name": "cgfactoryv152-runtime"
+  },
   "public/assets/css/rapidcalc.css": {
-    "file": "assets/rapidcalc-DVTsczVS.css",
+    "file": "assets/rapidcalc-CYfd9GvG.css",
     "name": "rapidcalc",
     "names": [
       "rapidcalc.css"
@@ -13,12 +33,515 @@
     "isEntry": true
   },
   "resources/js/calculators/calculator-ui.js": {
-    "file": "assets/calculator-ui-BJ5TQbi_.js",
+    "file": "assets/calculator-ui-CzLeGTYS.js",
     "name": "calculator-ui",
     "src": "resources/js/calculators/calculator-ui.js",
     "isEntry": true,
     "dynamicImports": [
-      "resources/js/calculators/engines/compound.js",
+      "resources/js/calculators/engines/rentalcashflow.js",
+      "resources/js/calculators/engines/capratevalue.js",
+      "resources/js/calculators/engines/houseflipprofit.js",
+      "resources/js/calculators/engines/cartradeinequity.js",
+      "resources/js/calculators/engines/vehicleleasebuy.js",
+      "resources/js/calculators/engines/stocksplit.js",
+      "resources/js/calculators/engines/taxequivalentyield.js",
+      "resources/js/calculators/engines/mortgageoffset.js",
+      "resources/js/calculators/engines/tradecreditdiscount.js",
+      "resources/js/calculators/engines/rentsplitroomsize.js",
+      "resources/js/calculators/engines/restaurantfoodcost.js",
+      "resources/js/calculators/engines/hotelrevpar.js",
+      "resources/js/calculators/engines/restauranttables.js",
+      "resources/js/calculators/engines/subscriptionproration.js",
+      "resources/js/calculators/engines/receivableaging.js",
+      "resources/js/calculators/engines/oee.js",
+      "resources/js/calculators/engines/takt.js",
+      "resources/js/calculators/engines/defectppm.js",
+      "resources/js/calculators/engines/aitokencost.js",
+      "resources/js/calculators/engines/cloudstoragecost.js",
+      "resources/js/calculators/engines/websitebandwidth.js",
+      "resources/js/calculators/engines/videowatchtime.js",
+      "resources/js/calculators/engines/rawimagesize.js",
+      "resources/js/calculators/engines/backupstorage.js",
+      "resources/js/calculators/engines/gpa.js",
+      "resources/js/calculators/engines/surveysamplesize.js",
+      "resources/js/calculators/engines/abtestuplift.js",
+      "resources/js/calculators/engines/surveyresponse.js",
+      "resources/js/calculators/engines/scaledrawing.js",
+      "resources/js/calculators/engines/tiresize.js",
+      "resources/js/calculators/engines/wheeloffset.js",
+      "resources/js/calculators/engines/enginedisplacement.js",
+      "resources/js/calculators/engines/vehiclerpm.js",
+      "resources/js/calculators/engines/fencepickets.js",
+      "resources/js/calculators/engines/postholeconcrete.js",
+      "resources/js/calculators/engines/boardbatten.js",
+      "resources/js/calculators/engines/baseballera.js",
+      "resources/js/calculators/engines/baseballwhip.js",
+      "resources/js/calculators/engines/basketballts.js",
+      "resources/js/calculators/engines/cricketrequiredrr.js",
+      "resources/js/calculators/engines/monthlyrecurringrevenue.js",
+      "resources/js/calculators/engines/netrevenueretention.js",
+      "resources/js/calculators/engines/cacpayback.js",
+      "resources/js/calculators/engines/arpu.js",
+      "resources/js/calculators/engines/weightedpipeline.js",
+      "resources/js/calculators/engines/salesquota.js",
+      "resources/js/calculators/engines/landedcost.js",
+      "resources/js/calculators/engines/sellthrough.js",
+      "resources/js/calculators/engines/inventoryshrinkage.js",
+      "resources/js/calculators/engines/eoq.js",
+      "resources/js/calculators/engines/stockcoverage.js",
+      "resources/js/calculators/engines/productreturnrate.js",
+      "resources/js/calculators/engines/manufacturingyield.js",
+      "resources/js/calculators/engines/absenteeismrate.js",
+      "resources/js/calculators/engines/emailengagement.js",
+      "resources/js/calculators/engines/podcastadrevenue.js",
+      "resources/js/calculators/engines/affiliateearnings.js",
+      "resources/js/calculators/engines/socialengagement.js",
+      "resources/js/calculators/engines/advertisingfrequency.js",
+      "resources/js/calculators/engines/moveincost.js",
+      "resources/js/calculators/engines/rentpersquarefoot.js",
+      "resources/js/calculators/engines/discounttax.js",
+      "resources/js/calculators/engines/materialwastecost.js",
+      "resources/js/calculators/engines/tieredelectricitybill.js",
+      "resources/js/calculators/engines/heatpumpcost.js",
+      "resources/js/calculators/engines/applianceenergycomparison.js",
+      "resources/js/calculators/engines/waterbill.js",
+      "resources/js/calculators/engines/roadtripcost.js",
+      "resources/js/calculators/engines/commutecost.js",
+      "resources/js/calculators/engines/travelbudget.js",
+      "resources/js/calculators/engines/luggageallowance.js",
+      "resources/js/calculators/engines/parkingcost.js",
+      "resources/js/calculators/engines/mobileplancost.js",
+      "resources/js/calculators/engines/pixeldensity.js",
+      "resources/js/calculators/engines/imageresize.js",
+      "resources/js/calculators/engines/audiofilesize.js",
+      "resources/js/calculators/engines/timelapsemovie.js",
+      "resources/js/calculators/engines/printfilamentcost.js",
+      "resources/js/calculators/engines/paperweight.js",
+      "resources/js/calculators/engines/rolllength.js",
+      "resources/js/calculators/engines/pondliner.js",
+      "resources/js/calculators/engines/grassseed.js",
+      "resources/js/calculators/engines/lawnmowingtime.js",
+      "resources/js/calculators/engines/roofsurfacearea.js",
+      "resources/js/calculators/engines/trenchbackfill.js",
+      "resources/js/calculators/engines/poolturnovertime.js",
+      "resources/js/calculators/engines/aquariumwaterchange.js",
+      "resources/js/calculators/engines/cartonpacking.js",
+      "resources/js/calculators/engines/airchanges.js",
+      "resources/js/calculators/engines/waterheatingenergy.js",
+      "resources/js/calculators/engines/refinancebreakeven.js",
+      "resources/js/calculators/engines/mortgageclosingcost.js",
+      "resources/js/calculators/engines/propertytax.js",
+      "resources/js/calculators/engines/proratedrent.js",
+      "resources/js/calculators/engines/monthlybudget.js",
+      "resources/js/calculators/engines/realreturn.js",
+      "resources/js/calculators/engines/investmentfeeimpact.js",
+      "resources/js/calculators/engines/averagestockprice.js",
+      "resources/js/calculators/engines/stockprofit.js",
+      "resources/js/calculators/engines/dividendincome.js",
+      "resources/js/calculators/engines/pricetosales.js",
+      "resources/js/calculators/engines/effectiveannualrate.js",
+      "resources/js/calculators/engines/simplecompoundcomparison.js",
+      "resources/js/calculators/engines/loanpaymentbreakdown.js",
+      "resources/js/calculators/engines/debtpayoffprogress.js",
+      "resources/js/calculators/engines/cashrunway.js",
+      "resources/js/calculators/engines/monthlycashflow.js",
+      "resources/js/calculators/engines/ebitdamargin.js",
+      "resources/js/calculators/engines/revenueperemployee.js",
+      "resources/js/calculators/engines/salesgrowth.js",
+      "resources/js/calculators/engines/profitperorder.js",
+      "resources/js/calculators/engines/adsenserevenue.js",
+      "resources/js/calculators/engines/pagerpm.js",
+      "resources/js/calculators/engines/cartabandonment.js",
+      "resources/js/calculators/engines/inventoryfillrate.js",
+      "resources/js/calculators/engines/inventorydays.js",
+      "resources/js/calculators/engines/safetystock.js",
+      "resources/js/calculators/engines/freelancehourlyrate.js",
+      "resources/js/calculators/engines/projectcostestimate.js",
+      "resources/js/calculators/engines/pricepersquarefoot.js",
+      "resources/js/calculators/engines/graveldrivewaycost.js",
+      "resources/js/calculators/engines/drivewaysealcoat.js",
+      "resources/js/calculators/engines/gutterlength.js",
+      "resources/js/calculators/engines/deckstain.js",
+      "resources/js/calculators/engines/cabinethardware.js",
+      "resources/js/calculators/engines/siding.js",
+      "resources/js/calculators/engines/plywoodsheet.js",
+      "resources/js/calculators/engines/landscapefabric.js",
+      "resources/js/calculators/engines/palletlayers.js",
+      "resources/js/calculators/engines/staircarpet.js",
+      "resources/js/calculators/engines/laundrycost.js",
+      "resources/js/calculators/engines/showerwaterusage.js",
+      "resources/js/calculators/engines/solarpayback.js",
+      "resources/js/calculators/engines/solaroutput.js",
+      "resources/js/calculators/engines/batteryruntime.js",
+      "resources/js/calculators/engines/powerbankcharge.js",
+      "resources/js/calculators/engines/internetdatausage.js",
+      "resources/js/calculators/engines/videofilesize.js",
+      "resources/js/calculators/engines/finalgradeneeded.js",
+      "resources/js/calculators/engines/fueltankrange.js",
+      "resources/js/calculators/engines/rentaffordability.js",
+      "resources/js/calculators/engines/homeequity.js",
+      "resources/js/calculators/engines/mortgagepointsbreakeven.js",
+      "resources/js/calculators/engines/mortgageescrow.js",
+      "resources/js/calculators/engines/interestonlypayment.js",
+      "resources/js/calculators/engines/loanoriginationfee.js",
+      "resources/js/calculators/engines/creditutilization.js",
+      "resources/js/calculators/engines/creditcardinterest.js",
+      "resources/js/calculators/engines/rentincrease.js",
+      "resources/js/calculators/engines/grossrentmultiplier.js",
+      "resources/js/calculators/engines/roas.js",
+      "resources/js/calculators/engines/cpm.js",
+      "resources/js/calculators/engines/cpc.js",
+      "resources/js/calculators/engines/ctr.js",
+      "resources/js/calculators/engines/costperlead.js",
+      "resources/js/calculators/engines/customeracquisitioncost.js",
+      "resources/js/calculators/engines/averageordervalue.js",
+      "resources/js/calculators/engines/conversionrate.js",
+      "resources/js/calculators/engines/customerlifetimevalue.js",
+      "resources/js/calculators/engines/customerschurn.js",
+      "resources/js/calculators/engines/employeeturnover.js",
+      "resources/js/calculators/engines/billableutilization.js",
+      "resources/js/calculators/engines/laborcost.js",
+      "resources/js/calculators/engines/reorderpoint.js",
+      "resources/js/calculators/engines/paymentprocessingfee.js",
+      "resources/js/calculators/engines/breakevenroas.js",
+      "resources/js/calculators/engines/wallstudcount.js",
+      "resources/js/calculators/engines/drywallscrew.js",
+      "resources/js/calculators/engines/jointcompound.js",
+      "resources/js/calculators/engines/baseboard.js",
+      "resources/js/calculators/engines/roofshingles.js",
+      "resources/js/calculators/engines/roofunderlayment.js",
+      "resources/js/calculators/engines/deckjoistcount.js",
+      "resources/js/calculators/engines/retainingwallblocks.js",
+      "resources/js/calculators/engines/poolfilltime.js",
+      "resources/js/calculators/engines/pipeflow.js",
+      "resources/js/calculators/engines/sprinklerwateruse.js",
+      "resources/js/calculators/engines/insulationrvalue.js",
+      "resources/js/calculators/engines/curtainfabric.js",
+      "resources/js/calculators/engines/evchargingtime.js",
+      "resources/js/calculators/engines/evcostpermile.js",
+      "resources/js/calculators/engines/fuelcostpermile.js",
+      "resources/js/calculators/engines/annualmileage.js",
+      "resources/js/calculators/engines/vehicleownershipcost.js",
+      "resources/js/calculators/engines/fuelsavings.js",
+      "resources/js/calculators/engines/attendancepercentage.js",
+      "resources/js/calculators/engines/typingspeed.js",
+      "resources/js/calculators/engines/recipescaling.js",
+      "resources/js/calculators/engines/bakingpanconversion.js",
+      "resources/js/calculators/engines/photoprintsize.js",
+      "resources/js/calculators/engines/overtimepay.js",
+      "resources/js/calculators/engines/ptoaccrual.js",
+      "resources/js/calculators/engines/salescommission.js",
+      "resources/js/calculators/engines/evchargingcost.js",
+      "resources/js/calculators/engines/cardepreciation.js",
+      "resources/js/calculators/engines/cdinterest.js",
+      "resources/js/calculators/engines/dimensionalweight.js",
+      "resources/js/calculators/engines/rentalyield.js",
+      "resources/js/calculators/engines/carleasepayment.js",
+      "resources/js/calculators/engines/costperhire.js",
+      "resources/js/calculators/engines/dayssalesoutstanding.js",
+      "resources/js/calculators/engines/bayestheorem.js",
+      "resources/js/calculators/engines/molarconcentrationconvert.js",
+      "resources/js/calculators/engines/rotationalkineticenergy.js",
+      "resources/js/calculators/engines/sandvolume.js",
+      "resources/js/calculators/engines/interestcoverageratio.js",
+      "resources/js/calculators/engines/poissonprobability.js",
+      "resources/js/calculators/engines/momentofinertiaconvert.js",
+      "resources/js/calculators/engines/newtongravitation.js",
+      "resources/js/calculators/engines/plastervolume.js",
+      "resources/js/calculators/engines/cashconversioncycle.js",
+      "resources/js/calculators/engines/binomialprobability.js",
+      "resources/js/calculators/engines/massconcentrationconvert.js",
+      "resources/js/calculators/engines/coulomblaw.js",
+      "resources/js/calculators/engines/rainwatercollection.js",
+      "resources/js/calculators/engines/payablesturnover.js",
+      "resources/js/calculators/engines/geometricseq.js",
+      "resources/js/calculators/engines/pressureconvert.js",
+      "resources/js/calculators/engines/capacitorcharge.js",
+      "resources/js/calculators/engines/pipevolume.js",
+      "resources/js/calculators/engines/interestcoverage.js",
+      "resources/js/calculators/engines/operatingcashflowratio.js",
+      "resources/js/calculators/engines/meanabsdev.js",
+      "resources/js/calculators/engines/angularaccelerationconvert.js",
+      "resources/js/calculators/engines/rltimeconstant.js",
+      "resources/js/calculators/engines/deckcost.js",
+      "resources/js/calculators/engines/earningsyield.js",
+      "resources/js/calculators/engines/medianabsdev.js",
+      "resources/js/calculators/engines/heattransferconvert.js",
+      "resources/js/calculators/engines/projectilemotion.js",
+      "resources/js/calculators/engines/landscapingcost.js",
+      "resources/js/calculators/engines/savingsrate.js",
+      "resources/js/calculators/engines/linearinterpolation.js",
+      "resources/js/calculators/engines/volumetricheatconvert.js",
+      "resources/js/calculators/engines/gravitationalforce.js",
+      "resources/js/calculators/engines/excavationcost.js",
+      "resources/js/calculators/engines/deckboard.js",
+      "resources/js/calculators/engines/freefall.js",
+      "resources/js/calculators/engines/massflowconvert.js",
+      "resources/js/calculators/engines/vectorprojection.js",
+      "resources/js/calculators/engines/downpayment.js",
+      "resources/js/calculators/engines/flooringcost.js",
+      "resources/js/calculators/engines/springperiod.js",
+      "resources/js/calculators/engines/specificheatconvert.js",
+      "resources/js/calculators/engines/matrixadd.js",
+      "resources/js/calculators/engines/debttoequity.js",
+      "resources/js/calculators/engines/insulationcost.js",
+      "resources/js/calculators/engines/rctimeconstant.js",
+      "resources/js/calculators/engines/luminanceconvert.js",
+      "resources/js/calculators/engines/iqr.js",
+      "resources/js/calculators/engines/pegratio.js",
+      "resources/js/calculators/engines/pavingcost.js",
+      "resources/js/calculators/engines/lcresonance.js",
+      "resources/js/calculators/engines/illuminanceconvert.js",
+      "resources/js/calculators/engines/percentilerank.js",
+      "resources/js/calculators/engines/debtratio.js",
+      "resources/js/calculators/engines/tilecost.js",
+      "resources/js/calculators/engines/inductivereactance.js",
+      "resources/js/calculators/engines/heatfluxconvert.js",
+      "resources/js/calculators/engines/coefficientvariation.js",
+      "resources/js/calculators/engines/roic.js",
+      "resources/js/calculators/engines/drywallcost.js",
+      "resources/js/calculators/engines/capacitivereactance.js",
+      "resources/js/calculators/engines/conductivityconvert.js",
+      "resources/js/calculators/engines/geometricmean.js",
+      "resources/js/calculators/engines/pricetoearnings.js",
+      "resources/js/calculators/engines/roofingcost.js",
+      "resources/js/calculators/engines/snellslaw.js",
+      "resources/js/calculators/engines/resistivityconvert.js",
+      "resources/js/calculators/engines/vectoradd.js",
+      "resources/js/calculators/engines/pricetobook.js",
+      "resources/js/calculators/engines/sealant.js",
+      "resources/js/calculators/engines/photonenergy.js",
+      "resources/js/calculators/engines/surfacetensionconvert.js",
+      "resources/js/calculators/engines/rootmeansquare.js",
+      "resources/js/calculators/engines/bookvaluepershare.js",
+      "resources/js/calculators/engines/concretebag.js",
+      "resources/js/calculators/engines/orbitalvelocity.js",
+      "resources/js/calculators/engines/kinematicviscosityconvert.js",
+      "resources/js/calculators/engines/harmonicmean.js",
+      "resources/js/calculators/engines/eps.js",
+      "resources/js/calculators/engines/paintcost.js",
+      "resources/js/calculators/engines/debroglie.js",
+      "resources/js/calculators/engines/electricfieldconvert.js",
+      "resources/js/calculators/engines/matrixtrace.js",
+      "resources/js/calculators/engines/dividendpayout.js",
+      "resources/js/calculators/engines/fencecost.js",
+      "resources/js/calculators/engines/escapevelocity.js",
+      "resources/js/calculators/engines/magneticdensityconvert.js",
+      "resources/js/calculators/engines/matrixscalar.js",
+      "resources/js/calculators/engines/returnonequity.js",
+      "resources/js/calculators/engines/lumbercost.js",
+      "resources/js/calculators/engines/idealtransformer.js",
+      "resources/js/calculators/engines/magneticfluxconvert.js",
+      "resources/js/calculators/engines/matrixtranspose.js",
+      "resources/js/calculators/engines/returnonassets.js",
+      "resources/js/calculators/engines/concretecost.js",
+      "resources/js/calculators/engines/pendulumperiod.js",
+      "resources/js/calculators/engines/thermalconductivityconvert.js",
+      "resources/js/calculators/engines/matrixmultiply.js",
+      "resources/js/calculators/engines/cashratio.js",
+      "resources/js/calculators/engines/wallpapercost.js",
+      "resources/js/calculators/engines/speedofsound.js",
+      "resources/js/calculators/engines/conductanceconvert.js",
+      "resources/js/calculators/engines/matrixinverse.js",
+      "resources/js/calculators/engines/loantovalue.js",
+      "resources/js/calculators/engines/stair.js",
+      "resources/js/calculators/engines/frequencyperiod.js",
+      "resources/js/calculators/engines/inductanceconvert.js",
+      "resources/js/calculators/engines/matrixdeterminant.js",
+      "resources/js/calculators/engines/workingcapital.js",
+      "resources/js/calculators/engines/printingcost.js",
+      "resources/js/calculators/engines/inductorenergy.js",
+      "resources/js/calculators/engines/capacitanceconvert.js",
+      "resources/js/calculators/engines/crossproduct.js",
+      "resources/js/calculators/engines/fourohonek.js",
+      "resources/js/calculators/engines/carpet.js",
+      "resources/js/calculators/engines/resistorcombination.js",
+      "resources/js/calculators/engines/resistanceconvert.js",
+      "resources/js/calculators/engines/dotproduct.js",
+      "resources/js/calculators/engines/receivablesturnover.js",
+      "resources/js/calculators/engines/sod.js",
+      "resources/js/calculators/engines/bowlingstrikerate.js",
+      "resources/js/calculators/engines/capacitorcombination.js",
+      "resources/js/calculators/engines/voltageconvert.js",
+      "resources/js/calculators/engines/rhombus.js",
+      "resources/js/calculators/engines/quickratio.js",
+      "resources/js/calculators/engines/bowlingaverage.js",
+      "resources/js/calculators/engines/thermalexpansion.js",
+      "resources/js/calculators/engines/currentconvert.js",
+      "resources/js/calculators/engines/ellipsoid.js",
+      "resources/js/calculators/engines/assetturnover.js",
+      "resources/js/calculators/engines/bowlingeconomy.js",
+      "resources/js/calculators/engines/reynolds.js",
+      "resources/js/calculators/engines/viscosityconvert.js",
+      "resources/js/calculators/engines/annulus.js",
+      "resources/js/calculators/engines/inventoryturnover.js",
+      "resources/js/calculators/engines/battingstrikerate.js",
+      "resources/js/calculators/engines/hydrostaticpressure.js",
+      "resources/js/calculators/engines/powerconvert.js",
+      "resources/js/calculators/engines/parallelogram.js",
+      "resources/js/calculators/engines/straightlinedepreciation.js",
+      "resources/js/calculators/engines/horizontaltank.js",
+      "resources/js/calculators/engines/centripetalacceleration.js",
+      "resources/js/calculators/engines/chargeconvert.js",
+      "resources/js/calculators/engines/regularpolygon.js",
+      "resources/js/calculators/engines/contributionmargin.js",
+      "resources/js/calculators/engines/poolvolume.js",
+      "resources/js/calculators/engines/capacitorenergy.js",
+      "resources/js/calculators/engines/angularvelocityconvert.js",
+      "resources/js/calculators/engines/frustum.js",
+      "resources/js/calculators/engines/markup.js",
+      "resources/js/calculators/engines/winpercentage.js",
+      "resources/js/calculators/engines/springenergy.js",
+      "resources/js/calculators/engines/densityconvert.js",
+      "resources/js/calculators/engines/paver.js",
+      "resources/js/calculators/engines/circlesector.js",
+      "resources/js/calculators/engines/billsplit.js",
+      "resources/js/calculators/engines/frictionforce.js",
+      "resources/js/calculators/engines/accelerationconvert.js",
+      "resources/js/calculators/engines/excavation.js",
+      "resources/js/calculators/engines/annuitypayout.js",
+      "resources/js/calculators/engines/trainingvolume.js",
+      "resources/js/calculators/engines/distanceformula.js",
+      "resources/js/calculators/engines/buoyancy.js",
+      "resources/js/calculators/engines/meetingcost.js",
+      "resources/js/calculators/engines/bondprice.js",
+      "resources/js/calculators/engines/standarderror.js",
+      "resources/js/calculators/engines/idealgas.js",
+      "resources/js/calculators/engines/torqueconvert.js",
+      "resources/js/calculators/engines/grout.js",
+      "resources/js/calculators/engines/networth.js",
+      "resources/js/calculators/engines/complexnumber.js",
+      "resources/js/calculators/engines/centripetal.js",
+      "resources/js/calculators/engines/datarate.js",
+      "resources/js/calculators/engines/topsoil.js",
+      "resources/js/calculators/engines/emergencyfund.js",
+      "resources/js/calculators/engines/sphericalcap.js",
+      "resources/js/calculators/engines/specificheat.js",
+      "resources/js/calculators/engines/flowrateconvert.js",
+      "resources/js/calculators/engines/rebar.js",
+      "resources/js/calculators/engines/presentvalue.js",
+      "resources/js/calculators/engines/racepredict.js",
+      "resources/js/calculators/engines/hookeslaw.js",
+      "resources/js/calculators/engines/frequencyconvert.js",
+      "resources/js/calculators/engines/wallpaper.js",
+      "resources/js/calculators/engines/dividendyield.js",
+      "resources/js/calculators/engines/cashoncash.js",
+      "resources/js/calculators/engines/ellipsearea.js",
+      "resources/js/calculators/engines/torque.js",
+      "resources/js/calculators/engines/boardfoot.js",
+      "resources/js/calculators/engines/waisthip.js",
+      "resources/js/calculators/engines/forceconvert.js",
+      "resources/js/calculators/engines/battingaverage.js",
+      "resources/js/calculators/engines/trapezoid.js",
+      "resources/js/calculators/engines/work.js",
+      "resources/js/calculators/engines/dscr.js",
+      "resources/js/calculators/engines/flooring.js",
+      "resources/js/calculators/engines/readingtime.js",
+      "resources/js/calculators/engines/cone.js",
+      "resources/js/calculators/engines/pressure.js",
+      "resources/js/calculators/engines/currentratio.js",
+      "resources/js/calculators/engines/acceleration.js",
+      "resources/js/calculators/engines/mulch.js",
+      "resources/js/calculators/engines/datastorage.js",
+      "resources/js/calculators/engines/workhours.js",
+      "resources/js/calculators/engines/scientificnotation.js",
+      "resources/js/calculators/engines/bikegear.js",
+      "resources/js/calculators/engines/rectprism.js",
+      "resources/js/calculators/engines/screensize.js",
+      "resources/js/calculators/engines/potentialenergy.js",
+      "resources/js/calculators/engines/fence.js",
+      "resources/js/calculators/engines/wavelength.js",
+      "resources/js/calculators/engines/asphalt.js",
+      "resources/js/calculators/engines/energyconvert.js",
+      "resources/js/calculators/engines/businessdays.js",
+      "resources/js/calculators/engines/timeconvert.js",
+      "resources/js/calculators/engines/momentum.js",
+      "resources/js/calculators/engines/midpoint.js",
+      "resources/js/calculators/engines/steplength.js",
+      "resources/js/calculators/engines/operatingmargin.js",
+      "resources/js/calculators/engines/angleconvert.js",
+      "resources/js/calculators/engines/brick.js",
+      "resources/js/calculators/engines/zscore.js",
+      "resources/js/calculators/engines/laptime.js",
+      "resources/js/calculators/engines/currentyield.js",
+      "resources/js/calculators/engines/cadence.js",
+      "resources/js/calculators/engines/power.js",
+      "resources/js/calculators/engines/fueleconomy.js",
+      "resources/js/calculators/engines/drywall.js",
+      "resources/js/calculators/engines/doubler.js",
+      "resources/js/calculators/engines/waistheight.js",
+      "resources/js/calculators/engines/payraise.js",
+      "resources/js/calculators/engines/roofpitch.js",
+      "resources/js/calculators/engines/downloadtime.js",
+      "resources/js/calculators/engines/arithmetic.js",
+      "resources/js/calculators/engines/vat.js",
+      "resources/js/calculators/engines/force.js",
+      "resources/js/calculators/engines/speedconvert.js",
+      "resources/js/calculators/engines/gravel.js",
+      "resources/js/calculators/engines/percenterror.js",
+      "resources/js/calculators/engines/datecalc.js",
+      "resources/js/calculators/engines/splits.js",
+      "resources/js/calculators/engines/kinetic.js",
+      "resources/js/calculators/engines/areaconvert.js",
+      "resources/js/calculators/engines/loanamount.js",
+      "resources/js/calculators/engines/bsa.js",
+      "resources/js/calculators/engines/paint.js",
+      "resources/js/calculators/engines/percentdiff.js",
+      "resources/js/calculators/engines/electricity.js",
+      "resources/js/calculators/engines/swim.js",
+      "resources/js/calculators/engines/ohm.js",
+      "resources/js/calculators/engines/volume-converter.js",
+      "resources/js/calculators/engines/tile.js",
+      "resources/js/calculators/engines/pace.js",
+      "resources/js/calculators/engines/density.js",
+      "resources/js/calculators/engines/temperature.js",
+      "resources/js/calculators/engines/weight-converter.js",
+      "resources/js/calculators/engines/loan-comparison.js",
+      "resources/js/calculators/engines/bmr.js",
+      "resources/js/calculators/engines/length-converter.js",
+      "resources/js/calculators/engines/concrete-volume.js",
+      "resources/js/calculators/engines/bmi.js",
+      "resources/js/calculators/engines/debt-to-income.js",
+      "resources/js/calculators/engines/sphere.js",
+      "resources/js/calculators/engines/cylinder-volume.js",
+      "resources/js/calculators/engines/triangle.js",
+      "resources/js/calculators/engines/circle.js",
+      "resources/js/calculators/engines/exponent.js",
+      "resources/js/calculators/engines/logarithm.js",
+      "resources/js/calculators/engines/permutation-combination.js",
+      "resources/js/calculators/engines/prime-factorization.js",
+      "resources/js/calculators/engines/quadratic.js",
+      "resources/js/calculators/engines/gcf-lcm.js?v=451",
+      "resources/js/calculators/engines/fraction.js",
+      "resources/js/calculators/engines/standard-deviation.js",
+      "resources/js/calculators/engines/weighted-average.js",
+      "resources/js/calculators/engines/average.js",
+      "resources/js/calculators/engines/percentage-change.js",
+      "resources/js/calculators/engines/unit-price.js",
+      "resources/js/calculators/engines/salary.js",
+      "resources/js/calculators/engines/tip.js",
+      "resources/js/calculators/engines/discount.js",
+      "resources/js/calculators/engines/irr.js",
+      "resources/js/calculators/engines/npv.js",
+      "resources/js/calculators/engines/payback-period.js",
+      "resources/js/calculators/engines/apy.js",
+      "resources/js/calculators/engines/inflation.js",
+      "resources/js/calculators/engines/simple-interest.js",
+      "resources/js/calculators/engines/sales-tax.js",
+      "resources/js/calculators/engines/profit-margin.js",
+      "resources/js/calculators/engines/break-even.js",
+      "resources/js/calculators/engines/roi.js",
+      "resources/js/calculators/engines/cagr.js",
+      "resources/js/calculators/engines/rent-vs-buy.js",
+      "resources/js/calculators/engines/credit-card-payoff.js",
+      "resources/js/calculators/engines/savings-goal.js",
+      "resources/js/calculators/engines/loan-payoff.js",
+      "resources/js/calculators/engines/auto-loan.js",
+      "resources/js/calculators/engines/retirement-growth.js",
+      "resources/js/calculators/engines/sip-growth.js",
+      "resources/js/calculators/engines/mortgage.js",
+      "resources/js/calculators/engines/loan.js?v=152",
+      "resources/js/calculators/engines/compound.js?v=152",
       "resources/js/calculators/engines/pythagorean.js",
       "resources/js/calculators/engines/perimeter.js",
       "resources/js/calculators/engines/area.js",
@@ -33,11 +556,149 @@
       "resources/js/calculators/engines/volume.js"
     ]
   },
+  "resources/js/calculators/engines/absenteeismrate.js": {
+    "file": "assets/absenteeismrate-Ccs-VO1g.js",
+    "name": "absenteeismrate",
+    "src": "resources/js/calculators/engines/absenteeismrate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/abtestuplift.js": {
+    "file": "assets/abtestuplift-XeZWiHnC.js",
+    "name": "abtestuplift",
+    "src": "resources/js/calculators/engines/abtestuplift.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/acceleration.js": {
+    "file": "assets/acceleration-B6PnucxP.js",
+    "name": "acceleration",
+    "src": "resources/js/calculators/engines/acceleration.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/accelerationconvert.js": {
+    "file": "assets/accelerationconvert-Dw9Aj8fz.js",
+    "name": "accelerationconvert",
+    "src": "resources/js/calculators/engines/accelerationconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/adsenserevenue.js": {
+    "file": "assets/adsenserevenue-CvrYkZzJ.js",
+    "name": "adsenserevenue",
+    "src": "resources/js/calculators/engines/adsenserevenue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/advertisingfrequency.js": {
+    "file": "assets/advertisingfrequency-CvZvbD7X.js",
+    "name": "advertisingfrequency",
+    "src": "resources/js/calculators/engines/advertisingfrequency.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/affiliateearnings.js": {
+    "file": "assets/affiliateearnings-CsnzF54F.js",
+    "name": "affiliateearnings",
+    "src": "resources/js/calculators/engines/affiliateearnings.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
   "resources/js/calculators/engines/age.js": {
     "file": "assets/age-D9klnKDP.js",
     "name": "age",
     "src": "resources/js/calculators/engines/age.js",
     "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/airchanges.js": {
+    "file": "assets/airchanges-Cxt6jX2r.js",
+    "name": "airchanges",
+    "src": "resources/js/calculators/engines/airchanges.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/aitokencost.js": {
+    "file": "assets/aitokencost-DzW5wYDn.js",
+    "name": "aitokencost",
+    "src": "resources/js/calculators/engines/aitokencost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/angleconvert.js": {
+    "file": "assets/angleconvert-DacrhjRg.js",
+    "name": "angleconvert",
+    "src": "resources/js/calculators/engines/angleconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/angularaccelerationconvert.js": {
+    "file": "assets/angularaccelerationconvert-CsBrMfDv.js",
+    "name": "angularaccelerationconvert",
+    "src": "resources/js/calculators/engines/angularaccelerationconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/angularvelocityconvert.js": {
+    "file": "assets/angularvelocityconvert-GOORBARS.js",
+    "name": "angularvelocityconvert",
+    "src": "resources/js/calculators/engines/angularvelocityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/annualmileage.js": {
+    "file": "assets/annualmileage-4GVNsAbR.js",
+    "name": "annualmileage",
+    "src": "resources/js/calculators/engines/annualmileage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/annuitypayout.js": {
+    "file": "assets/annuitypayout-BmitHtTU.js",
+    "name": "annuitypayout",
+    "src": "resources/js/calculators/engines/annuitypayout.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/annulus.js": {
+    "file": "assets/annulus-BZUysEIj.js",
+    "name": "annulus",
+    "src": "resources/js/calculators/engines/annulus.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/applianceenergycomparison.js": {
+    "file": "assets/applianceenergycomparison-BBLEzpyG.js",
+    "name": "applianceenergycomparison",
+    "src": "resources/js/calculators/engines/applianceenergycomparison.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/apy.js": {
+    "file": "assets/apy-jzt8sqy_.js",
+    "name": "apy",
+    "src": "resources/js/calculators/engines/apy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/aquariumwaterchange.js": {
+    "file": "assets/aquariumwaterchange-C-VQikz6.js",
+    "name": "aquariumwaterchange",
+    "src": "resources/js/calculators/engines/aquariumwaterchange.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
   },
   "resources/js/calculators/engines/area.js": {
     "file": "assets/area-B3l_l5g0.js",
@@ -45,10 +706,724 @@
     "src": "resources/js/calculators/engines/area.js",
     "isDynamicEntry": true
   },
-  "resources/js/calculators/engines/compound.js": {
-    "file": "assets/compound-BhzMkHsV.js",
+  "resources/js/calculators/engines/areaconvert.js": {
+    "file": "assets/areaconvert-Bezettt7.js",
+    "name": "areaconvert",
+    "src": "resources/js/calculators/engines/areaconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/arithmetic.js": {
+    "file": "assets/arithmetic-DH9HU2Sq.js",
+    "name": "arithmetic",
+    "src": "resources/js/calculators/engines/arithmetic.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/arpu.js": {
+    "file": "assets/arpu-C930Q4id.js",
+    "name": "arpu",
+    "src": "resources/js/calculators/engines/arpu.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/asphalt.js": {
+    "file": "assets/asphalt-DJPPWlR0.js",
+    "name": "asphalt",
+    "src": "resources/js/calculators/engines/asphalt.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/assetturnover.js": {
+    "file": "assets/assetturnover-CXmSvah_.js",
+    "name": "assetturnover",
+    "src": "resources/js/calculators/engines/assetturnover.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/attendancepercentage.js": {
+    "file": "assets/attendancepercentage-ByZ4hKjR.js",
+    "name": "attendancepercentage",
+    "src": "resources/js/calculators/engines/attendancepercentage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/audiofilesize.js": {
+    "file": "assets/audiofilesize-BNdPT6J2.js",
+    "name": "audiofilesize",
+    "src": "resources/js/calculators/engines/audiofilesize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/auto-loan.js": {
+    "file": "assets/auto-loan-DXuy5IP0.js",
+    "name": "auto-loan",
+    "src": "resources/js/calculators/engines/auto-loan.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/average.js": {
+    "file": "assets/average-BTdVQFIc.js",
+    "name": "average",
+    "src": "resources/js/calculators/engines/average.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/averageordervalue.js": {
+    "file": "assets/averageordervalue-JpKtf2GU.js",
+    "name": "averageordervalue",
+    "src": "resources/js/calculators/engines/averageordervalue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/averagestockprice.js": {
+    "file": "assets/averagestockprice-Bmi_ODz6.js",
+    "name": "averagestockprice",
+    "src": "resources/js/calculators/engines/averagestockprice.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/backupstorage.js": {
+    "file": "assets/backupstorage-B_Pgo2ry.js",
+    "name": "backupstorage",
+    "src": "resources/js/calculators/engines/backupstorage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/bakingpanconversion.js": {
+    "file": "assets/bakingpanconversion-BhCsyARS.js",
+    "name": "bakingpanconversion",
+    "src": "resources/js/calculators/engines/bakingpanconversion.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/baseballera.js": {
+    "file": "assets/baseballera-CfHMO7GY.js",
+    "name": "baseballera",
+    "src": "resources/js/calculators/engines/baseballera.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/baseballwhip.js": {
+    "file": "assets/baseballwhip-B2ripXUU.js",
+    "name": "baseballwhip",
+    "src": "resources/js/calculators/engines/baseballwhip.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/baseboard.js": {
+    "file": "assets/baseboard-DxSktrC8.js",
+    "name": "baseboard",
+    "src": "resources/js/calculators/engines/baseboard.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/basketballts.js": {
+    "file": "assets/basketballts-CANel5un.js",
+    "name": "basketballts",
+    "src": "resources/js/calculators/engines/basketballts.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/batteryruntime.js": {
+    "file": "assets/batteryruntime-BoIstKZc.js",
+    "name": "batteryruntime",
+    "src": "resources/js/calculators/engines/batteryruntime.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/battingaverage.js": {
+    "file": "assets/battingaverage-CYRFwnGJ.js",
+    "name": "battingaverage",
+    "src": "resources/js/calculators/engines/battingaverage.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/battingstrikerate.js": {
+    "file": "assets/battingstrikerate-BIaUnxQX.js",
+    "name": "battingstrikerate",
+    "src": "resources/js/calculators/engines/battingstrikerate.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bayestheorem.js": {
+    "file": "assets/bayestheorem-BoIMBLCz.js",
+    "name": "bayestheorem",
+    "src": "resources/js/calculators/engines/bayestheorem.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bikegear.js": {
+    "file": "assets/bikegear-JR4w7Ckv.js",
+    "name": "bikegear",
+    "src": "resources/js/calculators/engines/bikegear.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/billableutilization.js": {
+    "file": "assets/billableutilization-6VcqKWz8.js",
+    "name": "billableutilization",
+    "src": "resources/js/calculators/engines/billableutilization.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/billsplit.js": {
+    "file": "assets/billsplit-HkNnyzHR.js",
+    "name": "billsplit",
+    "src": "resources/js/calculators/engines/billsplit.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/binomialprobability.js": {
+    "file": "assets/binomialprobability-BE45DvCM.js",
+    "name": "binomialprobability",
+    "src": "resources/js/calculators/engines/binomialprobability.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bmi.js": {
+    "file": "assets/bmi-DZ3KUU7j.js",
+    "name": "bmi",
+    "src": "resources/js/calculators/engines/bmi.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bmr.js": {
+    "file": "assets/bmr-uVf74IUn.js",
+    "name": "bmr",
+    "src": "resources/js/calculators/engines/bmr.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/boardbatten.js": {
+    "file": "assets/boardbatten-DRl-V48P.js",
+    "name": "boardbatten",
+    "src": "resources/js/calculators/engines/boardbatten.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/boardfoot.js": {
+    "file": "assets/boardfoot-BL6Udjhn.js",
+    "name": "boardfoot",
+    "src": "resources/js/calculators/engines/boardfoot.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bondprice.js": {
+    "file": "assets/bondprice-BdHa9SqQ.js",
+    "name": "bondprice",
+    "src": "resources/js/calculators/engines/bondprice.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bookvaluepershare.js": {
+    "file": "assets/bookvaluepershare-guLrh5PH.js",
+    "name": "bookvaluepershare",
+    "src": "resources/js/calculators/engines/bookvaluepershare.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bowlingaverage.js": {
+    "file": "assets/bowlingaverage-8elhO_Y1.js",
+    "name": "bowlingaverage",
+    "src": "resources/js/calculators/engines/bowlingaverage.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bowlingeconomy.js": {
+    "file": "assets/bowlingeconomy-DnIYEXNN.js",
+    "name": "bowlingeconomy",
+    "src": "resources/js/calculators/engines/bowlingeconomy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bowlingstrikerate.js": {
+    "file": "assets/bowlingstrikerate-DA6DCFnu.js",
+    "name": "bowlingstrikerate",
+    "src": "resources/js/calculators/engines/bowlingstrikerate.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/break-even.js": {
+    "file": "assets/break-even-CHH1v1L9.js",
+    "name": "break-even",
+    "src": "resources/js/calculators/engines/break-even.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/breakevenroas.js": {
+    "file": "assets/breakevenroas-L35OpPXa.js",
+    "name": "breakevenroas",
+    "src": "resources/js/calculators/engines/breakevenroas.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/brick.js": {
+    "file": "assets/brick-B--TvB7y.js",
+    "name": "brick",
+    "src": "resources/js/calculators/engines/brick.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/bsa.js": {
+    "file": "assets/bsa-Drw_1X_y.js",
+    "name": "bsa",
+    "src": "resources/js/calculators/engines/bsa.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/buoyancy.js": {
+    "file": "assets/buoyancy-BncnUIY3.js",
+    "name": "buoyancy",
+    "src": "resources/js/calculators/engines/buoyancy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/businessdays.js": {
+    "file": "assets/businessdays-ByghMYxL.js",
+    "name": "businessdays",
+    "src": "resources/js/calculators/engines/businessdays.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cabinethardware.js": {
+    "file": "assets/cabinethardware-CSf5a7zy.js",
+    "name": "cabinethardware",
+    "src": "resources/js/calculators/engines/cabinethardware.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cacpayback.js": {
+    "file": "assets/cacpayback-BJoCRLvS.js",
+    "name": "cacpayback",
+    "src": "resources/js/calculators/engines/cacpayback.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cadence.js": {
+    "file": "assets/cadence-MGz0JIrS.js",
+    "name": "cadence",
+    "src": "resources/js/calculators/engines/cadence.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cagr.js": {
+    "file": "assets/cagr-B1p22s1O.js",
+    "name": "cagr",
+    "src": "resources/js/calculators/engines/cagr.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/capacitanceconvert.js": {
+    "file": "assets/capacitanceconvert-Cifq6kXt.js",
+    "name": "capacitanceconvert",
+    "src": "resources/js/calculators/engines/capacitanceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/capacitivereactance.js": {
+    "file": "assets/capacitivereactance-BD6mTxvr.js",
+    "name": "capacitivereactance",
+    "src": "resources/js/calculators/engines/capacitivereactance.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/capacitorcharge.js": {
+    "file": "assets/capacitorcharge-BWx7BuKR.js",
+    "name": "capacitorcharge",
+    "src": "resources/js/calculators/engines/capacitorcharge.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/capacitorcombination.js": {
+    "file": "assets/capacitorcombination-ChXfKcSA.js",
+    "name": "capacitorcombination",
+    "src": "resources/js/calculators/engines/capacitorcombination.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/capacitorenergy.js": {
+    "file": "assets/capacitorenergy-Bxh_X4Kc.js",
+    "name": "capacitorenergy",
+    "src": "resources/js/calculators/engines/capacitorenergy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/capratevalue.js": {
+    "file": "assets/capratevalue-CmcRh10j.js",
+    "name": "capratevalue",
+    "src": "resources/js/calculators/engines/capratevalue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cardepreciation.js": {
+    "file": "assets/cardepreciation-BXfj6a_n.js",
+    "name": "cardepreciation",
+    "src": "resources/js/calculators/engines/cardepreciation.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/carleasepayment.js": {
+    "file": "assets/carleasepayment-C8_KjTmo.js",
+    "name": "carleasepayment",
+    "src": "resources/js/calculators/engines/carleasepayment.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/carpet.js": {
+    "file": "assets/carpet-D3zsxFRM.js",
+    "name": "carpet",
+    "src": "resources/js/calculators/engines/carpet.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cartabandonment.js": {
+    "file": "assets/cartabandonment-DHdmZAqr.js",
+    "name": "cartabandonment",
+    "src": "resources/js/calculators/engines/cartabandonment.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cartonpacking.js": {
+    "file": "assets/cartonpacking-rw6TUNnk.js",
+    "name": "cartonpacking",
+    "src": "resources/js/calculators/engines/cartonpacking.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cartradeinequity.js": {
+    "file": "assets/cartradeinequity-BzhLS-Dj.js",
+    "name": "cartradeinequity",
+    "src": "resources/js/calculators/engines/cartradeinequity.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cashconversioncycle.js": {
+    "file": "assets/cashconversioncycle-Df5qlxK7.js",
+    "name": "cashconversioncycle",
+    "src": "resources/js/calculators/engines/cashconversioncycle.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cashoncash.js": {
+    "file": "assets/cashoncash-B1oOwDhJ.js",
+    "name": "cashoncash",
+    "src": "resources/js/calculators/engines/cashoncash.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cashratio.js": {
+    "file": "assets/cashratio-CoMZLryC.js",
+    "name": "cashratio",
+    "src": "resources/js/calculators/engines/cashratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cashrunway.js": {
+    "file": "assets/cashrunway-DsHcFPCU.js",
+    "name": "cashrunway",
+    "src": "resources/js/calculators/engines/cashrunway.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/cdinterest.js": {
+    "file": "assets/cdinterest-B0SPD0ps.js",
+    "name": "cdinterest",
+    "src": "resources/js/calculators/engines/cdinterest.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/centripetal.js": {
+    "file": "assets/centripetal-CIair9Lw.js",
+    "name": "centripetal",
+    "src": "resources/js/calculators/engines/centripetal.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/centripetalacceleration.js": {
+    "file": "assets/centripetalacceleration-CSdLOtd2.js",
+    "name": "centripetalacceleration",
+    "src": "resources/js/calculators/engines/centripetalacceleration.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/chargeconvert.js": {
+    "file": "assets/chargeconvert-DYoGKsyp.js",
+    "name": "chargeconvert",
+    "src": "resources/js/calculators/engines/chargeconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/circle.js": {
+    "file": "assets/circle-A05TeYo4.js",
+    "name": "circle",
+    "src": "resources/js/calculators/engines/circle.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/circlesector.js": {
+    "file": "assets/circlesector-DMNC_kgC.js",
+    "name": "circlesector",
+    "src": "resources/js/calculators/engines/circlesector.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cloudstoragecost.js": {
+    "file": "assets/cloudstoragecost-D3PVUFqE.js",
+    "name": "cloudstoragecost",
+    "src": "resources/js/calculators/engines/cloudstoragecost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/coefficientvariation.js": {
+    "file": "assets/coefficientvariation-BSnK4vtH.js",
+    "name": "coefficientvariation",
+    "src": "resources/js/calculators/engines/coefficientvariation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/commutecost.js": {
+    "file": "assets/commutecost-ZjSltdHO.js",
+    "name": "commutecost",
+    "src": "resources/js/calculators/engines/commutecost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/complexnumber.js": {
+    "file": "assets/complexnumber-cll5Wf_Q.js",
+    "name": "complexnumber",
+    "src": "resources/js/calculators/engines/complexnumber.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/compound.js?v=152": {
+    "file": "assets/compound-CW2T8wdT.js",
     "name": "compound",
-    "src": "resources/js/calculators/engines/compound.js",
+    "src": "resources/js/calculators/engines/compound.js?v=152",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/concrete-volume.js": {
+    "file": "assets/concrete-volume-DKyIVJn4.js",
+    "name": "concrete-volume",
+    "src": "resources/js/calculators/engines/concrete-volume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/concretebag.js": {
+    "file": "assets/concretebag-CLb5gn_d.js",
+    "name": "concretebag",
+    "src": "resources/js/calculators/engines/concretebag.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/concretecost.js": {
+    "file": "assets/concretecost-D-wdM5hx.js",
+    "name": "concretecost",
+    "src": "resources/js/calculators/engines/concretecost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/conductanceconvert.js": {
+    "file": "assets/conductanceconvert-Df-EZKKm.js",
+    "name": "conductanceconvert",
+    "src": "resources/js/calculators/engines/conductanceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/conductivityconvert.js": {
+    "file": "assets/conductivityconvert-D8GpOOG4.js",
+    "name": "conductivityconvert",
+    "src": "resources/js/calculators/engines/conductivityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cone.js": {
+    "file": "assets/cone-BaZbFiEp.js",
+    "name": "cone",
+    "src": "resources/js/calculators/engines/cone.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/contributionmargin.js": {
+    "file": "assets/contributionmargin-C1m_OLED.js",
+    "name": "contributionmargin",
+    "src": "resources/js/calculators/engines/contributionmargin.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/conversionrate.js": {
+    "file": "assets/conversionrate-DUK5HSDx.js",
+    "name": "conversionrate",
+    "src": "resources/js/calculators/engines/conversionrate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/costperhire.js": {
+    "file": "assets/costperhire-Cxwq2n6F.js",
+    "name": "costperhire",
+    "src": "resources/js/calculators/engines/costperhire.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/costperlead.js": {
+    "file": "assets/costperlead-DZUpSIcQ.js",
+    "name": "costperlead",
+    "src": "resources/js/calculators/engines/costperlead.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/coulomblaw.js": {
+    "file": "assets/coulomblaw-Boka-D5J.js",
+    "name": "coulomblaw",
+    "src": "resources/js/calculators/engines/coulomblaw.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/cpc.js": {
+    "file": "assets/cpc-C6ynLx2N.js",
+    "name": "cpc",
+    "src": "resources/js/calculators/engines/cpc.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/cpm.js": {
+    "file": "assets/cpm-C9QCXvW4.js",
+    "name": "cpm",
+    "src": "resources/js/calculators/engines/cpm.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/credit-card-payoff.js": {
+    "file": "assets/credit-card-payoff-Dq0QVvvb.js",
+    "name": "credit-card-payoff",
+    "src": "resources/js/calculators/engines/credit-card-payoff.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/creditcardinterest.js": {
+    "file": "assets/creditcardinterest-BlCZRJjG.js",
+    "name": "creditcardinterest",
+    "src": "resources/js/calculators/engines/creditcardinterest.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/creditutilization.js": {
+    "file": "assets/creditutilization-DcZsW2PQ.js",
+    "name": "creditutilization",
+    "src": "resources/js/calculators/engines/creditutilization.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/cricketrequiredrr.js": {
+    "file": "assets/cricketrequiredrr-Dfs8AZxv.js",
+    "name": "cricketrequiredrr",
+    "src": "resources/js/calculators/engines/cricketrequiredrr.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/crossproduct.js": {
+    "file": "assets/crossproduct-DnQd0PN8.js",
+    "name": "crossproduct",
+    "src": "resources/js/calculators/engines/crossproduct.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/ctr.js": {
+    "file": "assets/ctr-DT3vpfpR.js",
+    "name": "ctr",
+    "src": "resources/js/calculators/engines/ctr.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/currentconvert.js": {
+    "file": "assets/currentconvert-DPnEoSWK.js",
+    "name": "currentconvert",
+    "src": "resources/js/calculators/engines/currentconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/currentratio.js": {
+    "file": "assets/currentratio-Yjiq_taX.js",
+    "name": "currentratio",
+    "src": "resources/js/calculators/engines/currentratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/currentyield.js": {
+    "file": "assets/currentyield-CPp0N-ru.js",
+    "name": "currentyield",
+    "src": "resources/js/calculators/engines/currentyield.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/curtainfabric.js": {
+    "file": "assets/curtainfabric-CGZshXgZ.js",
+    "name": "curtainfabric",
+    "src": "resources/js/calculators/engines/curtainfabric.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/customeracquisitioncost.js": {
+    "file": "assets/customeracquisitioncost-DnfRHME9.js",
+    "name": "customeracquisitioncost",
+    "src": "resources/js/calculators/engines/customeracquisitioncost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/customerlifetimevalue.js": {
+    "file": "assets/customerlifetimevalue-AWUuFKd8.js",
+    "name": "customerlifetimevalue",
+    "src": "resources/js/calculators/engines/customerlifetimevalue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/customerschurn.js": {
+    "file": "assets/customerschurn-DFQMaXVE.js",
+    "name": "customerschurn",
+    "src": "resources/js/calculators/engines/customerschurn.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/cylinder-volume.js": {
+    "file": "assets/cylinder-volume-RRPgvzkM.js",
+    "name": "cylinder-volume",
+    "src": "resources/js/calculators/engines/cylinder-volume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/datarate.js": {
+    "file": "assets/datarate-DZndyKVU.js",
+    "name": "datarate",
+    "src": "resources/js/calculators/engines/datarate.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/datastorage.js": {
+    "file": "assets/datastorage-9AcPPNVw.js",
+    "name": "datastorage",
+    "src": "resources/js/calculators/engines/datastorage.js",
     "isDynamicEntry": true
   },
   "resources/js/calculators/engines/date-difference.js": {
@@ -56,6 +1431,537 @@
     "name": "date-difference",
     "src": "resources/js/calculators/engines/date-difference.js",
     "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/datecalc.js": {
+    "file": "assets/datecalc-C_wbNqLZ.js",
+    "name": "datecalc",
+    "src": "resources/js/calculators/engines/datecalc.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/dayssalesoutstanding.js": {
+    "file": "assets/dayssalesoutstanding-iSlgG7PZ.js",
+    "name": "dayssalesoutstanding",
+    "src": "resources/js/calculators/engines/dayssalesoutstanding.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/debroglie.js": {
+    "file": "assets/debroglie-wqXm4jJ9.js",
+    "name": "debroglie",
+    "src": "resources/js/calculators/engines/debroglie.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/debt-to-income.js": {
+    "file": "assets/debt-to-income-JnhI_Dyk.js",
+    "name": "debt-to-income",
+    "src": "resources/js/calculators/engines/debt-to-income.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/debtpayoffprogress.js": {
+    "file": "assets/debtpayoffprogress-J3TqpmMX.js",
+    "name": "debtpayoffprogress",
+    "src": "resources/js/calculators/engines/debtpayoffprogress.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/debtratio.js": {
+    "file": "assets/debtratio-C0TSw70G.js",
+    "name": "debtratio",
+    "src": "resources/js/calculators/engines/debtratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/debttoequity.js": {
+    "file": "assets/debttoequity-C_r2DKlR.js",
+    "name": "debttoequity",
+    "src": "resources/js/calculators/engines/debttoequity.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/deckboard.js": {
+    "file": "assets/deckboard-D8uG80Fz.js",
+    "name": "deckboard",
+    "src": "resources/js/calculators/engines/deckboard.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/deckcost.js": {
+    "file": "assets/deckcost-C-CWFtvt.js",
+    "name": "deckcost",
+    "src": "resources/js/calculators/engines/deckcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/deckjoistcount.js": {
+    "file": "assets/deckjoistcount-JFcx-UjE.js",
+    "name": "deckjoistcount",
+    "src": "resources/js/calculators/engines/deckjoistcount.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/deckstain.js": {
+    "file": "assets/deckstain-vgng2qFK.js",
+    "name": "deckstain",
+    "src": "resources/js/calculators/engines/deckstain.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/defectppm.js": {
+    "file": "assets/defectppm-wZ4Pyp9W.js",
+    "name": "defectppm",
+    "src": "resources/js/calculators/engines/defectppm.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/density.js": {
+    "file": "assets/density-D_d8y27E.js",
+    "name": "density",
+    "src": "resources/js/calculators/engines/density.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/densityconvert.js": {
+    "file": "assets/densityconvert-CBdevNne.js",
+    "name": "densityconvert",
+    "src": "resources/js/calculators/engines/densityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/dimensionalweight.js": {
+    "file": "assets/dimensionalweight-BZGMUuE4.js",
+    "name": "dimensionalweight",
+    "src": "resources/js/calculators/engines/dimensionalweight.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/discount.js": {
+    "file": "assets/discount-lwWG8vUj.js",
+    "name": "discount",
+    "src": "resources/js/calculators/engines/discount.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/discounttax.js": {
+    "file": "assets/discounttax-B03Ekl2O.js",
+    "name": "discounttax",
+    "src": "resources/js/calculators/engines/discounttax.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/distanceformula.js": {
+    "file": "assets/distanceformula-H3ba6Mnh.js",
+    "name": "distanceformula",
+    "src": "resources/js/calculators/engines/distanceformula.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/dividendincome.js": {
+    "file": "assets/dividendincome-DMvQgvcn.js",
+    "name": "dividendincome",
+    "src": "resources/js/calculators/engines/dividendincome.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/dividendpayout.js": {
+    "file": "assets/dividendpayout-1biRWyBh.js",
+    "name": "dividendpayout",
+    "src": "resources/js/calculators/engines/dividendpayout.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/dividendyield.js": {
+    "file": "assets/dividendyield-DLVDcyd8.js",
+    "name": "dividendyield",
+    "src": "resources/js/calculators/engines/dividendyield.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/dotproduct.js": {
+    "file": "assets/dotproduct-WFaLAHeX.js",
+    "name": "dotproduct",
+    "src": "resources/js/calculators/engines/dotproduct.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/doubler.js": {
+    "file": "assets/doubler-Duzvr1FF.js",
+    "name": "doubler",
+    "src": "resources/js/calculators/engines/doubler.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/downloadtime.js": {
+    "file": "assets/downloadtime-Dvk22Nv3.js",
+    "name": "downloadtime",
+    "src": "resources/js/calculators/engines/downloadtime.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/downpayment.js": {
+    "file": "assets/downpayment-BqPkFo5N.js",
+    "name": "downpayment",
+    "src": "resources/js/calculators/engines/downpayment.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/drivewaysealcoat.js": {
+    "file": "assets/drivewaysealcoat-I0qUb8P_.js",
+    "name": "drivewaysealcoat",
+    "src": "resources/js/calculators/engines/drivewaysealcoat.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/drywall.js": {
+    "file": "assets/drywall-DWXlKOb4.js",
+    "name": "drywall",
+    "src": "resources/js/calculators/engines/drywall.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/drywallcost.js": {
+    "file": "assets/drywallcost-CmiCimy4.js",
+    "name": "drywallcost",
+    "src": "resources/js/calculators/engines/drywallcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/drywallscrew.js": {
+    "file": "assets/drywallscrew-oCU3q6ue.js",
+    "name": "drywallscrew",
+    "src": "resources/js/calculators/engines/drywallscrew.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/dscr.js": {
+    "file": "assets/dscr-DHJEXfDb.js",
+    "name": "dscr",
+    "src": "resources/js/calculators/engines/dscr.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/earningsyield.js": {
+    "file": "assets/earningsyield-DXQfuijV.js",
+    "name": "earningsyield",
+    "src": "resources/js/calculators/engines/earningsyield.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/ebitdamargin.js": {
+    "file": "assets/ebitdamargin-QBgLk_RT.js",
+    "name": "ebitdamargin",
+    "src": "resources/js/calculators/engines/ebitdamargin.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/effectiveannualrate.js": {
+    "file": "assets/effectiveannualrate-B22xyZZ1.js",
+    "name": "effectiveannualrate",
+    "src": "resources/js/calculators/engines/effectiveannualrate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/electricfieldconvert.js": {
+    "file": "assets/electricfieldconvert-DsG6wA_N.js",
+    "name": "electricfieldconvert",
+    "src": "resources/js/calculators/engines/electricfieldconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/electricity.js": {
+    "file": "assets/electricity-25XMsRWy.js",
+    "name": "electricity",
+    "src": "resources/js/calculators/engines/electricity.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/ellipsearea.js": {
+    "file": "assets/ellipsearea-BTXN6JZV.js",
+    "name": "ellipsearea",
+    "src": "resources/js/calculators/engines/ellipsearea.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/ellipsoid.js": {
+    "file": "assets/ellipsoid-Cdpd4Ign.js",
+    "name": "ellipsoid",
+    "src": "resources/js/calculators/engines/ellipsoid.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/emailengagement.js": {
+    "file": "assets/emailengagement-XUzgRynC.js",
+    "name": "emailengagement",
+    "src": "resources/js/calculators/engines/emailengagement.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/emergencyfund.js": {
+    "file": "assets/emergencyfund-C54mJsul.js",
+    "name": "emergencyfund",
+    "src": "resources/js/calculators/engines/emergencyfund.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/employeeturnover.js": {
+    "file": "assets/employeeturnover-Dx4jR9IT.js",
+    "name": "employeeturnover",
+    "src": "resources/js/calculators/engines/employeeturnover.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/energyconvert.js": {
+    "file": "assets/energyconvert-D1x5UE4R.js",
+    "name": "energyconvert",
+    "src": "resources/js/calculators/engines/energyconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/enginedisplacement.js": {
+    "file": "assets/enginedisplacement-OmK-NgSg.js",
+    "name": "enginedisplacement",
+    "src": "resources/js/calculators/engines/enginedisplacement.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/eoq.js": {
+    "file": "assets/eoq-DoZ03roK.js",
+    "name": "eoq",
+    "src": "resources/js/calculators/engines/eoq.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/eps.js": {
+    "file": "assets/eps-BhfKH_o7.js",
+    "name": "eps",
+    "src": "resources/js/calculators/engines/eps.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/escapevelocity.js": {
+    "file": "assets/escapevelocity-DkWF9UcF.js",
+    "name": "escapevelocity",
+    "src": "resources/js/calculators/engines/escapevelocity.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/evchargingcost.js": {
+    "file": "assets/evchargingcost-DAPm-W39.js",
+    "name": "evchargingcost",
+    "src": "resources/js/calculators/engines/evchargingcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/evchargingtime.js": {
+    "file": "assets/evchargingtime-DWLYxYrE.js",
+    "name": "evchargingtime",
+    "src": "resources/js/calculators/engines/evchargingtime.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/evcostpermile.js": {
+    "file": "assets/evcostpermile-DR8vKFAl.js",
+    "name": "evcostpermile",
+    "src": "resources/js/calculators/engines/evcostpermile.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/excavation.js": {
+    "file": "assets/excavation-CjxK5PzJ.js",
+    "name": "excavation",
+    "src": "resources/js/calculators/engines/excavation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/excavationcost.js": {
+    "file": "assets/excavationcost-DTYoRMQt.js",
+    "name": "excavationcost",
+    "src": "resources/js/calculators/engines/excavationcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/exponent.js": {
+    "file": "assets/exponent-Br_Cxrr3.js",
+    "name": "exponent",
+    "src": "resources/js/calculators/engines/exponent.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fence.js": {
+    "file": "assets/fence-TTyHBl0t.js",
+    "name": "fence",
+    "src": "resources/js/calculators/engines/fence.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fencecost.js": {
+    "file": "assets/fencecost-1FXi8cJT.js",
+    "name": "fencecost",
+    "src": "resources/js/calculators/engines/fencecost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fencepickets.js": {
+    "file": "assets/fencepickets-B2eZWA-G.js",
+    "name": "fencepickets",
+    "src": "resources/js/calculators/engines/fencepickets.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/finalgradeneeded.js": {
+    "file": "assets/finalgradeneeded-ClebSGrK.js",
+    "name": "finalgradeneeded",
+    "src": "resources/js/calculators/engines/finalgradeneeded.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/flooring.js": {
+    "file": "assets/flooring-S8AZWzlg.js",
+    "name": "flooring",
+    "src": "resources/js/calculators/engines/flooring.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/flooringcost.js": {
+    "file": "assets/flooringcost-CFOR3u3j.js",
+    "name": "flooringcost",
+    "src": "resources/js/calculators/engines/flooringcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/flowrateconvert.js": {
+    "file": "assets/flowrateconvert-3ZqtxpKX.js",
+    "name": "flowrateconvert",
+    "src": "resources/js/calculators/engines/flowrateconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/force.js": {
+    "file": "assets/force-DQ9aklH2.js",
+    "name": "force",
+    "src": "resources/js/calculators/engines/force.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/forceconvert.js": {
+    "file": "assets/forceconvert-D-HVV0Y9.js",
+    "name": "forceconvert",
+    "src": "resources/js/calculators/engines/forceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fourohonek.js": {
+    "file": "assets/fourohonek-C5W1xf0H.js",
+    "name": "fourohonek",
+    "src": "resources/js/calculators/engines/fourohonek.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fraction.js": {
+    "file": "assets/fraction-DaIhBVpm.js",
+    "name": "fraction",
+    "src": "resources/js/calculators/engines/fraction.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/freefall.js": {
+    "file": "assets/freefall-D5QuP7Cx.js",
+    "name": "freefall",
+    "src": "resources/js/calculators/engines/freefall.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/freelancehourlyrate.js": {
+    "file": "assets/freelancehourlyrate-D01KBu5U.js",
+    "name": "freelancehourlyrate",
+    "src": "resources/js/calculators/engines/freelancehourlyrate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/frequencyconvert.js": {
+    "file": "assets/frequencyconvert-DYWr218W.js",
+    "name": "frequencyconvert",
+    "src": "resources/js/calculators/engines/frequencyconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/frequencyperiod.js": {
+    "file": "assets/frequencyperiod-DooGQrvg.js",
+    "name": "frequencyperiod",
+    "src": "resources/js/calculators/engines/frequencyperiod.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/frictionforce.js": {
+    "file": "assets/frictionforce-DGNOjeJc.js",
+    "name": "frictionforce",
+    "src": "resources/js/calculators/engines/frictionforce.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/frustum.js": {
+    "file": "assets/frustum-B0chy0Xz.js",
+    "name": "frustum",
+    "src": "resources/js/calculators/engines/frustum.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fuelcostpermile.js": {
+    "file": "assets/fuelcostpermile-DC3fSkml.js",
+    "name": "fuelcostpermile",
+    "src": "resources/js/calculators/engines/fuelcostpermile.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/fueleconomy.js": {
+    "file": "assets/fueleconomy-C-cT7aZd.js",
+    "name": "fueleconomy",
+    "src": "resources/js/calculators/engines/fueleconomy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/fuelsavings.js": {
+    "file": "assets/fuelsavings-9g81_-t9.js",
+    "name": "fuelsavings",
+    "src": "resources/js/calculators/engines/fuelsavings.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/fueltankrange.js": {
+    "file": "assets/fueltankrange-C41DcQKz.js",
+    "name": "fueltankrange",
+    "src": "resources/js/calculators/engines/fueltankrange.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/gcf-lcm.js?v=451": {
+    "file": "assets/gcf-lcm-fYyntGQM.js",
+    "name": "gcf-lcm",
+    "src": "resources/js/calculators/engines/gcf-lcm.js?v=451",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/geometricmean.js": {
+    "file": "assets/geometricmean-zBUN3mm-.js",
+    "name": "geometricmean",
+    "src": "resources/js/calculators/engines/geometricmean.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/geometricseq.js": {
+    "file": "assets/geometricseq-y67yH0XI.js",
+    "name": "geometricseq",
+    "src": "resources/js/calculators/engines/geometricseq.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/gpa.js": {
+    "file": "assets/gpa-D7O4eNmN.js",
+    "name": "gpa",
+    "src": "resources/js/calculators/engines/gpa.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
   },
   "resources/js/calculators/engines/grade.js": {
     "file": "assets/grade-j5xvl7Da.js",
@@ -66,10 +1972,886 @@
       "_batch-utils-CO78waO1.js"
     ]
   },
+  "resources/js/calculators/engines/grassseed.js": {
+    "file": "assets/grassseed-DHBnHP1l.js",
+    "name": "grassseed",
+    "src": "resources/js/calculators/engines/grassseed.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/gravel.js": {
+    "file": "assets/gravel-BFSh9d1I.js",
+    "name": "gravel",
+    "src": "resources/js/calculators/engines/gravel.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/graveldrivewaycost.js": {
+    "file": "assets/graveldrivewaycost-DA9RF5PJ.js",
+    "name": "graveldrivewaycost",
+    "src": "resources/js/calculators/engines/graveldrivewaycost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/gravitationalforce.js": {
+    "file": "assets/gravitationalforce-CIHvbIvG.js",
+    "name": "gravitationalforce",
+    "src": "resources/js/calculators/engines/gravitationalforce.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/grossrentmultiplier.js": {
+    "file": "assets/grossrentmultiplier-C_jsSVgz.js",
+    "name": "grossrentmultiplier",
+    "src": "resources/js/calculators/engines/grossrentmultiplier.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/grout.js": {
+    "file": "assets/grout-BrIcc64f.js",
+    "name": "grout",
+    "src": "resources/js/calculators/engines/grout.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/gutterlength.js": {
+    "file": "assets/gutterlength-DLAy8mDU.js",
+    "name": "gutterlength",
+    "src": "resources/js/calculators/engines/gutterlength.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/harmonicmean.js": {
+    "file": "assets/harmonicmean-0vff5O4u.js",
+    "name": "harmonicmean",
+    "src": "resources/js/calculators/engines/harmonicmean.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/heatfluxconvert.js": {
+    "file": "assets/heatfluxconvert-ByvFM9at.js",
+    "name": "heatfluxconvert",
+    "src": "resources/js/calculators/engines/heatfluxconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/heatpumpcost.js": {
+    "file": "assets/heatpumpcost-DwGJn7qe.js",
+    "name": "heatpumpcost",
+    "src": "resources/js/calculators/engines/heatpumpcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/heattransferconvert.js": {
+    "file": "assets/heattransferconvert-DjtBfiyU.js",
+    "name": "heattransferconvert",
+    "src": "resources/js/calculators/engines/heattransferconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/homeequity.js": {
+    "file": "assets/homeequity-CqLl3-QM.js",
+    "name": "homeequity",
+    "src": "resources/js/calculators/engines/homeequity.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/hookeslaw.js": {
+    "file": "assets/hookeslaw-C2LwXyPD.js",
+    "name": "hookeslaw",
+    "src": "resources/js/calculators/engines/hookeslaw.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/horizontaltank.js": {
+    "file": "assets/horizontaltank-mOh1s2xv.js",
+    "name": "horizontaltank",
+    "src": "resources/js/calculators/engines/horizontaltank.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/hotelrevpar.js": {
+    "file": "assets/hotelrevpar-BRlq_ziv.js",
+    "name": "hotelrevpar",
+    "src": "resources/js/calculators/engines/hotelrevpar.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/houseflipprofit.js": {
+    "file": "assets/houseflipprofit-Cq3qsC0k.js",
+    "name": "houseflipprofit",
+    "src": "resources/js/calculators/engines/houseflipprofit.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/hydrostaticpressure.js": {
+    "file": "assets/hydrostaticpressure-BWOsn9C_.js",
+    "name": "hydrostaticpressure",
+    "src": "resources/js/calculators/engines/hydrostaticpressure.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/idealgas.js": {
+    "file": "assets/idealgas-CIz2PcEg.js",
+    "name": "idealgas",
+    "src": "resources/js/calculators/engines/idealgas.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/idealtransformer.js": {
+    "file": "assets/idealtransformer-BS4MmIEj.js",
+    "name": "idealtransformer",
+    "src": "resources/js/calculators/engines/idealtransformer.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/illuminanceconvert.js": {
+    "file": "assets/illuminanceconvert-BmftAdLx.js",
+    "name": "illuminanceconvert",
+    "src": "resources/js/calculators/engines/illuminanceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/imageresize.js": {
+    "file": "assets/imageresize-B6GUYUNP.js",
+    "name": "imageresize",
+    "src": "resources/js/calculators/engines/imageresize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/inductanceconvert.js": {
+    "file": "assets/inductanceconvert-CxLQo7EB.js",
+    "name": "inductanceconvert",
+    "src": "resources/js/calculators/engines/inductanceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/inductivereactance.js": {
+    "file": "assets/inductivereactance-AOo_KTPj.js",
+    "name": "inductivereactance",
+    "src": "resources/js/calculators/engines/inductivereactance.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/inductorenergy.js": {
+    "file": "assets/inductorenergy-p-NE5wGR.js",
+    "name": "inductorenergy",
+    "src": "resources/js/calculators/engines/inductorenergy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/inflation.js": {
+    "file": "assets/inflation-NbqoxMc1.js",
+    "name": "inflation",
+    "src": "resources/js/calculators/engines/inflation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/insulationcost.js": {
+    "file": "assets/insulationcost-BzgXmslG.js",
+    "name": "insulationcost",
+    "src": "resources/js/calculators/engines/insulationcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/insulationrvalue.js": {
+    "file": "assets/insulationrvalue-K4xwVzYs.js",
+    "name": "insulationrvalue",
+    "src": "resources/js/calculators/engines/insulationrvalue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/interestcoverage.js": {
+    "file": "assets/interestcoverage-B0VsdQhb.js",
+    "name": "interestcoverage",
+    "src": "resources/js/calculators/engines/interestcoverage.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/interestcoverageratio.js": {
+    "file": "assets/interestcoverageratio-ClhayCfP.js",
+    "name": "interestcoverageratio",
+    "src": "resources/js/calculators/engines/interestcoverageratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/interestonlypayment.js": {
+    "file": "assets/interestonlypayment-BldlpIUE.js",
+    "name": "interestonlypayment",
+    "src": "resources/js/calculators/engines/interestonlypayment.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/internetdatausage.js": {
+    "file": "assets/internetdatausage-Bkm91O0A.js",
+    "name": "internetdatausage",
+    "src": "resources/js/calculators/engines/internetdatausage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/inventorydays.js": {
+    "file": "assets/inventorydays-CMWqP2Nc.js",
+    "name": "inventorydays",
+    "src": "resources/js/calculators/engines/inventorydays.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/inventoryfillrate.js": {
+    "file": "assets/inventoryfillrate-CqUWlJla.js",
+    "name": "inventoryfillrate",
+    "src": "resources/js/calculators/engines/inventoryfillrate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/inventoryshrinkage.js": {
+    "file": "assets/inventoryshrinkage-C2ERdMwo.js",
+    "name": "inventoryshrinkage",
+    "src": "resources/js/calculators/engines/inventoryshrinkage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/inventoryturnover.js": {
+    "file": "assets/inventoryturnover-DhXE1RTh.js",
+    "name": "inventoryturnover",
+    "src": "resources/js/calculators/engines/inventoryturnover.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/investmentfeeimpact.js": {
+    "file": "assets/investmentfeeimpact-D5VQhxuU.js",
+    "name": "investmentfeeimpact",
+    "src": "resources/js/calculators/engines/investmentfeeimpact.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/iqr.js": {
+    "file": "assets/iqr-D2bKz5CU.js",
+    "name": "iqr",
+    "src": "resources/js/calculators/engines/iqr.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/irr.js": {
+    "file": "assets/irr-BvBMDMJN.js",
+    "name": "irr",
+    "src": "resources/js/calculators/engines/irr.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/jointcompound.js": {
+    "file": "assets/jointcompound-BgUmsv07.js",
+    "name": "jointcompound",
+    "src": "resources/js/calculators/engines/jointcompound.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/kinematicviscosityconvert.js": {
+    "file": "assets/kinematicviscosityconvert-D3Cn9Z3E.js",
+    "name": "kinematicviscosityconvert",
+    "src": "resources/js/calculators/engines/kinematicviscosityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/kinetic.js": {
+    "file": "assets/kinetic-C_Y_Zxox.js",
+    "name": "kinetic",
+    "src": "resources/js/calculators/engines/kinetic.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/laborcost.js": {
+    "file": "assets/laborcost-D9Jn78Bq.js",
+    "name": "laborcost",
+    "src": "resources/js/calculators/engines/laborcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/landedcost.js": {
+    "file": "assets/landedcost-B68VyyMD.js",
+    "name": "landedcost",
+    "src": "resources/js/calculators/engines/landedcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/landscapefabric.js": {
+    "file": "assets/landscapefabric-BNZn-2C9.js",
+    "name": "landscapefabric",
+    "src": "resources/js/calculators/engines/landscapefabric.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/landscapingcost.js": {
+    "file": "assets/landscapingcost-kqQYwuC8.js",
+    "name": "landscapingcost",
+    "src": "resources/js/calculators/engines/landscapingcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/laptime.js": {
+    "file": "assets/laptime-CRrsnsd_.js",
+    "name": "laptime",
+    "src": "resources/js/calculators/engines/laptime.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/laundrycost.js": {
+    "file": "assets/laundrycost-YL9D2teP.js",
+    "name": "laundrycost",
+    "src": "resources/js/calculators/engines/laundrycost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/lawnmowingtime.js": {
+    "file": "assets/lawnmowingtime-OnZR8MTT.js",
+    "name": "lawnmowingtime",
+    "src": "resources/js/calculators/engines/lawnmowingtime.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/lcresonance.js": {
+    "file": "assets/lcresonance-B_SmK8tn.js",
+    "name": "lcresonance",
+    "src": "resources/js/calculators/engines/lcresonance.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/length-converter.js": {
+    "file": "assets/length-converter-C5Do7TsZ.js",
+    "name": "length-converter",
+    "src": "resources/js/calculators/engines/length-converter.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/linearinterpolation.js": {
+    "file": "assets/linearinterpolation-B27RiRLT.js",
+    "name": "linearinterpolation",
+    "src": "resources/js/calculators/engines/linearinterpolation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/loan-comparison.js": {
+    "file": "assets/loan-comparison-Ccs94yNl.js",
+    "name": "loan-comparison",
+    "src": "resources/js/calculators/engines/loan-comparison.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/loan-payoff.js": {
+    "file": "assets/loan-payoff-sFdkdiUO.js",
+    "name": "loan-payoff",
+    "src": "resources/js/calculators/engines/loan-payoff.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/loan.js?v=152": {
+    "file": "assets/loan-Cm8V5b_n.js",
+    "name": "loan",
+    "src": "resources/js/calculators/engines/loan.js?v=152",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/loanamount.js": {
+    "file": "assets/loanamount-C1NbDTuq.js",
+    "name": "loanamount",
+    "src": "resources/js/calculators/engines/loanamount.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/loanoriginationfee.js": {
+    "file": "assets/loanoriginationfee-Dym0JUbE.js",
+    "name": "loanoriginationfee",
+    "src": "resources/js/calculators/engines/loanoriginationfee.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/loanpaymentbreakdown.js": {
+    "file": "assets/loanpaymentbreakdown-D2rgNhtV.js",
+    "name": "loanpaymentbreakdown",
+    "src": "resources/js/calculators/engines/loanpaymentbreakdown.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/loantovalue.js": {
+    "file": "assets/loantovalue-BVkxhf3u.js",
+    "name": "loantovalue",
+    "src": "resources/js/calculators/engines/loantovalue.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/logarithm.js": {
+    "file": "assets/logarithm-CRI-1zsE.js",
+    "name": "logarithm",
+    "src": "resources/js/calculators/engines/logarithm.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/luggageallowance.js": {
+    "file": "assets/luggageallowance-BQ12fGwK.js",
+    "name": "luggageallowance",
+    "src": "resources/js/calculators/engines/luggageallowance.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/lumbercost.js": {
+    "file": "assets/lumbercost-BkWJO3XI.js",
+    "name": "lumbercost",
+    "src": "resources/js/calculators/engines/lumbercost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/luminanceconvert.js": {
+    "file": "assets/luminanceconvert-C5IdN_7k.js",
+    "name": "luminanceconvert",
+    "src": "resources/js/calculators/engines/luminanceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/magneticdensityconvert.js": {
+    "file": "assets/magneticdensityconvert-ml1-FWIA.js",
+    "name": "magneticdensityconvert",
+    "src": "resources/js/calculators/engines/magneticdensityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/magneticfluxconvert.js": {
+    "file": "assets/magneticfluxconvert-qA_OPy0s.js",
+    "name": "magneticfluxconvert",
+    "src": "resources/js/calculators/engines/magneticfluxconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/manufacturingyield.js": {
+    "file": "assets/manufacturingyield-BKvrtztf.js",
+    "name": "manufacturingyield",
+    "src": "resources/js/calculators/engines/manufacturingyield.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/markup.js": {
+    "file": "assets/markup-DJl9cJe5.js",
+    "name": "markup",
+    "src": "resources/js/calculators/engines/markup.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/massconcentrationconvert.js": {
+    "file": "assets/massconcentrationconvert-KIPFd8D0.js",
+    "name": "massconcentrationconvert",
+    "src": "resources/js/calculators/engines/massconcentrationconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/massflowconvert.js": {
+    "file": "assets/massflowconvert-bui7kXkz.js",
+    "name": "massflowconvert",
+    "src": "resources/js/calculators/engines/massflowconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/materialwastecost.js": {
+    "file": "assets/materialwastecost-BnEwgQFN.js",
+    "name": "materialwastecost",
+    "src": "resources/js/calculators/engines/materialwastecost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/matrixadd.js": {
+    "file": "assets/matrixadd-CVhlGlq7.js",
+    "name": "matrixadd",
+    "src": "resources/js/calculators/engines/matrixadd.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/matrixdeterminant.js": {
+    "file": "assets/matrixdeterminant-Btl5f32V.js",
+    "name": "matrixdeterminant",
+    "src": "resources/js/calculators/engines/matrixdeterminant.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/matrixinverse.js": {
+    "file": "assets/matrixinverse-DmnEmQNU.js",
+    "name": "matrixinverse",
+    "src": "resources/js/calculators/engines/matrixinverse.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/matrixmultiply.js": {
+    "file": "assets/matrixmultiply-D0bhKTi4.js",
+    "name": "matrixmultiply",
+    "src": "resources/js/calculators/engines/matrixmultiply.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/matrixscalar.js": {
+    "file": "assets/matrixscalar-BLAW2O69.js",
+    "name": "matrixscalar",
+    "src": "resources/js/calculators/engines/matrixscalar.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/matrixtrace.js": {
+    "file": "assets/matrixtrace-Bzc9_rEg.js",
+    "name": "matrixtrace",
+    "src": "resources/js/calculators/engines/matrixtrace.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/matrixtranspose.js": {
+    "file": "assets/matrixtranspose-C34nBEMO.js",
+    "name": "matrixtranspose",
+    "src": "resources/js/calculators/engines/matrixtranspose.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/meanabsdev.js": {
+    "file": "assets/meanabsdev-NP7AgzL8.js",
+    "name": "meanabsdev",
+    "src": "resources/js/calculators/engines/meanabsdev.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/medianabsdev.js": {
+    "file": "assets/medianabsdev-BHwErddA.js",
+    "name": "medianabsdev",
+    "src": "resources/js/calculators/engines/medianabsdev.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/meetingcost.js": {
+    "file": "assets/meetingcost-B_m5onW6.js",
+    "name": "meetingcost",
+    "src": "resources/js/calculators/engines/meetingcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/midpoint.js": {
+    "file": "assets/midpoint-CiFoOZoT.js",
+    "name": "midpoint",
+    "src": "resources/js/calculators/engines/midpoint.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/mobileplancost.js": {
+    "file": "assets/mobileplancost-Dxjjc9Sc.js",
+    "name": "mobileplancost",
+    "src": "resources/js/calculators/engines/mobileplancost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/molarconcentrationconvert.js": {
+    "file": "assets/molarconcentrationconvert-BoOjA_pr.js",
+    "name": "molarconcentrationconvert",
+    "src": "resources/js/calculators/engines/molarconcentrationconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/momentofinertiaconvert.js": {
+    "file": "assets/momentofinertiaconvert-DMY5PcwQ.js",
+    "name": "momentofinertiaconvert",
+    "src": "resources/js/calculators/engines/momentofinertiaconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/momentum.js": {
+    "file": "assets/momentum-DTQ5UkGh.js",
+    "name": "momentum",
+    "src": "resources/js/calculators/engines/momentum.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/monthlybudget.js": {
+    "file": "assets/monthlybudget-Bi86Pvwo.js",
+    "name": "monthlybudget",
+    "src": "resources/js/calculators/engines/monthlybudget.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/monthlycashflow.js": {
+    "file": "assets/monthlycashflow-DTtFG6Pk.js",
+    "name": "monthlycashflow",
+    "src": "resources/js/calculators/engines/monthlycashflow.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/monthlyrecurringrevenue.js": {
+    "file": "assets/monthlyrecurringrevenue-dfFVJ_zV.js",
+    "name": "monthlyrecurringrevenue",
+    "src": "resources/js/calculators/engines/monthlyrecurringrevenue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/mortgage.js": {
+    "file": "assets/mortgage-DjqL5vS5.js",
+    "name": "mortgage",
+    "src": "resources/js/calculators/engines/mortgage.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/mortgageclosingcost.js": {
+    "file": "assets/mortgageclosingcost-Db1k4Ox-.js",
+    "name": "mortgageclosingcost",
+    "src": "resources/js/calculators/engines/mortgageclosingcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/mortgageescrow.js": {
+    "file": "assets/mortgageescrow-D783vv8-.js",
+    "name": "mortgageescrow",
+    "src": "resources/js/calculators/engines/mortgageescrow.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/mortgageoffset.js": {
+    "file": "assets/mortgageoffset-Bn8fIUcY.js",
+    "name": "mortgageoffset",
+    "src": "resources/js/calculators/engines/mortgageoffset.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/mortgagepointsbreakeven.js": {
+    "file": "assets/mortgagepointsbreakeven-DX0VVGnb.js",
+    "name": "mortgagepointsbreakeven",
+    "src": "resources/js/calculators/engines/mortgagepointsbreakeven.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/moveincost.js": {
+    "file": "assets/moveincost-q3NdToQX.js",
+    "name": "moveincost",
+    "src": "resources/js/calculators/engines/moveincost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/mulch.js": {
+    "file": "assets/mulch-7T-c0pXl.js",
+    "name": "mulch",
+    "src": "resources/js/calculators/engines/mulch.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/netrevenueretention.js": {
+    "file": "assets/netrevenueretention-BkhcLO9r.js",
+    "name": "netrevenueretention",
+    "src": "resources/js/calculators/engines/netrevenueretention.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/networth.js": {
+    "file": "assets/networth-tMpEqo4Z.js",
+    "name": "networth",
+    "src": "resources/js/calculators/engines/networth.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/newtongravitation.js": {
+    "file": "assets/newtongravitation-CyuxTopE.js",
+    "name": "newtongravitation",
+    "src": "resources/js/calculators/engines/newtongravitation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/npv.js": {
+    "file": "assets/npv-JyKmZg37.js",
+    "name": "npv",
+    "src": "resources/js/calculators/engines/npv.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/oee.js": {
+    "file": "assets/oee-Dw6oo7S0.js",
+    "name": "oee",
+    "src": "resources/js/calculators/engines/oee.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/ohm.js": {
+    "file": "assets/ohm-DD1wy30w.js",
+    "name": "ohm",
+    "src": "resources/js/calculators/engines/ohm.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/operatingcashflowratio.js": {
+    "file": "assets/operatingcashflowratio-BMiQJwAe.js",
+    "name": "operatingcashflowratio",
+    "src": "resources/js/calculators/engines/operatingcashflowratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/operatingmargin.js": {
+    "file": "assets/operatingmargin-DpblvCO8.js",
+    "name": "operatingmargin",
+    "src": "resources/js/calculators/engines/operatingmargin.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/orbitalvelocity.js": {
+    "file": "assets/orbitalvelocity-CTVz0lQX.js",
+    "name": "orbitalvelocity",
+    "src": "resources/js/calculators/engines/orbitalvelocity.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/overtimepay.js": {
+    "file": "assets/overtimepay-CXEmIwE2.js",
+    "name": "overtimepay",
+    "src": "resources/js/calculators/engines/overtimepay.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/pace.js": {
+    "file": "assets/pace-BbkGCkeu.js",
+    "name": "pace",
+    "src": "resources/js/calculators/engines/pace.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pagerpm.js": {
+    "file": "assets/pagerpm-DjnbDWa6.js",
+    "name": "pagerpm",
+    "src": "resources/js/calculators/engines/pagerpm.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/paint.js": {
+    "file": "assets/paint-DNNv5VuV.js",
+    "name": "paint",
+    "src": "resources/js/calculators/engines/paint.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/paintcost.js": {
+    "file": "assets/paintcost-CoMPaYMn.js",
+    "name": "paintcost",
+    "src": "resources/js/calculators/engines/paintcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/palletlayers.js": {
+    "file": "assets/palletlayers-CgG4KzLa.js",
+    "name": "palletlayers",
+    "src": "resources/js/calculators/engines/palletlayers.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/paperweight.js": {
+    "file": "assets/paperweight-Djs9hM3i.js",
+    "name": "paperweight",
+    "src": "resources/js/calculators/engines/paperweight.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/parallelogram.js": {
+    "file": "assets/parallelogram-CI8tcGBl.js",
+    "name": "parallelogram",
+    "src": "resources/js/calculators/engines/parallelogram.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/parkingcost.js": {
+    "file": "assets/parkingcost-R99WlrXu.js",
+    "name": "parkingcost",
+    "src": "resources/js/calculators/engines/parkingcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/paver.js": {
+    "file": "assets/paver-CCmTSI3V.js",
+    "name": "paver",
+    "src": "resources/js/calculators/engines/paver.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pavingcost.js": {
+    "file": "assets/pavingcost-i9K-FxOH.js",
+    "name": "pavingcost",
+    "src": "resources/js/calculators/engines/pavingcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/payablesturnover.js": {
+    "file": "assets/payablesturnover-mlCDL0Qu.js",
+    "name": "payablesturnover",
+    "src": "resources/js/calculators/engines/payablesturnover.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/payback-period.js": {
+    "file": "assets/payback-period-DqurbNtL.js",
+    "name": "payback-period",
+    "src": "resources/js/calculators/engines/payback-period.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/paymentprocessingfee.js": {
+    "file": "assets/paymentprocessingfee-DoZPKj8_.js",
+    "name": "paymentprocessingfee",
+    "src": "resources/js/calculators/engines/paymentprocessingfee.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/payraise.js": {
+    "file": "assets/payraise-Cy2id7Vr.js",
+    "name": "payraise",
+    "src": "resources/js/calculators/engines/payraise.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pegratio.js": {
+    "file": "assets/pegratio-Bg5Bvdb5.js",
+    "name": "pegratio",
+    "src": "resources/js/calculators/engines/pegratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pendulumperiod.js": {
+    "file": "assets/pendulumperiod-CFi-zfQs.js",
+    "name": "pendulumperiod",
+    "src": "resources/js/calculators/engines/pendulumperiod.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/percentage-change.js": {
+    "file": "assets/percentage-change-DMQqLTyp.js",
+    "name": "percentage-change",
+    "src": "resources/js/calculators/engines/percentage-change.js",
+    "isDynamicEntry": true
+  },
   "resources/js/calculators/engines/percentage.js": {
     "file": "assets/percentage-DkN9oiJk.js",
     "name": "percentage",
     "src": "resources/js/calculators/engines/percentage.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/percentdiff.js": {
+    "file": "assets/percentdiff-CnuldbLi.js",
+    "name": "percentdiff",
+    "src": "resources/js/calculators/engines/percentdiff.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/percenterror.js": {
+    "file": "assets/percenterror-DhNyS5FP.js",
+    "name": "percenterror",
+    "src": "resources/js/calculators/engines/percenterror.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/percentilerank.js": {
+    "file": "assets/percentilerank-C1310suM.js",
+    "name": "percentilerank",
+    "src": "resources/js/calculators/engines/percentilerank.js",
     "isDynamicEntry": true
   },
   "resources/js/calculators/engines/perimeter.js": {
@@ -78,16 +2860,790 @@
     "src": "resources/js/calculators/engines/perimeter.js",
     "isDynamicEntry": true
   },
+  "resources/js/calculators/engines/permutation-combination.js": {
+    "file": "assets/permutation-combination-BgerwDM-.js",
+    "name": "permutation-combination",
+    "src": "resources/js/calculators/engines/permutation-combination.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/photonenergy.js": {
+    "file": "assets/photonenergy-CSQ8sE_w.js",
+    "name": "photonenergy",
+    "src": "resources/js/calculators/engines/photonenergy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/photoprintsize.js": {
+    "file": "assets/photoprintsize-CDxQIG-Y.js",
+    "name": "photoprintsize",
+    "src": "resources/js/calculators/engines/photoprintsize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/pipeflow.js": {
+    "file": "assets/pipeflow-BjfILN6e.js",
+    "name": "pipeflow",
+    "src": "resources/js/calculators/engines/pipeflow.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/pipevolume.js": {
+    "file": "assets/pipevolume-BulrOVPp.js",
+    "name": "pipevolume",
+    "src": "resources/js/calculators/engines/pipevolume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pixeldensity.js": {
+    "file": "assets/pixeldensity-0JgCqia2.js",
+    "name": "pixeldensity",
+    "src": "resources/js/calculators/engines/pixeldensity.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/plastervolume.js": {
+    "file": "assets/plastervolume-BAnxT8_7.js",
+    "name": "plastervolume",
+    "src": "resources/js/calculators/engines/plastervolume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/plywoodsheet.js": {
+    "file": "assets/plywoodsheet-CI9T6B3a.js",
+    "name": "plywoodsheet",
+    "src": "resources/js/calculators/engines/plywoodsheet.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/podcastadrevenue.js": {
+    "file": "assets/podcastadrevenue-D1zFPP6V.js",
+    "name": "podcastadrevenue",
+    "src": "resources/js/calculators/engines/podcastadrevenue.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/poissonprobability.js": {
+    "file": "assets/poissonprobability-_sHFXk0J.js",
+    "name": "poissonprobability",
+    "src": "resources/js/calculators/engines/poissonprobability.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pondliner.js": {
+    "file": "assets/pondliner-T6jgx_hV.js",
+    "name": "pondliner",
+    "src": "resources/js/calculators/engines/pondliner.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/poolfilltime.js": {
+    "file": "assets/poolfilltime-XmaPI2X6.js",
+    "name": "poolfilltime",
+    "src": "resources/js/calculators/engines/poolfilltime.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/poolturnovertime.js": {
+    "file": "assets/poolturnovertime-BKpT7ZTT.js",
+    "name": "poolturnovertime",
+    "src": "resources/js/calculators/engines/poolturnovertime.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/poolvolume.js": {
+    "file": "assets/poolvolume-Bq2A-bvo.js",
+    "name": "poolvolume",
+    "src": "resources/js/calculators/engines/poolvolume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/postholeconcrete.js": {
+    "file": "assets/postholeconcrete-Cr0h1Jhe.js",
+    "name": "postholeconcrete",
+    "src": "resources/js/calculators/engines/postholeconcrete.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/potentialenergy.js": {
+    "file": "assets/potentialenergy-DBAhF7_s.js",
+    "name": "potentialenergy",
+    "src": "resources/js/calculators/engines/potentialenergy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/power.js": {
+    "file": "assets/power-BBXEWcCt.js",
+    "name": "power",
+    "src": "resources/js/calculators/engines/power.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/powerbankcharge.js": {
+    "file": "assets/powerbankcharge-D-LvaBuH.js",
+    "name": "powerbankcharge",
+    "src": "resources/js/calculators/engines/powerbankcharge.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/powerconvert.js": {
+    "file": "assets/powerconvert-C_S68Nse.js",
+    "name": "powerconvert",
+    "src": "resources/js/calculators/engines/powerconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/presentvalue.js": {
+    "file": "assets/presentvalue-CtrC6BwD.js",
+    "name": "presentvalue",
+    "src": "resources/js/calculators/engines/presentvalue.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pressure.js": {
+    "file": "assets/pressure-COzVPikg.js",
+    "name": "pressure",
+    "src": "resources/js/calculators/engines/pressure.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pressureconvert.js": {
+    "file": "assets/pressureconvert-DZ-QaO8-.js",
+    "name": "pressureconvert",
+    "src": "resources/js/calculators/engines/pressureconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pricepersquarefoot.js": {
+    "file": "assets/pricepersquarefoot-7iF9Yaac.js",
+    "name": "pricepersquarefoot",
+    "src": "resources/js/calculators/engines/pricepersquarefoot.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/pricetobook.js": {
+    "file": "assets/pricetobook-BRd5m3lP.js",
+    "name": "pricetobook",
+    "src": "resources/js/calculators/engines/pricetobook.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pricetoearnings.js": {
+    "file": "assets/pricetoearnings-9bdNlNEo.js",
+    "name": "pricetoearnings",
+    "src": "resources/js/calculators/engines/pricetoearnings.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/pricetosales.js": {
+    "file": "assets/pricetosales-Viuanqh5.js",
+    "name": "pricetosales",
+    "src": "resources/js/calculators/engines/pricetosales.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/prime-factorization.js": {
+    "file": "assets/prime-factorization-Ca6pLuWi.js",
+    "name": "prime-factorization",
+    "src": "resources/js/calculators/engines/prime-factorization.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/printfilamentcost.js": {
+    "file": "assets/printfilamentcost-AyRwPsQE.js",
+    "name": "printfilamentcost",
+    "src": "resources/js/calculators/engines/printfilamentcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/printingcost.js": {
+    "file": "assets/printingcost-C7_OSj5H.js",
+    "name": "printingcost",
+    "src": "resources/js/calculators/engines/printingcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/productreturnrate.js": {
+    "file": "assets/productreturnrate-DJjZ8kdA.js",
+    "name": "productreturnrate",
+    "src": "resources/js/calculators/engines/productreturnrate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/profit-margin.js": {
+    "file": "assets/profit-margin-BpF9-TlW.js",
+    "name": "profit-margin",
+    "src": "resources/js/calculators/engines/profit-margin.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/profitperorder.js": {
+    "file": "assets/profitperorder-CU59tWtK.js",
+    "name": "profitperorder",
+    "src": "resources/js/calculators/engines/profitperorder.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/projectcostestimate.js": {
+    "file": "assets/projectcostestimate-sBSzyWKP.js",
+    "name": "projectcostestimate",
+    "src": "resources/js/calculators/engines/projectcostestimate.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/projectilemotion.js": {
+    "file": "assets/projectilemotion-CXTUwgV5.js",
+    "name": "projectilemotion",
+    "src": "resources/js/calculators/engines/projectilemotion.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/propertytax.js": {
+    "file": "assets/propertytax-D8LPjYbo.js",
+    "name": "propertytax",
+    "src": "resources/js/calculators/engines/propertytax.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/proratedrent.js": {
+    "file": "assets/proratedrent-CAn5t7Pm.js",
+    "name": "proratedrent",
+    "src": "resources/js/calculators/engines/proratedrent.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/ptoaccrual.js": {
+    "file": "assets/ptoaccrual-DGmKE_S2.js",
+    "name": "ptoaccrual",
+    "src": "resources/js/calculators/engines/ptoaccrual.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
   "resources/js/calculators/engines/pythagorean.js": {
     "file": "assets/pythagorean-GVNVHDXI.js",
     "name": "pythagorean",
     "src": "resources/js/calculators/engines/pythagorean.js",
     "isDynamicEntry": true
   },
+  "resources/js/calculators/engines/quadratic.js": {
+    "file": "assets/quadratic-CCIo8MLb.js",
+    "name": "quadratic",
+    "src": "resources/js/calculators/engines/quadratic.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/quickratio.js": {
+    "file": "assets/quickratio-CzI06OTe.js",
+    "name": "quickratio",
+    "src": "resources/js/calculators/engines/quickratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/racepredict.js": {
+    "file": "assets/racepredict-BZCszs5G.js",
+    "name": "racepredict",
+    "src": "resources/js/calculators/engines/racepredict.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rainwatercollection.js": {
+    "file": "assets/rainwatercollection-E8hlABiW.js",
+    "name": "rainwatercollection",
+    "src": "resources/js/calculators/engines/rainwatercollection.js",
+    "isDynamicEntry": true
+  },
   "resources/js/calculators/engines/ratio.js": {
     "file": "assets/ratio-BYt1EZIi.js",
     "name": "ratio",
     "src": "resources/js/calculators/engines/ratio.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rawimagesize.js": {
+    "file": "assets/rawimagesize-D1wjBRJF.js",
+    "name": "rawimagesize",
+    "src": "resources/js/calculators/engines/rawimagesize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/rctimeconstant.js": {
+    "file": "assets/rctimeconstant-fS_auPi0.js",
+    "name": "rctimeconstant",
+    "src": "resources/js/calculators/engines/rctimeconstant.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/readingtime.js": {
+    "file": "assets/readingtime-BMhrUlql.js",
+    "name": "readingtime",
+    "src": "resources/js/calculators/engines/readingtime.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/realreturn.js": {
+    "file": "assets/realreturn-CzHsAWSg.js",
+    "name": "realreturn",
+    "src": "resources/js/calculators/engines/realreturn.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/rebar.js": {
+    "file": "assets/rebar-0oJlTsxs.js",
+    "name": "rebar",
+    "src": "resources/js/calculators/engines/rebar.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/receivableaging.js": {
+    "file": "assets/receivableaging-NPzG-sNN.js",
+    "name": "receivableaging",
+    "src": "resources/js/calculators/engines/receivableaging.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/receivablesturnover.js": {
+    "file": "assets/receivablesturnover-CvYvfVqO.js",
+    "name": "receivablesturnover",
+    "src": "resources/js/calculators/engines/receivablesturnover.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/recipescaling.js": {
+    "file": "assets/recipescaling-78BFHwJk.js",
+    "name": "recipescaling",
+    "src": "resources/js/calculators/engines/recipescaling.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/rectprism.js": {
+    "file": "assets/rectprism-BkvsQM5f.js",
+    "name": "rectprism",
+    "src": "resources/js/calculators/engines/rectprism.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/refinancebreakeven.js": {
+    "file": "assets/refinancebreakeven-Hg4BzyW-.js",
+    "name": "refinancebreakeven",
+    "src": "resources/js/calculators/engines/refinancebreakeven.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/regularpolygon.js": {
+    "file": "assets/regularpolygon-Bk6rgrRK.js",
+    "name": "regularpolygon",
+    "src": "resources/js/calculators/engines/regularpolygon.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rent-vs-buy.js": {
+    "file": "assets/rent-vs-buy-zyvyle7Z.js",
+    "name": "rent-vs-buy",
+    "src": "resources/js/calculators/engines/rent-vs-buy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rentaffordability.js": {
+    "file": "assets/rentaffordability-DjDONSlp.js",
+    "name": "rentaffordability",
+    "src": "resources/js/calculators/engines/rentaffordability.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/rentalcashflow.js": {
+    "file": "assets/rentalcashflow-Dyu9_Ed9.js",
+    "name": "rentalcashflow",
+    "src": "resources/js/calculators/engines/rentalcashflow.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/rentalyield.js": {
+    "file": "assets/rentalyield-BKzps5RT.js",
+    "name": "rentalyield",
+    "src": "resources/js/calculators/engines/rentalyield.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/rentincrease.js": {
+    "file": "assets/rentincrease-DaQ_KlqA.js",
+    "name": "rentincrease",
+    "src": "resources/js/calculators/engines/rentincrease.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/rentpersquarefoot.js": {
+    "file": "assets/rentpersquarefoot-BQjz_mC-.js",
+    "name": "rentpersquarefoot",
+    "src": "resources/js/calculators/engines/rentpersquarefoot.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/rentsplitroomsize.js": {
+    "file": "assets/rentsplitroomsize-aNoN1Ydp.js",
+    "name": "rentsplitroomsize",
+    "src": "resources/js/calculators/engines/rentsplitroomsize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/reorderpoint.js": {
+    "file": "assets/reorderpoint-C2HHMgDZ.js",
+    "name": "reorderpoint",
+    "src": "resources/js/calculators/engines/reorderpoint.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/resistanceconvert.js": {
+    "file": "assets/resistanceconvert-Dcjl-i2C.js",
+    "name": "resistanceconvert",
+    "src": "resources/js/calculators/engines/resistanceconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/resistivityconvert.js": {
+    "file": "assets/resistivityconvert-BHBPSzLb.js",
+    "name": "resistivityconvert",
+    "src": "resources/js/calculators/engines/resistivityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/resistorcombination.js": {
+    "file": "assets/resistorcombination-BkbJ_9S6.js",
+    "name": "resistorcombination",
+    "src": "resources/js/calculators/engines/resistorcombination.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/restaurantfoodcost.js": {
+    "file": "assets/restaurantfoodcost-B6RaAnjU.js",
+    "name": "restaurantfoodcost",
+    "src": "resources/js/calculators/engines/restaurantfoodcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/restauranttables.js": {
+    "file": "assets/restauranttables-BEc-3z32.js",
+    "name": "restauranttables",
+    "src": "resources/js/calculators/engines/restauranttables.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/retainingwallblocks.js": {
+    "file": "assets/retainingwallblocks-tivMWcqZ.js",
+    "name": "retainingwallblocks",
+    "src": "resources/js/calculators/engines/retainingwallblocks.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/retirement-growth.js": {
+    "file": "assets/retirement-growth-DtJwrpvT.js",
+    "name": "retirement-growth",
+    "src": "resources/js/calculators/engines/retirement-growth.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/returnonassets.js": {
+    "file": "assets/returnonassets-C7IaXW53.js",
+    "name": "returnonassets",
+    "src": "resources/js/calculators/engines/returnonassets.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/returnonequity.js": {
+    "file": "assets/returnonequity-C2PkSHso.js",
+    "name": "returnonequity",
+    "src": "resources/js/calculators/engines/returnonequity.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/revenueperemployee.js": {
+    "file": "assets/revenueperemployee-C8UXCE8_.js",
+    "name": "revenueperemployee",
+    "src": "resources/js/calculators/engines/revenueperemployee.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/reynolds.js": {
+    "file": "assets/reynolds-dk9LNNDu.js",
+    "name": "reynolds",
+    "src": "resources/js/calculators/engines/reynolds.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rhombus.js": {
+    "file": "assets/rhombus-yfGXkhT8.js",
+    "name": "rhombus",
+    "src": "resources/js/calculators/engines/rhombus.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rltimeconstant.js": {
+    "file": "assets/rltimeconstant-DUKOp0Eo.js",
+    "name": "rltimeconstant",
+    "src": "resources/js/calculators/engines/rltimeconstant.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/roadtripcost.js": {
+    "file": "assets/roadtripcost-BUxzu9vF.js",
+    "name": "roadtripcost",
+    "src": "resources/js/calculators/engines/roadtripcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/roas.js": {
+    "file": "assets/roas-CzLsdF-_.js",
+    "name": "roas",
+    "src": "resources/js/calculators/engines/roas.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/roi.js": {
+    "file": "assets/roi-Dpr4XfL-.js",
+    "name": "roi",
+    "src": "resources/js/calculators/engines/roi.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/roic.js": {
+    "file": "assets/roic-Bkol0gJW.js",
+    "name": "roic",
+    "src": "resources/js/calculators/engines/roic.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rolllength.js": {
+    "file": "assets/rolllength-CYtHTo4h.js",
+    "name": "rolllength",
+    "src": "resources/js/calculators/engines/rolllength.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/roofingcost.js": {
+    "file": "assets/roofingcost-BYMFPQDl.js",
+    "name": "roofingcost",
+    "src": "resources/js/calculators/engines/roofingcost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/roofpitch.js": {
+    "file": "assets/roofpitch-UFm-bjqR.js",
+    "name": "roofpitch",
+    "src": "resources/js/calculators/engines/roofpitch.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/roofshingles.js": {
+    "file": "assets/roofshingles-DaCxyLR9.js",
+    "name": "roofshingles",
+    "src": "resources/js/calculators/engines/roofshingles.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/roofsurfacearea.js": {
+    "file": "assets/roofsurfacearea-YJnkBWHA.js",
+    "name": "roofsurfacearea",
+    "src": "resources/js/calculators/engines/roofsurfacearea.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/roofunderlayment.js": {
+    "file": "assets/roofunderlayment-vfhplqLT.js",
+    "name": "roofunderlayment",
+    "src": "resources/js/calculators/engines/roofunderlayment.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/rootmeansquare.js": {
+    "file": "assets/rootmeansquare-B4RdtSUI.js",
+    "name": "rootmeansquare",
+    "src": "resources/js/calculators/engines/rootmeansquare.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/rotationalkineticenergy.js": {
+    "file": "assets/rotationalkineticenergy-DSrvR4YV.js",
+    "name": "rotationalkineticenergy",
+    "src": "resources/js/calculators/engines/rotationalkineticenergy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/safetystock.js": {
+    "file": "assets/safetystock-C3VXkTG4.js",
+    "name": "safetystock",
+    "src": "resources/js/calculators/engines/safetystock.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/salary.js": {
+    "file": "assets/salary-BwOeMAxj.js",
+    "name": "salary",
+    "src": "resources/js/calculators/engines/salary.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/sales-tax.js": {
+    "file": "assets/sales-tax-Dk4-tLU2.js",
+    "name": "sales-tax",
+    "src": "resources/js/calculators/engines/sales-tax.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/salescommission.js": {
+    "file": "assets/salescommission-Bpb_dSvr.js",
+    "name": "salescommission",
+    "src": "resources/js/calculators/engines/salescommission.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv148-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/salesgrowth.js": {
+    "file": "assets/salesgrowth-BNgeT_rM.js",
+    "name": "salesgrowth",
+    "src": "resources/js/calculators/engines/salesgrowth.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/salesquota.js": {
+    "file": "assets/salesquota-Dk3xFU91.js",
+    "name": "salesquota",
+    "src": "resources/js/calculators/engines/salesquota.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/sandvolume.js": {
+    "file": "assets/sandvolume-CzLchSHt.js",
+    "name": "sandvolume",
+    "src": "resources/js/calculators/engines/sandvolume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/savings-goal.js": {
+    "file": "assets/savings-goal-DyYhsg4s.js",
+    "name": "savings-goal",
+    "src": "resources/js/calculators/engines/savings-goal.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/savingsrate.js": {
+    "file": "assets/savingsrate-C_3vEPge.js",
+    "name": "savingsrate",
+    "src": "resources/js/calculators/engines/savingsrate.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/scaledrawing.js": {
+    "file": "assets/scaledrawing-BuC1apd1.js",
+    "name": "scaledrawing",
+    "src": "resources/js/calculators/engines/scaledrawing.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/scientificnotation.js": {
+    "file": "assets/scientificnotation-6yXZKB59.js",
+    "name": "scientificnotation",
+    "src": "resources/js/calculators/engines/scientificnotation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/screensize.js": {
+    "file": "assets/screensize-mqssyCiL.js",
+    "name": "screensize",
+    "src": "resources/js/calculators/engines/screensize.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/sealant.js": {
+    "file": "assets/sealant-6p-v7o4F.js",
+    "name": "sealant",
+    "src": "resources/js/calculators/engines/sealant.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/sellthrough.js": {
+    "file": "assets/sellthrough-D7zWYqfq.js",
+    "name": "sellthrough",
+    "src": "resources/js/calculators/engines/sellthrough.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/showerwaterusage.js": {
+    "file": "assets/showerwaterusage-CofccWuK.js",
+    "name": "showerwaterusage",
+    "src": "resources/js/calculators/engines/showerwaterusage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/siding.js": {
+    "file": "assets/siding-CKI275Q5.js",
+    "name": "siding",
+    "src": "resources/js/calculators/engines/siding.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/simple-interest.js": {
+    "file": "assets/simple-interest-DTD5TnQQ.js",
+    "name": "simple-interest",
+    "src": "resources/js/calculators/engines/simple-interest.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/simplecompoundcomparison.js": {
+    "file": "assets/simplecompoundcomparison-BoEXSGfj.js",
+    "name": "simplecompoundcomparison",
+    "src": "resources/js/calculators/engines/simplecompoundcomparison.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/sip-growth.js": {
+    "file": "assets/sip-growth-DMmIWnVy.js",
+    "name": "sip-growth",
+    "src": "resources/js/calculators/engines/sip-growth.js",
     "isDynamicEntry": true
   },
   "resources/js/calculators/engines/slope.js": {
@@ -99,16 +3655,469 @@
       "_batch-utils-CO78waO1.js"
     ]
   },
+  "resources/js/calculators/engines/snellslaw.js": {
+    "file": "assets/snellslaw-C_aA4KgN.js",
+    "name": "snellslaw",
+    "src": "resources/js/calculators/engines/snellslaw.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/socialengagement.js": {
+    "file": "assets/socialengagement-Dy2SA1Q4.js",
+    "name": "socialengagement",
+    "src": "resources/js/calculators/engines/socialengagement.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/sod.js": {
+    "file": "assets/sod-QrYpyAqR.js",
+    "name": "sod",
+    "src": "resources/js/calculators/engines/sod.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/solaroutput.js": {
+    "file": "assets/solaroutput-DmT198B-.js",
+    "name": "solaroutput",
+    "src": "resources/js/calculators/engines/solaroutput.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/solarpayback.js": {
+    "file": "assets/solarpayback-4Cuv_aXO.js",
+    "name": "solarpayback",
+    "src": "resources/js/calculators/engines/solarpayback.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/specificheat.js": {
+    "file": "assets/specificheat-C1ZW_Hct.js",
+    "name": "specificheat",
+    "src": "resources/js/calculators/engines/specificheat.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/specificheatconvert.js": {
+    "file": "assets/specificheatconvert-C4ztSi8G.js",
+    "name": "specificheatconvert",
+    "src": "resources/js/calculators/engines/specificheatconvert.js",
+    "isDynamicEntry": true
+  },
   "resources/js/calculators/engines/speed-distance-time.js": {
     "file": "assets/speed-distance-time-BwDlOUmr.js",
     "name": "speed-distance-time",
     "src": "resources/js/calculators/engines/speed-distance-time.js",
     "isDynamicEntry": true
   },
+  "resources/js/calculators/engines/speedconvert.js": {
+    "file": "assets/speedconvert-BuSI9nuK.js",
+    "name": "speedconvert",
+    "src": "resources/js/calculators/engines/speedconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/speedofsound.js": {
+    "file": "assets/speedofsound-CTxCHFO-.js",
+    "name": "speedofsound",
+    "src": "resources/js/calculators/engines/speedofsound.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/sphere.js": {
+    "file": "assets/sphere-Fj73knPK.js",
+    "name": "sphere",
+    "src": "resources/js/calculators/engines/sphere.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/sphericalcap.js": {
+    "file": "assets/sphericalcap-CVmNBe2j.js",
+    "name": "sphericalcap",
+    "src": "resources/js/calculators/engines/sphericalcap.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/splits.js": {
+    "file": "assets/splits-FdlviJNA.js",
+    "name": "splits",
+    "src": "resources/js/calculators/engines/splits.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/springenergy.js": {
+    "file": "assets/springenergy-CR4otUcj.js",
+    "name": "springenergy",
+    "src": "resources/js/calculators/engines/springenergy.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/springperiod.js": {
+    "file": "assets/springperiod-Esg7bzV9.js",
+    "name": "springperiod",
+    "src": "resources/js/calculators/engines/springperiod.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/sprinklerwateruse.js": {
+    "file": "assets/sprinklerwateruse-Us9Y0XhB.js",
+    "name": "sprinklerwateruse",
+    "src": "resources/js/calculators/engines/sprinklerwateruse.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/stair.js": {
+    "file": "assets/stair-Dhg7-xQr.js",
+    "name": "stair",
+    "src": "resources/js/calculators/engines/stair.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/staircarpet.js": {
+    "file": "assets/staircarpet-DNU53q0D.js",
+    "name": "staircarpet",
+    "src": "resources/js/calculators/engines/staircarpet.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/standard-deviation.js": {
+    "file": "assets/standard-deviation-CQ9S1Cdf.js",
+    "name": "standard-deviation",
+    "src": "resources/js/calculators/engines/standard-deviation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/standarderror.js": {
+    "file": "assets/standarderror-B2V-Ebzb.js",
+    "name": "standarderror",
+    "src": "resources/js/calculators/engines/standarderror.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/steplength.js": {
+    "file": "assets/steplength-D2pBLlQY.js",
+    "name": "steplength",
+    "src": "resources/js/calculators/engines/steplength.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/stockcoverage.js": {
+    "file": "assets/stockcoverage-eAMXWoJx.js",
+    "name": "stockcoverage",
+    "src": "resources/js/calculators/engines/stockcoverage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/stockprofit.js": {
+    "file": "assets/stockprofit-_IgZ2Bce.js",
+    "name": "stockprofit",
+    "src": "resources/js/calculators/engines/stockprofit.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/stocksplit.js": {
+    "file": "assets/stocksplit-BRMBh-nD.js",
+    "name": "stocksplit",
+    "src": "resources/js/calculators/engines/stocksplit.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/straightlinedepreciation.js": {
+    "file": "assets/straightlinedepreciation-D0SZNzFv.js",
+    "name": "straightlinedepreciation",
+    "src": "resources/js/calculators/engines/straightlinedepreciation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/subscriptionproration.js": {
+    "file": "assets/subscriptionproration-DQCx4z3p.js",
+    "name": "subscriptionproration",
+    "src": "resources/js/calculators/engines/subscriptionproration.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/surfacetensionconvert.js": {
+    "file": "assets/surfacetensionconvert-Dn2Qc-4u.js",
+    "name": "surfacetensionconvert",
+    "src": "resources/js/calculators/engines/surfacetensionconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/surveyresponse.js": {
+    "file": "assets/surveyresponse-BWnWZ3DV.js",
+    "name": "surveyresponse",
+    "src": "resources/js/calculators/engines/surveyresponse.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/surveysamplesize.js": {
+    "file": "assets/surveysamplesize-BOx0OJBz.js",
+    "name": "surveysamplesize",
+    "src": "resources/js/calculators/engines/surveysamplesize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/swim.js": {
+    "file": "assets/swim-CNF3cfOp.js",
+    "name": "swim",
+    "src": "resources/js/calculators/engines/swim.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/takt.js": {
+    "file": "assets/takt-CD3lUjsY.js",
+    "name": "takt",
+    "src": "resources/js/calculators/engines/takt.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/taxequivalentyield.js": {
+    "file": "assets/taxequivalentyield-BHSbBMqy.js",
+    "name": "taxequivalentyield",
+    "src": "resources/js/calculators/engines/taxequivalentyield.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/temperature.js": {
+    "file": "assets/temperature-B7mxIDU_.js",
+    "name": "temperature",
+    "src": "resources/js/calculators/engines/temperature.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/thermalconductivityconvert.js": {
+    "file": "assets/thermalconductivityconvert-CEIkQM47.js",
+    "name": "thermalconductivityconvert",
+    "src": "resources/js/calculators/engines/thermalconductivityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/thermalexpansion.js": {
+    "file": "assets/thermalexpansion-2CqAquPI.js",
+    "name": "thermalexpansion",
+    "src": "resources/js/calculators/engines/thermalexpansion.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/tieredelectricitybill.js": {
+    "file": "assets/tieredelectricitybill-CQTqMvNz.js",
+    "name": "tieredelectricitybill",
+    "src": "resources/js/calculators/engines/tieredelectricitybill.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/tile.js": {
+    "file": "assets/tile-DaeziAWM.js",
+    "name": "tile",
+    "src": "resources/js/calculators/engines/tile.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/tilecost.js": {
+    "file": "assets/tilecost-DpFpEk_o.js",
+    "name": "tilecost",
+    "src": "resources/js/calculators/engines/tilecost.js",
+    "isDynamicEntry": true
+  },
   "resources/js/calculators/engines/time.js": {
     "file": "assets/time-DxaRKgK5.js",
     "name": "time",
     "src": "resources/js/calculators/engines/time.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/timeconvert.js": {
+    "file": "assets/timeconvert-CHYkCVlr.js",
+    "name": "timeconvert",
+    "src": "resources/js/calculators/engines/timeconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/timelapsemovie.js": {
+    "file": "assets/timelapsemovie-CxeTRQTX.js",
+    "name": "timelapsemovie",
+    "src": "resources/js/calculators/engines/timelapsemovie.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/tip.js": {
+    "file": "assets/tip-DT45RCci.js",
+    "name": "tip",
+    "src": "resources/js/calculators/engines/tip.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/tiresize.js": {
+    "file": "assets/tiresize-CdCHf5dB.js",
+    "name": "tiresize",
+    "src": "resources/js/calculators/engines/tiresize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/topsoil.js": {
+    "file": "assets/topsoil-DuygKhnv.js",
+    "name": "topsoil",
+    "src": "resources/js/calculators/engines/topsoil.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/torque.js": {
+    "file": "assets/torque-C_IAvyZX.js",
+    "name": "torque",
+    "src": "resources/js/calculators/engines/torque.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/torqueconvert.js": {
+    "file": "assets/torqueconvert-XWawBZNj.js",
+    "name": "torqueconvert",
+    "src": "resources/js/calculators/engines/torqueconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/tradecreditdiscount.js": {
+    "file": "assets/tradecreditdiscount-Dpcn_6x9.js",
+    "name": "tradecreditdiscount",
+    "src": "resources/js/calculators/engines/tradecreditdiscount.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/trainingvolume.js": {
+    "file": "assets/trainingvolume-oun4TXbl.js",
+    "name": "trainingvolume",
+    "src": "resources/js/calculators/engines/trainingvolume.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/trapezoid.js": {
+    "file": "assets/trapezoid-DHORgW1Y.js",
+    "name": "trapezoid",
+    "src": "resources/js/calculators/engines/trapezoid.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/travelbudget.js": {
+    "file": "assets/travelbudget-6O3a82gD.js",
+    "name": "travelbudget",
+    "src": "resources/js/calculators/engines/travelbudget.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/trenchbackfill.js": {
+    "file": "assets/trenchbackfill-9rHpmwJw.js",
+    "name": "trenchbackfill",
+    "src": "resources/js/calculators/engines/trenchbackfill.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/triangle.js": {
+    "file": "assets/triangle-jzsffOCZ.js",
+    "name": "triangle",
+    "src": "resources/js/calculators/engines/triangle.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/typingspeed.js": {
+    "file": "assets/typingspeed--gO7Dh8_.js",
+    "name": "typingspeed",
+    "src": "resources/js/calculators/engines/typingspeed.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/unit-price.js": {
+    "file": "assets/unit-price-DIIWc32n.js",
+    "name": "unit-price",
+    "src": "resources/js/calculators/engines/unit-price.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/vat.js": {
+    "file": "assets/vat-CD24-D7o.js",
+    "name": "vat",
+    "src": "resources/js/calculators/engines/vat.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/vectoradd.js": {
+    "file": "assets/vectoradd-2BCU46C4.js",
+    "name": "vectoradd",
+    "src": "resources/js/calculators/engines/vectoradd.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/vectorprojection.js": {
+    "file": "assets/vectorprojection-CNP2xLNj.js",
+    "name": "vectorprojection",
+    "src": "resources/js/calculators/engines/vectorprojection.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/vehicleleasebuy.js": {
+    "file": "assets/vehicleleasebuy-r1YzGAFF.js",
+    "name": "vehicleleasebuy",
+    "src": "resources/js/calculators/engines/vehicleleasebuy.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/vehicleownershipcost.js": {
+    "file": "assets/vehicleownershipcost-COFY3qSr.js",
+    "name": "vehicleownershipcost",
+    "src": "resources/js/calculators/engines/vehicleownershipcost.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/vehiclerpm.js": {
+    "file": "assets/vehiclerpm-DGmt1hEM.js",
+    "name": "vehiclerpm",
+    "src": "resources/js/calculators/engines/vehiclerpm.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/videofilesize.js": {
+    "file": "assets/videofilesize--elzl4x6.js",
+    "name": "videofilesize",
+    "src": "resources/js/calculators/engines/videofilesize.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv150-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/videowatchtime.js": {
+    "file": "assets/videowatchtime-HdUHhehL.js",
+    "name": "videowatchtime",
+    "src": "resources/js/calculators/engines/videowatchtime.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/viscosityconvert.js": {
+    "file": "assets/viscosityconvert-rp0flWUK.js",
+    "name": "viscosityconvert",
+    "src": "resources/js/calculators/engines/viscosityconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/voltageconvert.js": {
+    "file": "assets/voltageconvert-QyOSq_KE.js",
+    "name": "voltageconvert",
+    "src": "resources/js/calculators/engines/voltageconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/volume-converter.js": {
+    "file": "assets/volume-converter-2q4AR3DP.js",
+    "name": "volume-converter",
+    "src": "resources/js/calculators/engines/volume-converter.js",
     "isDynamicEntry": true
   },
   "resources/js/calculators/engines/volume.js": {
@@ -119,5 +4128,137 @@
     "imports": [
       "_batch-utils-CO78waO1.js"
     ]
+  },
+  "resources/js/calculators/engines/volumetricheatconvert.js": {
+    "file": "assets/volumetricheatconvert-D8oDk5yj.js",
+    "name": "volumetricheatconvert",
+    "src": "resources/js/calculators/engines/volumetricheatconvert.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/waistheight.js": {
+    "file": "assets/waistheight-BYzbwOAk.js",
+    "name": "waistheight",
+    "src": "resources/js/calculators/engines/waistheight.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/waisthip.js": {
+    "file": "assets/waisthip-Den_KZZv.js",
+    "name": "waisthip",
+    "src": "resources/js/calculators/engines/waisthip.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/wallpaper.js": {
+    "file": "assets/wallpaper-CDR1VJfm.js",
+    "name": "wallpaper",
+    "src": "resources/js/calculators/engines/wallpaper.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/wallpapercost.js": {
+    "file": "assets/wallpapercost-B9j5vK9B.js",
+    "name": "wallpapercost",
+    "src": "resources/js/calculators/engines/wallpapercost.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/wallstudcount.js": {
+    "file": "assets/wallstudcount-CPFASRpb.js",
+    "name": "wallstudcount",
+    "src": "resources/js/calculators/engines/wallstudcount.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv149-runtime-CCVMJEWw.js"
+    ]
+  },
+  "resources/js/calculators/engines/waterbill.js": {
+    "file": "assets/waterbill-Bl8uf1sF.js",
+    "name": "waterbill",
+    "src": "resources/js/calculators/engines/waterbill.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/waterheatingenergy.js": {
+    "file": "assets/waterheatingenergy-B5ZCBltU.js",
+    "name": "waterheatingenergy",
+    "src": "resources/js/calculators/engines/waterheatingenergy.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/wavelength.js": {
+    "file": "assets/wavelength-H7y3OG1W.js",
+    "name": "wavelength",
+    "src": "resources/js/calculators/engines/wavelength.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/websitebandwidth.js": {
+    "file": "assets/websitebandwidth-GPpKkoIe.js",
+    "name": "websitebandwidth",
+    "src": "resources/js/calculators/engines/websitebandwidth.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/weight-converter.js": {
+    "file": "assets/weight-converter-sIx8FDPx.js",
+    "name": "weight-converter",
+    "src": "resources/js/calculators/engines/weight-converter.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/weighted-average.js": {
+    "file": "assets/weighted-average-Dnq73UBq.js",
+    "name": "weighted-average",
+    "src": "resources/js/calculators/engines/weighted-average.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/weightedpipeline.js": {
+    "file": "assets/weightedpipeline-Di_546Ct.js",
+    "name": "weightedpipeline",
+    "src": "resources/js/calculators/engines/weightedpipeline.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv151-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/wheeloffset.js": {
+    "file": "assets/wheeloffset-eRmgqKIF.js",
+    "name": "wheeloffset",
+    "src": "resources/js/calculators/engines/wheeloffset.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_cgfactoryv152-runtime-D6KUa-pb.js"
+    ]
+  },
+  "resources/js/calculators/engines/winpercentage.js": {
+    "file": "assets/winpercentage-Dvr6zDAL.js",
+    "name": "winpercentage",
+    "src": "resources/js/calculators/engines/winpercentage.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/work.js": {
+    "file": "assets/work-B5EEN1Q-.js",
+    "name": "work",
+    "src": "resources/js/calculators/engines/work.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/workhours.js": {
+    "file": "assets/workhours-TdmyBF2e.js",
+    "name": "workhours",
+    "src": "resources/js/calculators/engines/workhours.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/workingcapital.js": {
+    "file": "assets/workingcapital-CijLIE9t.js",
+    "name": "workingcapital",
+    "src": "resources/js/calculators/engines/workingcapital.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/calculators/engines/zscore.js": {
+    "file": "assets/zscore-D6IAaXBL.js",
+    "name": "zscore",
+    "src": "resources/js/calculators/engines/zscore.js",
+    "isDynamicEntry": true
   }
 }
