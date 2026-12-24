@@ -16,8 +16,47 @@ function init(){
  if(categories){drawer.querySelector('.rc-category-slot').append(categories);categories.hidden=false;for(const slot of categories.querySelectorAll('[data-menu-icon]'))slot.innerHTML=icon(slot.dataset.menuIcon);
   const search=categories.querySelector('#rc-menu-search'),groups=[...categories.querySelectorAll('.rc-category-group')],empty=categories.querySelector('.rc-menu-empty');
   empty.hidden=groups.length>0;
-  search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();let total=0;for(const group of groups){let matches=0;for(const item of group.querySelectorAll('li')){const show=item.textContent.toLowerCase().includes(q);item.hidden=!show;if(show)matches++;}group.hidden=matches===0;group.open=q.length>0&&matches>0;total+=matches;}empty.hidden=total>0;});
-  for(const link of categories.querySelectorAll('[data-menu-calculator]'))if(new URL(link.href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,''))link.setAttribute('aria-current','page');
+  // V165: initial HTML contains only category links plus compact inert JSON.
+  // Read rows only when the visitor expands a category or searches.
+  let payload;
+  const populated=new WeakSet(),activePath=location.pathname.replace(/\/$/,'');
+  function rows(){
+   if(payload!==undefined)return payload;
+   try{payload=JSON.parse(categories.querySelector('#rc-menu-data')?.textContent||'{}');}
+   catch{payload={};}
+   return payload;
+  }
+  function populateGroup(group){
+   if(populated.has(group))return;
+   populated.add(group);
+   const entries=rows()?.[group.dataset.menuGroup];
+   if(!Array.isArray(entries))return;
+   const list=group.querySelector('ul'),fragment=document.createDocumentFragment();
+   for(const row of entries){
+    if(!Array.isArray(row)||typeof row[0]!=='string'||typeof row[1]!=='string')continue;
+    let url;try{url=new URL(row[1],location.href);}catch{continue;}
+    if(!['http:','https:'].includes(url.protocol)||url.username||url.password)continue;
+    const li=document.createElement('li'),link=document.createElement('a');
+    link.href=url.href;link.textContent=row[0];link.dataset.menuCalculator='';
+    if(url.origin===location.origin&&url.pathname.replace(/\/$/,'')===activePath)link.setAttribute('aria-current','page');
+    li.append(link);fragment.append(li);
+   }
+   list.append(fragment);
+  }
+  for(const group of groups)group.addEventListener('toggle',()=>{if(group.open)populateGroup(group);});
+  search.addEventListener('input',()=>{
+   const q=search.value.trim().toLowerCase();let total=0;
+   for(const group of groups){
+    if(q)populateGroup(group);
+    let matches=0;
+    for(const item of group.querySelectorAll('li')){
+     const show=item.textContent.toLowerCase().includes(q);
+     item.hidden=!show;if(show)matches++;
+    }
+    group.hidden=matches===0;group.open=q.length>0&&matches>0;total+=matches;
+   }
+   empty.hidden=total>0;
+  });
  }
  for(const link of nav.querySelectorAll('a')){const path=new URL(link.href).pathname;const name=path.includes('guides')||link.textContent.toLowerCase().includes('guides')?'guides':link.hash||link.textContent.toLowerCase().includes('all calculators')?'all':'home';const slot=document.createElement('span');slot.className='rc-menu-nav-icon';slot.innerHTML=icon(name);link.prepend(slot);}
  let savedOverflow=null;
@@ -46,6 +85,6 @@ function init(){
  // Its skip link and copy-result features stay untouched. If V5 runs later on
  // mobile, it no longer finds navigation inside .header-inner and skips its menu.
  for(const old of inner.querySelectorAll('.rc-menu'))old.remove();
- header.dataset.rcMobileMenu='v160';if(media.addEventListener)media.addEventListener('change',arrange);else media.addListener(arrange);arrange();
+ header.dataset.rcMobileMenu='v165';if(media.addEventListener)media.addEventListener('change',arrange);else media.addListener(arrange);arrange();
 }
 if(typeof document!=='undefined')init();

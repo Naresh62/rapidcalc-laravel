@@ -6,7 +6,7 @@ use App\Models\RapidCalcPage;
 use App\Http\Controllers\RapidCalcAdminController;
 use Illuminate\Support\Facades\Route;
 Route::get('/',function () {
- $calculators=RapidCalcPage::where('published',true)->orderBy('title')->get()->keyBy('slug');
+ $calculators=collect(\App\Support\RapidCalcSilos::groups())->flatMap(fn($group)=>$group['items'])->sortBy('title')->keyBy('slug');
  $homeGuides=\App\Models\RapidCalcGuide::where('published',true)->latest('published_at')->limit(3)->get();
  return view('rapidcalc-home',compact('calculators','homeGuides'));
 })->name('rapidcalc.home');

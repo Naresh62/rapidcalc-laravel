@@ -109,7 +109,7 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 <!-- /RapidCalc preferences assets V14 -->
 <!-- RapidCalc mobile menu V14.1 -->
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-mobile-menu.css') }}?v=calculatorgrove-142">
-<script type="module" src="{{ asset('assets/js/preferences/mobile-menu.js') }}?v=160"></script>
+<script type="module" src="{{ asset('assets/js/preferences/mobile-menu.js') }}?v=165"></script>
 <!-- /RapidCalc mobile menu V14.1 -->
 <!-- RapidCalc Loan V15 -->
 @if(isset($calculator) && ($calculator['engine'] ?? null) === 'loan')
