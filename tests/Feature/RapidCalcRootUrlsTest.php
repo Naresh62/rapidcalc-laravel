@@ -35,8 +35,8 @@ class RapidCalcRootUrlsTest extends TestCase {
   $this->get('/sitemap.xml')->assertOk()->assertDontSee('/percentage-calculator/',false);
  }
  public function test_admin_cannot_create_reserved_root_slug(): void {
-  $admin=User::factory()->create();$admin->forceFill(['is_rapidcalc_admin'=>true])->save();
+  $admin=User::factory()->create();$admin->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();
   $this->actingAs($admin)->post('/admin/pages',['slug'=>'guides','category'=>'math','engine'=>'percentage','title'=>'Tool','description'=>'Description','seo_title'=>'Tool','seo_description'=>'Description','sections'=>[['heading'=>'Formula','body'=>'P / 100 * N']],'published'=>0])->assertSessionHasErrors('slug');
-  $this->assertDatabaseCount('rapidcalc_pages',0);
+  $this->assertDatabaseCount('pages',0);
  }
 }

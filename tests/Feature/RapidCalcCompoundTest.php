@@ -10,7 +10,7 @@ class RapidCalcCompoundTest extends TestCase {
   $this->artisan('rapidcalc:install-compound-interest')->assertExitCode(0);
   $page=RapidCalcPage::where('slug','compound-interest-calculator')->firstOrFail();$this->assertFalse($page->published);
   $page->update(['title'=>'My compound page']);$this->artisan('rapidcalc:install-compound-interest',['--publish'=>true])->assertExitCode(0);
-  $this->assertDatabaseCount('rapidcalc_pages',1);$page->refresh();$this->assertSame('My compound page',$page->title);$this->assertFalse($page->published);
+  $this->assertDatabaseCount('pages',1);$page->refresh();$this->assertSame('My compound page',$page->title);$this->assertFalse($page->published);
  }
  public function test_published_compound_renders_conditional_inputs_and_visual_assets(): void {
   $this->artisan('rapidcalc:install-compound-interest',['--publish'=>true])->assertExitCode(0);
@@ -28,6 +28,6 @@ class RapidCalcCompoundTest extends TestCase {
  public function test_different_engine_at_same_slug_is_preserved(): void {
   $p=new RapidCalcPage;$p->forceFill(['slug'=>'compound-interest-calculator','category'=>'finance','engine'=>'percentage','title'=>'Existing','description'=>'Existing.','seo_title'=>'Existing','seo_description'=>'Existing.','sections'=>[],'published'=>false])->save();
   $this->artisan('rapidcalc:install-compound-interest',['--publish'=>true])->assertExitCode(1);
-  $this->assertDatabaseHas('rapidcalc_pages',['id'=>$p->id,'title'=>'Existing','engine'=>'percentage','published'=>false]);
+  $this->assertDatabaseHas('pages',['id'=>$p->id,'title'=>'Existing','engine'=>'percentage','published'=>false]);
  }
 }

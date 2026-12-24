@@ -22,7 +22,7 @@ final class RapidCalcDemoAdsAdmin190Test extends TestCase
     }
     private function admin():User
     {
-        $user=User::factory()->create();$user->forceFill(['is_rapidcalc_admin'=>true])->save();return $user;
+        $user=User::factory()->create();$user->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();return $user;
     }
     private function payload(bool $enabled):array
     {
@@ -46,7 +46,7 @@ final class RapidCalcDemoAdsAdmin190Test extends TestCase
         $this->assertFalse(RapidCalcDemoAds190::enabled());
         $this->get('/')->assertDontSee('data-rc-demo-ad189=',false);
         $this->assertSame($settings,RapidCalcAdSetting::findOrFail(1)->getAttributes());
-        $this->assertDatabaseCount('rapidcalc_ads',0);
+        $this->assertDatabaseCount('ads',0);
     }
     public function test_stale_and_invalid_requests_do_not_change_mode():void
     {

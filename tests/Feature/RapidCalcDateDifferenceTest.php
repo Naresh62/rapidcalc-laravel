@@ -11,7 +11,7 @@ class RapidCalcDateDifferenceTest extends TestCase {
   $page=RapidCalcPage::where('slug','date-difference-calculator')->firstOrFail();
   $this->assertFalse($page->published);$page->update(['title'=>'My date calculator']);
   $this->artisan('rapidcalc:install-date-difference',['--publish'=>true])->assertExitCode(0);
-  $this->assertDatabaseCount('rapidcalc_pages',1);$page->refresh();
+  $this->assertDatabaseCount('pages',1);$page->refresh();
   $this->assertSame('My date calculator',$page->title);$this->assertFalse($page->published);
  }
  public function test_published_calculator_renders_date_controls_and_guide(): void {
@@ -32,6 +32,6 @@ class RapidCalcDateDifferenceTest extends TestCase {
  public function test_other_engine_using_same_slug_is_not_replaced(): void {
   $page=new RapidCalcPage;$page->forceFill(['slug'=>'date-difference-calculator','category'=>'utility','engine'=>'percentage','title'=>'Existing','description'=>'Existing calculator.','seo_title'=>'Existing','seo_description'=>'Existing.','sections'=>[],'published'=>false])->save();
   $this->artisan('rapidcalc:install-date-difference',['--publish'=>true])->assertExitCode(1);
-  $this->assertDatabaseHas('rapidcalc_pages',['id'=>$page->id,'engine'=>'percentage','title'=>'Existing','published'=>false]);
+  $this->assertDatabaseHas('pages',['id'=>$page->id,'engine'=>'percentage','title'=>'Existing','published'=>false]);
  }
 }

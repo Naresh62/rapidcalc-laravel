@@ -10,7 +10,7 @@ class RapidCalcAds {
   $key='_rapidcalc_ads_snapshot';
   if(!request()->attributes->has($key)){
    $snapshot=['settings'=>null,'units'=>collect()];
-   if(Schema::hasTable('rapidcalc_ad_settings')&&Schema::hasTable('rapidcalc_ads')){
+   if(Schema::hasTable('ad_settings')&&Schema::hasTable('ads')){
     $settings=RapidCalcAdSetting::find(1);
     if($settings?->enabled)$snapshot=['settings'=>$settings,'units'=>RapidCalcAd::where('enabled',true)->get()->keyBy('placement')];
    }

@@ -5,6 +5,8 @@ use App\Models\RapidCalcPage;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\Rule;
+use App\Support\CalculatorGroveAccess as Access;
+use App\Support\CalculatorGroveActivity as Activity;
 class RapidCalcGuideController extends Controller {
  public function index(){return view('guides.index',['guides'=>RapidCalcGuide::where('published',true)->latest('published_at')->paginate(12),'canonicalUrl'=>rtrim(url('/guides'),'/').'/']);}
  public function show(string $slug){$guide=RapidCalcGuide::where('slug',$slug)->where('published',true)->firstOrFail();return view('guides.show',$this->viewData($guide));}
@@ -14,13 +16,13 @@ class RapidCalcGuideController extends Controller {
  }
  public function adminIndex() { return app(\App\Http\Controllers\RapidCalcLibraryController::class)->index(request(),'guides'); }
  public function create(){return view('rapidcalc-admin.guides.edit',['guide'=>null,'calculators'=>RapidCalcPage::orderBy('title')->get()]);}
- public function edit(RapidCalcGuide $guide){return view('rapidcalc-admin.guides.edit',['guide'=>$guide,'calculators'=>RapidCalcPage::orderBy('title')->get()]);}
+ public function edit(RapidCalcGuide $guide){abort_if($guide->published&&!Access::allows(auth()->user(),'guides.publish'),403);return view('rapidcalc-admin.guides.edit',['guide'=>$guide,'calculators'=>RapidCalcPage::orderBy('title')->get()]);}
  private function validated(Request $request,bool $creating): array {
   $rules=['title'=>'required|string|max:200','excerpt'=>'required|string|max:1000','seo_title'=>'required|string|max:255','seo_description'=>'required|string|max:500',
-   'author_name'=>'nullable|string|max:180','related_calculator_id'=>['nullable','integer',Rule::exists('rapidcalc_pages','id')],
+   'author_name'=>'nullable|string|max:180','related_calculator_id'=>['nullable','integer',Rule::exists('pages','id')],
    'sections'=>'required|array|min:1|max:15','sections.*.heading'=>'required|string|max:180','sections.*.body'=>'required|string|max:20000',
    'source_urls'=>'nullable|string|max:3000','published'=>'sometimes|boolean'];
-  if($creating)$rules['slug']=['required','string','max:160','regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/','unique:rapidcalc_guides,slug'];
+  if($creating)$rules['slug']=['required','string','max:160','regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/','unique:guides,slug'];
   else $rules['updated_at']='required|string';
   $data=$request->validate($rules);$sources=[];
   foreach(preg_split('/\R/',trim($data['source_urls']??''),-1,PREG_SPLIT_NO_EMPTY) as $url){
@@ -29,15 +31,16 @@ class RapidCalcGuideController extends Controller {
    $sources[]=$url;
   }
   if(count($sources)>10)throw \Illuminate\Validation\ValidationException::withMessages(['source_urls'=>'Use at most 10 source URLs.']);
-  unset($data['source_urls']);$data['sources']=array_values(array_unique($sources));$data['published']=$request->boolean('published');return $data;
+  unset($data['source_urls']);$data['sources']=array_values(array_unique($sources));$data['published']=$request->boolean('published');abort_if($data['published']&&!Access::allows($request->user(),'guides.publish'),403);return $data;
  }
- public function store(Request $request){$data=$this->validated($request,true);$guide=new RapidCalcGuide;$guide->forceFill([...$data,'published_at'=>$data['published']?now():null])->save();return redirect()->route('rapidcalc.admin.guides.edit',$guide)->with('status','Guide created.');}
+ public function store(Request $request){$data=$this->validated($request,true);$guide=DB::transaction(function()use($data){$guide=new RapidCalcGuide;$guide->forceFill([...$data,'published_at'=>$data['published']?now():null])->save();Activity::record($data['published']?'created_published':'created_draft','guide',$guide->id);return $guide;});return redirect()->route('rapidcalc.admin.guides.edit',$guide)->with('status','Guide created.');}
  public function update(Request $request,RapidCalcGuide $guide){
+  $publisher=Access::allows($request->user(),'guides.publish');abort_if(!$publisher&&($guide->published||$request->boolean('published')),403);
   $data=$this->validated($request,false);$expected=$data['updated_at'];unset($data['updated_at']);
   $data['published_at']=$guide->published_at ?? ($data['published']?now():null);
   $data['sections']=json_encode($data['sections']);$data['sources']=json_encode($data['sources']);
   $data['updated_at']=now()->max($guide->updated_at->addSecond());
-  $count=RapidCalcGuide::whereKey($guide->id)->where('updated_at',$expected)->update($data);
+  $count=DB::transaction(function()use($guide,$expected,$data,$publisher){$q=RapidCalcGuide::whereKey($guide->id)->where('updated_at',$expected);if(!$publisher)$q->where('published',false);$n=$q->update($data);if($n)Activity::record($data['published']?'saved_published':'saved_draft','guide',$guide->id);return $n;});
   if(!$count)return back()->withErrors(['conflict'=>'This guide changed elsewhere. Reload before saving again.'])->withInput();
   return redirect()->route('rapidcalc.admin.guides.edit',$guide)->with('status','Guide saved.');
  }

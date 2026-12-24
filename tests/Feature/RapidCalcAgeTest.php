@@ -12,7 +12,7 @@ class RapidCalcAgeTest extends TestCase {
   $this->assertFalse($page->published);
   $page->update(['title'=>'My age page']);
   $this->artisan('rapidcalc:install-age',['--publish'=>true])->assertExitCode(0);
-  $this->assertDatabaseCount('rapidcalc_pages',1);
+  $this->assertDatabaseCount('pages',1);
   $page->refresh();$this->assertSame('My age page',$page->title);$this->assertFalse($page->published);
  }
  public function test_new_published_age_page_renders_dates_and_calendar_guide(): void {

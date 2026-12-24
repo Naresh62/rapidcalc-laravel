@@ -18,7 +18,7 @@ class RapidCalcAdminTest extends TestCase {
   $page=$this->page();
   $this->get('/admin')->assertRedirect('/admin/login');
   $this->put('/admin/pages/'.$page->id,['title'=>'Changed'])->assertRedirect('/admin/login');
-  $this->assertDatabaseHas('rapidcalc_pages',['title'=>'Ratio Calculator']);
+  $this->assertDatabaseHas('pages',['title'=>'Ratio Calculator']);
  }
  public function test_regular_users_cannot_access_admin(): void {
   $this->actingAs(User::factory()->create())->get('/admin')->assertForbidden();
@@ -27,11 +27,11 @@ class RapidCalcAdminTest extends TestCase {
   $page=$this->page(); $page->update(['published'=>false]);
   $this->get('/ratio-calculator/')->assertNotFound();
   $this->get('/')->assertOk()->assertDontSee('/ratio-calculator/');
-  $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true])->save();
+  $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();
   $this->actingAs($admin)->get('/admin/pages/'.$page->id.'/preview')->assertOk()->assertHeader('X-Robots-Tag','noindex, nofollow');
  }
  public function test_admin_content_is_escaped_and_stale_saves_are_rejected(): void {
-  $page=$this->page(); $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true])->save();
+  $page=$this->page(); $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();
   $data=['title'=>'Updated ratio','description'=>'A short summary','seo_title'=>'Updated ratio',
    'seo_description'=>'A ratio tool','sections'=>[['heading'=>'Method','body'=>'<script>alert(1)</script>']],
    'published'=>1,'updated_at'=>$page->getRawOriginal('updated_at')];
@@ -59,7 +59,7 @@ class RapidCalcAdminTest extends TestCase {
  public function test_public_links_and_preview_use_the_preserved_canonical_url(): void {
   $page=$this->page();
   $this->get('/')->assertOk()->assertSee(url('/ratio-calculator/'),false);
-  $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true])->save();
+  $admin=User::factory()->create(); $admin->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();
   $this->actingAs($admin)->get('/admin/pages/'.$page->id.'/preview')->assertOk()
    ->assertSee('<link rel="canonical" href="'.rtrim(url('/ratio-calculator'),'/').'/">',false);
  }

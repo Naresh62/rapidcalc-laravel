@@ -9,16 +9,16 @@ class RapidCalcBatch1Test extends TestCase {
  use RefreshDatabase;
  public function test_batch_seeds_seven_draft_pairs_and_preserves_edits(): void {
   $this->artisan('rapidcalc:install-batch1')->assertExitCode(0);
-  $this->assertDatabaseCount('rapidcalc_pages',7);$this->assertDatabaseCount('rapidcalc_guides',7);
+  $this->assertDatabaseCount('pages',7);$this->assertDatabaseCount('guides',7);
   $this->assertSame(0,RapidCalcPage::where('published',true)->count());$this->assertSame(0,RapidCalcGuide::where('published',true)->count());
   $page=RapidCalcPage::where('slug','ratio-calculator')->firstOrFail();$page->update(['title'=>'Reviewed ratio title','published'=>true]);
   $guide=RapidCalcGuide::where('related_calculator_id',$page->id)->firstOrFail();$guide->update(['title'=>'Reviewed guide title']);
   $this->artisan('rapidcalc:install-batch1')->assertExitCode(0);
-  $this->assertDatabaseCount('rapidcalc_pages',7);$this->assertDatabaseCount('rapidcalc_guides',7);
-  $this->assertDatabaseHas('rapidcalc_pages',['title'=>'Reviewed ratio title','published'=>true]);$this->assertDatabaseHas('rapidcalc_guides',['title'=>'Reviewed guide title']);
+  $this->assertDatabaseCount('pages',7);$this->assertDatabaseCount('guides',7);
+  $this->assertDatabaseHas('pages',['title'=>'Reviewed ratio title','published'=>true]);$this->assertDatabaseHas('guides',['title'=>'Reviewed guide title']);
  }
  public function test_new_engines_preview_and_published_pages_use_the_shared_template(): void {
-  $this->artisan('rapidcalc:install-batch1')->assertExitCode(0);$admin=User::factory()->create();$admin->forceFill(['is_rapidcalc_admin'=>true])->save();$this->actingAs($admin);
+  $this->artisan('rapidcalc:install-batch1')->assertExitCode(0);$admin=User::factory()->create();$admin->forceFill(['is_rapidcalc_admin'=>true,'admin_role'=>'owner'])->save();$this->actingAs($admin);
   foreach(['grade','slope','volume'] as $engine){
    $page=RapidCalcPage::where('engine',$engine)->firstOrFail();
    $preview=$this->get('/admin/pages/'.$page->id.'/preview')->assertOk()->assertHeader('X-Robots-Tag','noindex, nofollow')->assertSee('data-engine="'.$engine.'"',false);
