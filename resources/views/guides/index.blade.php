@@ -1,10 +1,10 @@
 @extends('layouts.rapidcalc')
-<?php $seoTitle='Calculator Guides & Tutorials | RapidCalc';$seoDescription='Practical explanations, formulas and worked examples to help you use RapidCalc calculators.'; ?>
+<?php $seoTitle='Calculator Guides & Tutorials | CalculatorGrove';$seoDescription='Practical explanations, formulas and worked examples to help you use RapidCalc calculators.'; ?>
 @push('structured-data')
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-guides.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-guides.css')) }}">
 @endpush
 @section('content')
-<section class="shell guides-directory"><p class="breadcrumb"><a href="{{ route('rapidcalc.home') }}">Home</a> / Guides</p><div class="guides-intro"><span class="eyebrow">RAPIDCALC LEARNING HUB</span><h1>Understand the numbers.</h1><p>Practical guides, clear methods and real examples.</p></div>
+<section class="shell guides-directory"><p class="breadcrumb"><a href="{{ route('rapidcalc.home') }}">Home</a> / Guides</p><div class="guides-intro"><span class="eyebrow">CALCULATORGROVE LEARNING HUB</span><h1>Understand the numbers.</h1><p>Practical guides, clear methods and real examples.</p></div>
 <div class="guides-grid">
 @forelse($guides as $guide)
 <article class="guide-card"><span class="guide-kicker">CALCULATOR GUIDE</span><h2><a href="{{ $guide->publicUrl() }}">{{ $guide->title }}</a></h2><p>{{ $guide->excerpt }}</p><a class="guide-open" href="{{ $guide->publicUrl() }}">Read guide →</a></article>

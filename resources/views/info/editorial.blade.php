@@ -1,0 +1,9 @@
+@extends('info.layout')
+@section('info-title','Editorial policy')
+@section('info-summary','Our standards for useful calculators, clear explanations and accurate attribution.')
+@section('info-body')
+<section><h2>Purpose and relevance</h2><p>Our goal is to answer specific calculation questions. A calculator page should explain the inputs and output, state the formula or method where practical and show a relevant example. Guides and blog posts should add explanation, context or a new practical use rather than repeat the tool description.</p></section>
+<section><h2>Reviewing a calculation</h2><p>Our intended review process includes checking units and assumptions, comparing worked examples with the calculator output, testing ordinary and boundary inputs, and identifying limitations. Financial, health and safety-related subjects require particular care and appropriate reliable references. Publication does not imply an independent professional certification.</p></section>
+<section><h2>Article authors and corrections</h2><p>When an individual is credited, the displayed name should identify an actual contributor responsible for the article. Editorial attribution should not imply qualifications or review that did not occur. Dates and author details should reflect the actual editorial history. We aim to revise material when we discover an error or relevant information changes.</p><p>To flag an incorrect example or suggest a correction, <a href="{{ route('rapidcalc.support.bug') }}">send a bug report</a> with the page and supporting explanation.</p></section>
+<section><h2>Advertising and independence</h2><p>Advertising may help support the website. Calculations and editorial explanations should be based on relevant methods and evidence, not altered to promote an advertiser.</p></section>
+@endsection

@@ -1,0 +1,9 @@
+@extends('info.layout')
+@section('info-title','About CalculatorGrove')
+@section('info-summary','Free online calculators and clear explanations for everyday questions, study and planning.')
+@section('info-body')
+<section><h2>What you can do here</h2><p>CalculatorGrove brings together tools for mathematics, personal finance, construction estimates, everyday tasks, science, measurement conversions, sports and fitness. The public calculators are available without creating an account. Choose the tool that matches your question, enter the relevant values and units, and read the result alongside its explanation.</p></section>
+<section><h2>How to use the results</h2><p>Calculators are designed to make numerical relationships easier to understand. Some use exact mathematical conversions; others are estimates that depend on assumptions such as interest rates, measurement tolerances or future conditions. Check the inputs, applicable units and limitations before using a result.</p><p>A calculator is a starting point for understanding a problem, not a replacement for professional advice or a measurement taken in the real world.</p></section>
+<section><h2>Learn the method</h2><p>Explore our <a href="{{ route('rapidcalc.guides.index') }}">guides</a> and <a href="{{ route('calculatorgrove.blog.index') }}">blog</a> for worked examples and practical explanations. Our <a href="{{ route('cg.info.editorial') }}">editorial policy</a> describes the standards we aim to follow when creating and reviewing material.</p></section>
+<section><h2>Help us improve</h2><p>If a result seems incorrect or the interface is unclear, <a href="{{ route('rapidcalc.support.bug') }}">report a bug</a> with the tool name, inputs and expected result. For a new tool suggestion or a general question, use our <a href="{{ route('rapidcalc.support.contact') }}">contact form</a>.</p></section>
+@endsection
