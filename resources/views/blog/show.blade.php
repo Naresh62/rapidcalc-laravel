@@ -1,6 +1,8 @@
 @extends('layouts.rapidcalc')
 @php
 $seoTitle=$post->seo_title;$seoDescription=$post->seo_description;
+$editorial=\App\Support\CalculatorGroveEditorial::blog($post->body);
+$entries=array_values(array_filter($editorial['sections'],fn($section)=>$section['heading']!==''));
 $schema=['@context'=>'https://schema.org','@type'=>'BlogPosting','headline'=>$post->title,'description'=>$post->excerpt,'mainEntityOfPage'=>$post->publicUrl(),'dateModified'=>$post->updated_at->toAtomString()];
 if($post->published_at)$schema['datePublished']=$post->published_at->toAtomString();
 if($post->author_name)$schema['author']=['@type'=>'Person','name'=>$post->author_name];
@@ -11,14 +13,35 @@ $breadcrumbs=['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemLi
 @endphp
 @push('structured-data')
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-guides.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-guides.css')) }}">
-<link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-blog-v154.css') }}?v=154">
+<link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-editorial-v157.css') }}?v=157">
 <script type="application/ld+json">{!! json_encode($schema,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 <script type="application/ld+json">{!! json_encode($breadcrumbs,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush
 @section('content')
-<article class="shell guide-article cg-blog"><p class="breadcrumb"><a href="{{ route('rapidcalc.home') }}">Home</a> / <a href="{{ route('calculatorgrove.blog.index') }}">Blog</a> / {{ $post->title }}</p>
-<header class="guide-article-head"><h1>{{ $post->title }}</h1><p>{{ $post->excerpt }}</p><div class="guide-meta">@if($post->author_name)<span>By {{ $post->author_name }}</span>@endif<span>Updated {{ $post->updated_at->format('j M Y') }}</span></div></header>
-<div class="cg-blog-body">{!! \Illuminate\Support\Str::markdown($post->body,['html_input'=>'strip','allow_unsafe_links'=>false,'max_nesting_level'=>20]) !!}</div>
-@if($relatedCalculator)<aside class="guide-tool-link"><div><h2>{{ $relatedCalculator->title }}</h2><p>{{ $relatedCalculator->description }}</p></div><a class="primary-button" href="{{ \App\Support\RapidCalcUrl::page($relatedCalculator) }}">Open calculator →</a></aside>@endif
-<p><a href="{{ route('calculatorgrove.blog.index') }}">← All articles</a></p></article>
+<article class="shell cg-editorial" id="article-top">
+ <nav class="cg-editorial-breadcrumb" aria-label="Breadcrumb"><a href="{{ route('rapidcalc.home') }}">Home</a><span aria-hidden="true">/</span><a href="{{ route('calculatorgrove.blog.index') }}">Blog</a><span aria-hidden="true">/</span><span aria-current="page">{{ $post->title }}</span></nav>
+ <header class="cg-editorial-hero">
+  <p class="cg-article-label">Blog article @unless($post->published)<span class="cg-draft-label">Draft preview</span>@endunless</p>
+  <h1>{{ $post->title }}</h1>
+  <p class="cg-editorial-lede">{{ $post->excerpt }}</p>
+  <div class="cg-editorial-meta">@if($post->author_name)<span>By {{ $post->author_name }}</span>@endif<span>Updated <time datetime="{{ $post->updated_at->toDateString() }}">{{ $post->updated_at->format('j M Y') }}</time></span><span>{{ $editorial['minutes'] }} min read</span></div>
+ </header>
+ <div class="cg-editorial-layout">
+  <aside class="cg-editorial-sidebar">
+   @include('components.cg-editorial-toc',['entries'=>$entries])
+   @include('components.cg-editorial-tool',['compact'=>true])
+  </aside>
+  <div class="cg-editorial-content">
+   @if(count($entries)>0)<details class="cg-editorial-mobile-toc"><summary>Contents <span>{{ count($entries) }} sections</span></summary>@include('components.cg-editorial-toc',['entries'=>$entries])</details>@endif
+   @foreach($editorial['sections'] as $section)
+   <section class="cg-editorial-section cg-section-{{ $section['kind'] }}" id="{{ $section['id'] }}">
+    @if($section['heading']!=='')<h2>{{ $section['heading'] }}</h2>@endif
+    {!! $section['html'] !!}
+   </section>
+   @endforeach
+   @include('components.cg-editorial-tool',['compact'=>false])
+   <nav class="cg-editorial-bottom" aria-label="Article navigation"><a href="{{ route('calculatorgrove.blog.index') }}">← All articles</a><a href="#article-top">Back to top ↑</a></nav>
+  </div>
+ </div>
+</article>
 @endsection
