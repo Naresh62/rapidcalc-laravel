@@ -1904,5 +1904,9 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 @if($rcAssetHome177)
 <script src="{{ asset('assets/js/rapidcalc-quick-finder.js') }}?v=173" defer></script>
 @endif
+{{-- CalculatorGrove intent navigation V167: guest/public only, opt-in --}}
+@if(config('calculatorgrove_navigation.intent_prefetch') && config('rapidcalc_admin.indexable') && empty($forceNoindex) && !request()->is('admin', 'admin/*') && auth()->guest())
+<script defer src="{{ asset('assets/js/calculatorgrove-intent-v167.js') }}?v=167"></script>
+@endif
 </body>
 </html>
