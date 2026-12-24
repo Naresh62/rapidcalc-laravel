@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>{{ route('rapidcalc.home') }}</loc></url>
 {{-- CalculatorGrove information pages V162 --}}
-@foreach(['cg.info.about','cg.info.privacy','cg.info.disclaimer','cg.info.editorial'] as $cgInfoRoute)<url><loc>{{ route($cgInfoRoute) }}</loc></url>@endforeach
+@foreach(['cg.info.about','cg.info.privacy','cg.info.disclaimer','cg.info.editorial','cg.info.terms'] as $cgInfoRoute)<url><loc>{{ route($cgInfoRoute) }}</loc></url>@endforeach
 <url><loc>{{ rtrim(url('/guides'),'/').'/' }}</loc></url>
 @foreach(\App\Support\RapidCalcSilos::groups() as $rcKey=>$rcGroup) @if($rcGroup['items']->isNotEmpty())<url><loc>{{ \App\Support\RapidCalcSilos::url($rcKey) }}</loc></url>@endif @endforeach
 {{-- RapidCalc topic hubs V166 --}}
