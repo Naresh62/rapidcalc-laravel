@@ -1871,6 +1871,7 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 <script type="module" src="{{ asset('assets/js/visuals/calculatorgrove-bulk-v152.js') }}?v={{ filemtime(public_path('assets/js/visuals/calculatorgrove-bulk-v152.js')) }}"></script>
 @endif
 {{-- /CalculatorGrove Bulk Factory V152 --}}
+<link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-footer-v164.css') }}?v=164">
 </head>
 <body>
   <header class="site-header">
@@ -1893,9 +1894,7 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 @include('components.rapidcalc-demo-ad189', ['placement'=>'top'])
   <main>@yield('content')</main>
 @include('components.rapidcalc-demo-ad189', ['placement'=>'bottom'])
-  <footer class="site-footer"><div class="shell footer-inner"><span>© {{ date('Y') }} CalculatorGrove</span><span>{{ config('rapidcalc_admin.indexable') ? 'Free online calculators' : 'Staging preview' }}</span></div>@include('components.rapidcalc-support-links')
-@include('info.footer')
-</footer>
+  @include('components.calculatorgrove-footer')
 @include('layouts.rapidcalc-category-menu')
 {{-- V177 scope: assets/js/rapidcalc-compact-directory.js --}}
 @if($rcAssetHome177)
