@@ -23,8 +23,8 @@ if (!\App\Support\RapidCalcDemoAds190::enabled() && class_exists(\App\Support\Ra
 <!-- /RapidCalc preferences boot V14 -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e5745">
-  <title>{{ $seoTitle ?? 'Free Online Calculators for Everyday Decisions | RapidCalc' }}</title>
-  <meta name="description" content="{{ $seoDescription ?? 'Free easy-to-use calculators for math, finance and everyday decisions. Accurate formulas and step-by-step examples.' }}">
+  <title>{{ str_ireplace('RapidCalc', 'CalculatorGrove', $seoTitle ?? 'Free Online Calculators & Converters | CalculatorGrove') }}</title>
+  <meta name="description" content="{{ str_ireplace('RapidCalc', 'CalculatorGrove', $seoDescription ?? 'Explore 500 free online calculators and converters for math, finance, health, science and everyday life. Get instant results, formulas and step-by-step examples.') }}">
   <link rel="canonical" href="{{ $canonicalUrl ?? $calculator['public_url'] ?? url(request()->path()) }}">
   {{-- CalculatorGrove brand assets V143 --}}
   <link rel="icon" href="{{ asset('favicon.ico') }}?v=cg143" sizes="16x16 32x32 48x48">

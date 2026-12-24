@@ -5,7 +5,7 @@ $seoDescription=$calculator['seo_description'];
 ?>
 @push('structured-data')
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-guide.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-guide.css')) }}">
-<script type="application/ld+json">{!! json_encode(['@'.'context'=>'https://schema.org','@type'=>'WebApplication','name'=>$calculator['title'],'url'=>$calculator['public_url'],'applicationCategory'=>'UtilitiesApplication','operatingSystem'=>'Any','description'=>$calculator['seo_description'],'offers'=>['@type'=>'Offer','price'=>'0','priceCurrency'=>'USD']], JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
+<script type="application/ld+json">{!! json_encode(['@'.'context'=>'https://schema.org','@type'=>'WebApplication','name'=>$calculator['title'],'url'=>$calculator['public_url'],'applicationCategory'=>'UtilitiesApplication','operatingSystem'=>'Any','description'=>str_ireplace('RapidCalc','CalculatorGrove',$calculator['seo_description'] ?? ''),'offers'=>['@type'=>'Offer','price'=>'0','priceCurrency'=>'USD']], JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush
 @section('content')
 <section class="calculator-page shell">

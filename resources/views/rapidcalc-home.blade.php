@@ -1,7 +1,7 @@
 @extends('layouts.rapidcalc')
 <?php
-$seoTitle='RapidCalc – Free Online Calculators with Clear Explanations';
-$seoDescription='Find free calculators for math and everyday tasks. Get quick results, clear formulas, worked examples and practical guides with RapidCalc.';
+$seoTitle='Free Online Calculators & Converters | CalculatorGrove';
+$seoDescription='Explore 500 free online calculators and converters for math, finance, health, science and everyday life. Get instant results, formulas and step-by-step examples.';
 $categoryLabels=array_map(fn($info)=>$info['label'],\App\Support\RapidCalcSilos::CATEGORIES); // RapidCalc eight category directory V64
 $categoryFor=fn($page)=>\App\Support\RapidCalcSilos::category($page);
 $categories=$calculators->map($categoryFor)->unique()->sort()->values();
@@ -10,7 +10,7 @@ $featured=$calculators->get('ratio-calculator') ?? $calculators->first();
 @push('structured-data')
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-home.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-home.css')) }}">
 <script defer src="{{ asset('assets/js/rapidcalc-home.js') }}?v={{ filemtime(public_path('assets/js/rapidcalc-home.js')) }}"></script>
-<script type="application/ld+json">{!! json_encode(['@'.'context'=>'https://schema.org','@type'=>'WebSite','name'=>'RapidCalc','url'=>route('rapidcalc.home'),'description'=>$seoDescription],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
+<script type="application/ld+json">{!! json_encode(['@'.'context'=>'https://schema.org','@type'=>'WebSite','name'=>'CalculatorGrove','url'=>route('rapidcalc.home'),'description'=>$seoDescription],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-home-calculator.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-home-calculator.css')) }}">
 <script type="module" src="{{ asset('assets/js/home-calculator/ui.js') }}?v={{ filemtime(public_path('assets/js/home-calculator/ui.js')) }}"></script>
 @endpush
