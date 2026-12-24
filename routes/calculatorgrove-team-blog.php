@@ -6,6 +6,7 @@ use Illuminate\Support\Facades\Route;
 Route::middleware(RapidCalcAdmin::class)->prefix('admin')->group(function(){
     Route::get('/account',[Team::class,'account'])->name('rapidcalc.admin.account');
     Route::put('/account/password',[Team::class,'password'])->middleware('throttle:5,1')->name('rapidcalc.admin.account.password');
+    Route::put('/account/author-profile',[Team::class,'authorProfile'])->name('rapidcalc.admin.account.author');
     Route::get('/users',[Team::class,'index'])->name('rapidcalc.admin.users.index');
     Route::get('/users/{user}/login-as',[\App\Http\Controllers\CalculatorGroveImpersonationController::class,'confirm'])->whereNumber('user')->name('rapidcalc.admin.users.impersonate.confirm');
     Route::post('/users/{user}/login-as',[\App\Http\Controllers\CalculatorGroveImpersonationController::class,'start'])->whereNumber('user')->middleware('throttle:5,1')->name('rapidcalc.admin.users.impersonate.start');
@@ -22,5 +23,6 @@ Route::middleware(RapidCalcAdmin::class)->prefix('admin')->group(function(){
     Route::put('/blog/{post}',[Blog::class,'update'])->whereNumber('post')->name('rapidcalc.admin.blog.update');
     Route::get('/blog/{post}/preview',[Blog::class,'preview'])->whereNumber('post')->name('rapidcalc.admin.blog.preview');
 });
+Route::get('/authors/{slug}',[\App\Http\Controllers\CalculatorGroveAuthorController::class,'show'])->where('slug','[a-z0-9]+(?:-[a-z0-9]+)*')->name('calculatorgrove.authors.show');
 Route::get('/blog',[Blog::class,'index'])->name('calculatorgrove.blog.index');
 Route::get('/blog/{slug}',[Blog::class,'show'])->where('slug','[a-z0-9]+(?:-[a-z0-9]+)*')->name('calculatorgrove.blog.show');

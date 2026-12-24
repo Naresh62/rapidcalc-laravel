@@ -3,12 +3,15 @@
 $seoTitle=$guide->seo_title;$seoDescription=$guide->seo_description;
 $articleSchema=['@'.'context'=>'https://schema.org','@type'=>'Article','headline'=>$guide->title,'description'=>$guide->excerpt,'mainEntityOfPage'=>$guide->publicUrl(),'dateModified'=>$guide->updated_at->toAtomString()];
 if($guide->published_at)$articleSchema['datePublished']=$guide->published_at->toAtomString();
-if($guide->author_name)$articleSchema['author']=['@type'=>'Person','name'=>$guide->author_name];
+$authorMeta=\App\Support\CalculatorGroveAuthors::metadata($guide);
+$articleSchema['author']=$authorMeta;
+$articleSchema['publisher']=['@type'=>'Organization','name'=>'CalculatorGrove','url'=>route('rapidcalc.home')];
 ?>
 @push('structured-data')
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-guides.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-guides.css')) }}">
 <script type="application/ld+json">{!! json_encode($articleSchema,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 <link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-editorial-v157.css') }}?v=157">
+<link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-authors-v159.css') }}?v=159">
 @endpush
 @section('content')
 @php
@@ -22,7 +25,7 @@ if($guide->sources)$entries[]=['id'=>'article-sources','heading'=>'Sources & fur
  <header class="cg-editorial-hero">
   <p class="cg-article-label">Calculator guide @unless($guide->published)<span class="cg-draft-label">Draft preview</span>@endunless</p>
   <h1>{{ $guide->title }}</h1><p class="cg-editorial-lede">{{ $guide->excerpt }}</p>
-  <div class="cg-editorial-meta">@if($guide->author_name)<span>By {{ $guide->author_name }}</span>@endif<span>Updated <time datetime="{{ $guide->updated_at->toDateString() }}">{{ $guide->updated_at->format('j M Y') }}</time></span><span>{{ $minutes }} min read</span></div>
+  @include('components.cg-article-byline',['article'=>$guide,'authorMeta'=>$authorMeta,'readingMinutes'=>$minutes])
  </header>
  <div class="cg-editorial-layout">
   <aside class="cg-editorial-sidebar">@include('components.cg-editorial-toc',['entries'=>$entries]) @include('components.cg-editorial-tool',['compact'=>true])</aside>

@@ -9,4 +9,13 @@
 </div>
 <div class="field"><label for="password_confirmation">Confirm new password</label><input id="password_confirmation" name="password_confirmation" required type="password" autocomplete="new-password"></div>
 <button class="button primary" type="submit">Change password</button></form>
+@if(!$mustChange && \App\Support\CalculatorGroveAuthors::canAssign(request()))
+<form class="panel cg-team-panel cg-team-form" method="post" action="{{ route('rapidcalc.admin.account.author') }}">@csrf @method('PUT')
+<h2>Public author profile</h2>
+<p class="muted">Set your own public display name and optional bio. This does not change your private sign-in account or historical article bylines.</p>
+<div class="field"><label for="public_author_name">Public author name</label><input id="public_author_name" name="public_author_name" maxlength="120" value="{{ old('public_author_name',auth()->user()->public_author_name) }}"><small>Leave blank to use the CalculatorGrove brand.</small></div>
+<div class="field"><label for="public_author_bio">Public bio (optional)</label><textarea id="public_author_bio" name="public_author_bio" maxlength="500" rows="3">{{ old('public_author_bio',auth()->user()->public_author_bio) }}</textarea></div>
+<button class="button primary" type="submit">Save public profile</button>
+</form>
+@endif
 @endsection

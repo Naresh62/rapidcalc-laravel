@@ -13,7 +13,7 @@ class RapidCalcAdmin {
                 return redirect()->route('rapidcalc.admin.login')->withErrors(['email'=>'The account-switch session expired. Sign in again.']);
             }
             // Staff credentials and personal account settings cannot be changed from an owner switch.
-            abort_if(in_array($request->route()?->getName(),['rapidcalc.admin.account','rapidcalc.admin.account.password'],true),403);
+            abort_if(in_array($request->route()?->getName(),['rapidcalc.admin.account','rapidcalc.admin.account.password','rapidcalc.admin.account.author'],true),403);
         }
         if(!auth()->check())return redirect()->route('rapidcalc.admin.login');
         $user=$request->user(); abort_unless(Access::role($user),403);

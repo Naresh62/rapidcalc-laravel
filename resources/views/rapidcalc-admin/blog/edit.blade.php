@@ -8,7 +8,7 @@
 @if(!$post)<div class="field"><label for="slug">URL slug</label><input id="slug" name="slug" required pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="160" value="{{ old('slug') }}"><small>Lowercase words separated with hyphens; the URL remains stable after creation.</small></div>@else<p class="muted">URL: /blog/{{ $post->slug }}/</p>@endif
 <div class="field"><label for="excerpt">Summary</label><textarea id="excerpt" name="excerpt" rows="3" maxlength="1000" required>{{ old('excerpt',$post?->excerpt) }}</textarea></div>
 <div class="field"><label for="body">Article content (Markdown)</label><textarea id="body" name="body" rows="20" maxlength="100000" required>{{ old('body',$post?->body) }}</textarea><small>Use ## for headings, lists, **bold**, and normal links. HTML is stripped.</small></div>
-<div class="field"><label for="author_name">Author display name</label><input id="author_name" name="author_name" maxlength="180" value="{{ old('author_name',$post?->author_name) }}"></div>
+@include('rapidcalc-admin.components.article-author',['article'=>$post])
 </div><aside class="panel cg-team-panel cg-team-form"><h2>Search & publishing</h2>
 <div class="field"><label for="seo_title">SEO title</label><input id="seo_title" name="seo_title" maxlength="200" required value="{{ old('seo_title',$post?->seo_title) }}"></div>
 <div class="field"><label for="seo_description">Meta description</label><textarea id="seo_description" name="seo_description" rows="4" maxlength="500" required>{{ old('seo_description',$post?->seo_description) }}</textarea></div>

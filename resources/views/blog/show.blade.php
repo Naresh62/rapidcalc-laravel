@@ -5,7 +5,9 @@ $editorial=\App\Support\CalculatorGroveEditorial::blog($post->body);
 $entries=array_values(array_filter($editorial['sections'],fn($section)=>$section['heading']!==''));
 $schema=['@context'=>'https://schema.org','@type'=>'BlogPosting','headline'=>$post->title,'description'=>$post->excerpt,'mainEntityOfPage'=>$post->publicUrl(),'dateModified'=>$post->updated_at->toAtomString()];
 if($post->published_at)$schema['datePublished']=$post->published_at->toAtomString();
-if($post->author_name)$schema['author']=['@type'=>'Person','name'=>$post->author_name];
+$authorMeta=\App\Support\CalculatorGroveAuthors::metadata($post);
+$schema['author']=$authorMeta;
+$schema['publisher']=['@type'=>'Organization','name'=>'CalculatorGrove','url'=>route('rapidcalc.home')];
 $breadcrumbs=['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[
  ['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>route('rapidcalc.home')],
  ['@type'=>'ListItem','position'=>2,'name'=>'Blog','item'=>url('/blog/')],
@@ -14,6 +16,7 @@ $breadcrumbs=['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemLi
 @push('structured-data')
 <link rel="stylesheet" href="{{ asset('assets/css/rapidcalc-guides.css') }}?v={{ filemtime(public_path('assets/css/rapidcalc-guides.css')) }}">
 <link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-editorial-v157.css') }}?v=157">
+<link rel="stylesheet" href="{{ asset('assets/css/calculatorgrove-authors-v159.css') }}?v=159">
 <script type="application/ld+json">{!! json_encode($schema,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 <script type="application/ld+json">{!! json_encode($breadcrumbs,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush
@@ -24,7 +27,7 @@ $breadcrumbs=['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemLi
   <p class="cg-article-label">Blog article @unless($post->published)<span class="cg-draft-label">Draft preview</span>@endunless</p>
   <h1>{{ $post->title }}</h1>
   <p class="cg-editorial-lede">{{ $post->excerpt }}</p>
-  <div class="cg-editorial-meta">@if($post->author_name)<span>By {{ $post->author_name }}</span>@endif<span>Updated <time datetime="{{ $post->updated_at->toDateString() }}">{{ $post->updated_at->format('j M Y') }}</time></span><span>{{ $editorial['minutes'] }} min read</span></div>
+  @include('components.cg-article-byline',['article'=>$post,'authorMeta'=>$authorMeta,'readingMinutes'=>$editorial['minutes']])
  </header>
  <div class="cg-editorial-layout">
   <aside class="cg-editorial-sidebar">

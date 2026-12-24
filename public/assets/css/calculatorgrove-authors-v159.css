@@ -1,0 +1,19 @@
+/* Scoped byline and author directory, using the existing V157 design tokens. */
+.cg-author-meta{gap:12px 24px}
+.cg-author-identity{display:flex;align-items:center;gap:10px;min-width:0}
+.cg-author-avatar{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:12px;background:var(--ed-accent);color:var(--ed-surface);font-weight:800;font-size:20px;line-height:1}
+.cg-author-name{display:block;font-size:14px;font-weight:720;color:var(--ed-ink);overflow-wrap:anywhere}
+.cg-author-name a{text-decoration:none}
+.cg-author-name a:hover,.cg-author-name a:focus-visible{text-decoration:underline}
+.cg-author-date{display:block;margin-top:2px;color:var(--ed-muted);font-size:12px}
+.cg-author-reviewed{font-weight:550;color:var(--ed-accent)}
+.cg-author-reviewed time{display:block;font-size:12px;color:var(--ed-muted);font-weight:400}
+.cg-author-profile-hero{display:flex;align-items:center;gap:22px}
+.cg-author-profile-avatar{width:80px;height:80px;border-radius:20px;font-size:36px}
+.cg-author-profile-hero h1{margin-bottom:8px}
+.cg-author-profile-hero .cg-editorial-lede{margin-bottom:8px;white-space:pre-line;overflow-wrap:anywhere}
+.cg-author-profile-count{font-size:14px;color:var(--ed-muted);margin:0}
+.cg-author-works{margin-top:30px}
+.cg-author-works h2{font-size:clamp(22px,3vw,29px);margin-bottom:15px}
+.cg-author-works .guide-card h3{font-size:17px;line-height:1.4;margin:0 0 8px}
+@media(max-width:600px){.cg-author-profile-hero{align-items:flex-start;gap:14px}.cg-author-profile-avatar{width:54px;height:54px;font-size:25px;border-radius:14px}.cg-author-meta{gap:10px 16px}.cg-author-identity{flex-basis:100%}}
