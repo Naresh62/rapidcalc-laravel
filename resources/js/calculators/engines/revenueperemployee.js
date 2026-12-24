@@ -1,0 +1,3 @@
+import {makeCalculator} from './cgfactoryv150-runtime.js?v=1501';
+const spec={"fields":[{"name":"revenue","label":"Revenue during reporting period","default":1200000,"min":0,"max":1000000000000.0,"unit":"money"},{"name":"headcount","label":"Average employee count or FTE","default":40,"min":0.01,"max":1000000000.0,"unit":"employees"}],"rows":[{"name":"actual","label":"Revenue per employee","expr":["/","revenue","headcount"],"unit":"money","precision":2},{"name":"perten","label":"Revenue per ten employee equivalents","expr":["*","actual",10],"unit":"money","precision":2}],"result":"actual","formula":"Revenue per employee = period revenue ÷ average staffing count."};
+export const {calculate,explain,toCsv,monetaryFields,hasMoney}=makeCalculator(spec);

@@ -1,0 +1,14 @@
+/* Mobile home spacing: 12px outside, 14px inside cards. */
+@media(max-width:720px){
+body .home-hero .home-hero-inner.home-live-hero{box-sizing:border-box;width:calc(100% - 24px);max-width:none;margin-inline:auto;padding-inline:0}
+body .home-live-hero .hc-workspace{width:100%;max-width:none;margin-inline:0;grid-template-columns:minmax(0,1fr);gap:16px}
+body .home-live-hero :is(.hc-calculator,.hc-shortcuts,.hc-history){box-sizing:border-box;width:100%;min-width:0;padding:16px 14px;border-radius:16px}
+body .home-live-hero .hc-right{min-width:0;width:100%;gap:16px}
+body .home-live-hero .hc-keypad{gap:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+body .home-live-hero .hc-key{min-width:0;min-height:48px}
+body .home-live-hero .hc-screen{padding:16px;margin-bottom:12px}
+body .home-live-hero .hc-shortcut-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+body .home-live-hero .hc-shortcut-grid>a{min-width:0;padding:12px;overflow-wrap:anywhere}
+body .home-live-hero .home-live-intro{padding-inline:4px}
+}
+@media(max-width:359px){body .home-live-hero .hc-keypad{gap:6px}body .home-live-hero .hc-head{gap:8px}body .home-live-hero .hc-head button{padding-inline:8px}}

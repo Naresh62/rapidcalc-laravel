@@ -1,0 +1,3 @@
+import {makeCalculator} from './cgfactoryv149-runtime.js?v=1491';
+const spec={"fields":[{"name":"margin","label":"Contribution margin before advertising (%)","default":40,"min":0.001,"max":100,"unit":"%"}],"rows":[{"name":"ratio","label":"Modeled break-even ROAS","expr":["/",100,"margin"],"unit":"×","precision":2},{"name":"adshare","label":"Maximum modeled ad spend share of revenue","expr":"margin","unit":"%","precision":2}],"result":"ratio","formula":"Break-even ROAS = 100 / contribution margin before advertising (%)."};
+export const {calculate,explain,toCsv,monetaryFields,hasMoney}=makeCalculator(spec);

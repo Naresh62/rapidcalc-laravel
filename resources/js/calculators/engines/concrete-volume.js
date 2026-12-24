@@ -1,0 +1,14 @@
+export const LENGTH={m:1,cm:.01,mm:.001,ft:.3048,in:.0254},VOLUME={m3:1,ft3:.3048**3,l:.001};
+export const fmt=v=>v!==0&&(Math.abs(v)<1e-6||Math.abs(v)>=1e9)?v.toExponential(8):new Intl.NumberFormat('en-US',{maximumSignificantDigits:10}).format(v);
+export function calculate(i){
+ const shape=i.shape;if(!['rectangle','column'].includes(shape))throw Error('Choose a supported shape.');if(!Object.hasOwn(LENGTH,i.dimension_unit)||!Object.hasOwn(LENGTH,i.depth_unit)||!Object.hasOwn(VOLUME,i.yield_unit))throw Error('Choose supported dimension and bag-yield units.');
+ const get=(key,min,max)=>{const raw=i[key];if(raw===undefined||raw===null||String(raw).trim()==='')throw Error(`Enter ${key}.`);const n=Number(raw);if(!Number.isFinite(n)||n<min||n>max)throw Error(`Invalid ${key}.`);return n;};
+ const factor=LENGTH[i.dimension_unit],depth=get('depth',1e-6,1e6)*LENGTH[i.depth_unit],count=get('count',1,10000),waste=get('waste',0,100),bagYield=get('yield',1e-6,100)*VOLUME[i.yield_unit];if(!Number.isInteger(count))throw Error('Piece count must be a whole number.');
+ let length=null,width=null,diameter=null,baseArea;
+ if(shape==='rectangle'){length=get('length',1e-6,1e6)*factor;width=get('width',1e-6,1e6)*factor;baseArea=length*width;}else{diameter=get('diameter',1e-6,1e6)*factor;baseArea=Math.PI*(diameter/2)**2;}
+ const perPiece=baseArea*depth,net=perPiece*count,extra=net*waste/100,total=net+extra,rawBags=total/bagYield;
+ if(!Number.isFinite(total)||total>1e12||rawBags>1e9)throw Error('Estimate exceeds supported volume or bag-count limits. Reduce dimensions/count or check bag yield.');
+ const bags=Math.max(1,Math.ceil(rawBags-Number.EPSILON*Math.max(1,rawBags)*4)),m3=total,ft3=total/VOLUME.ft3,yd3=ft3/27,litres=total*1000,details={shape,length,width,diameter,depth,count,waste,bagYield,baseArea,perPiece,net,extra,total,bags,rawBags,m3,ft3,yd3,litres,dimension_unit:i.dimension_unit,depth_unit:i.depth_unit,yield_unit:i.yield_unit,yield_input:Number(i.yield)};
+ return {value:fmt(m3)+' m³',rows:[['Order estimate',fmt(yd3)+' yd³'],['Order estimate',fmt(ft3)+' ft³'],['Order estimate',fmt(litres)+' L'],['Net geometric volume',fmt(net)+' m³'],['Added allowance',fmt(extra)+' m³'],['Whole bags at entered yield',String(bags)],['Bag yield used',fmt(bagYield)+' m³/bag']],details};
+}
+export function toCsv(d){const rows=[['Metric','Value','Unit'],['Shape',d.shape,''],['Identical pieces',d.count,'pieces'],...(d.shape==='rectangle'?[['Length',d.length,'m'],['Width',d.width,'m']]:[['Diameter',d.diameter,'m']]),['Thickness or height',d.depth,'m'],['Per-piece volume',d.perPiece,'m³'],['Net volume',d.net,'m³'],['Allowance',d.waste,'%'],['Extra volume',d.extra,'m³'],['Total volume',d.m3,'m³'],['Total volume',d.ft3,'ft³'],['Total volume',d.yd3,'yd³'],['Total volume',d.litres,'L'],['Mixed yield per bag',d.bagYield,'m³/bag'],['Whole bags',d.bags,'bags']];return rows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');}

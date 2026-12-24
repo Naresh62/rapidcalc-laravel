@@ -1,0 +1,3 @@
+import {makeCalculator} from './cgfactoryv150-runtime.js?v=1501';
+const spec={"fields":[{"name":"price","label":"Total property or project price","default":300000,"min":0,"max":1000000000000.0,"unit":"money"},{"name":"area","label":"Comparable measured area (sq ft)","default":1500,"min":0.01,"max":1000000000.0,"unit":"sq ft"}],"rows":[{"name":"perfoot","label":"Price per square foot","expr":["/","price","area"],"unit":"money","precision":2},{"name":"permetre","label":"Equivalent price per square metre","expr":["*","perfoot",10.763910416709722],"unit":"money","precision":2}],"result":"perfoot","formula":"Price per square foot = total price ÷ area in square feet."};
+export const {calculate,explain,toCsv,monetaryFields,hasMoney}=makeCalculator(spec);

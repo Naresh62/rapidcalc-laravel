@@ -1,0 +1,56 @@
+/* CalculatorGrove color anchors. Public and admin layouts. */
+/* Existing fonts, dimensions, layouts and responsive breakpoints are unchanged. */
+:root {
+  --cg-primary: #0e5745;
+  --cg-primary-hover: #0b4537;
+  --cg-accent: #23a675;
+  --cg-background: #f8faf9;
+  --cg-surface: #ffffff;
+  --cg-tint: #edf8f1;
+  --cg-text: #172b2a;
+  --cg-muted: #5b6f69;
+  --cg-border: #dce7e1;
+}
+html:not([data-rc-theme=dark]) {
+  --rc-ink: var(--cg-text);
+  --rc-muted: var(--cg-muted);
+  --rc-accent: var(--cg-primary);
+  --rc-tint: var(--cg-tint);
+  --rc-line: var(--cg-border);
+  --rc-surface: var(--cg-surface);
+  --purple: var(--cg-primary);
+  --border: var(--cg-border);
+  --muted: var(--cg-muted);
+  background-color: var(--cg-background);
+  color: var(--cg-text);
+}
+html:not([data-rc-theme=dark]) body {
+  background-color: var(--cg-background);
+}
+html:not([data-rc-theme=dark]) .site-header,
+html:not([data-rc-theme=dark]) .site-footer {
+  border-color: var(--cg-border);
+}
+html:not([data-rc-theme=dark]) :is(.primary-button,.home-button,.hc-equals,.home-filters button.active) {
+  background-color: var(--cg-primary);
+  color: #fff;
+  border-color: var(--cg-primary);
+}
+html:not([data-rc-theme=dark]) :is(.primary-button,.home-button,.hc-equals,.home-filters button.active):hover {
+  background-color: var(--cg-primary-hover);
+  border-color: var(--cg-primary-hover);
+}
+html:not([data-rc-theme=dark]) :is(input[type=range],input[type=checkbox],input[type=radio],progress) {
+  accent-color: var(--cg-primary);
+}
+html[data-rc-theme=dark] {
+  --rc-ink: #e3efe8;
+  --rc-muted: #b6ccc1;
+  --rc-accent: #99dfbd;
+  --rc-tint: #233e31;
+  --rc-line: #365749;
+  --rc-surface: #1b3028;
+}
+html[data-rc-theme=dark] :is(input[type=range],input[type=checkbox],input[type=radio],progress) {
+  accent-color: #54c793;
+}

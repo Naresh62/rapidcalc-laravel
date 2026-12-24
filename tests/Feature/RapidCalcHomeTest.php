@@ -12,7 +12,7 @@ class RapidCalcHomeTest extends TestCase {
  public function test_home_only_links_published_calculators_and_guides(): void {
   $page=$this->page('visible-percentage',true);$this->page('hidden-percentage',false);
   foreach([true,false] as $published){$g=new RapidCalcGuide;$g->forceFill(['slug'=>$published?'public-guide':'draft-guide','title'=>$published?'Published guide title':'Secret draft article','excerpt'=>'A practical explanation.','seo_title'=>'Guide title','seo_description'=>'Guide summary','sections'=>[['heading'=>'Method','body'=>'A worked example.']],'published'=>$published,'published_at'=>$published?now():null])->save();}
-  $this->get('/')->assertOk()->assertSee('Visible calculator')->assertSee('/visible-percentage/',false)->assertSee('Published guide title')->assertSee('/guides/public-guide/',false)->assertDontSee('Hidden draft calculator')->assertDontSee('/hidden-percentage/',false)->assertDontSee('Secret draft article')->assertSee('data-home-tool',false);
+  $this->get('/')->assertOk()->assertSee('Visible calculator')->assertSee('/visible-percentage/',false)->assertSee('Published guide title')->assertSee('/guides/public-guide/',false)->assertDontSee('Hidden draft calculator')->assertDontSee('/hidden-percentage/',false)->assertDontSee('Secret draft article')->assertSee('data-directory-item',false);
  }
  public function test_empty_home_renders_without_broken_featured_links(): void {
   $this->get('/')->assertOk()->assertSee('More tools are on the way.')->assertSee('New guides will appear here as they are published.')->assertDontSee('/ratio-calculator/',false);

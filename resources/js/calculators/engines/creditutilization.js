@@ -1,0 +1,3 @@
+import {makeCalculator} from './cgfactoryv149-runtime.js?v=1491';
+const spec={"fields":[{"name":"balance","label":"Total reported revolving balance","default":1800,"min":0,"max":1000000000000.0,"unit":"money"},{"name":"limit","label":"Total revolving credit limit","default":6000,"min":0.01,"max":1000000000000.0,"unit":"money"}],"rows":[{"name":"available","label":"Remaining modeled credit","expr":["-","limit","balance"],"unit":"money","precision":2},{"name":"utilization","label":"Credit utilization","expr":["*",["/","balance","limit"],100],"unit":"%","precision":2}],"result":"utilization","formula":"Credit utilization = reported revolving balance / total credit limit × 100."};
+export const {calculate,explain,toCsv,monetaryFields,hasMoney}=makeCalculator(spec);

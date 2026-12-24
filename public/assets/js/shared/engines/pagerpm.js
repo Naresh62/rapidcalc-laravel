@@ -1,0 +1,3 @@
+import {makeCalculator} from './cgfactoryv150-runtime.js?v=1501';
+const spec={"fields":[{"name":"earnings","label":"Estimated advertising earnings","default":250,"min":0,"max":1000000000000.0,"unit":"money"},{"name":"views","label":"Page views in same period","default":50000,"min":1,"max":100000000000,"unit":"views","integer":true}],"rows":[{"name":"perview","label":"Estimated earnings per page view","expr":["/","earnings","views"],"unit":"money","precision":6},{"name":"rpm","label":"Page revenue per thousand views","expr":["*","perview",1000],"unit":"money","precision":4}],"result":"rpm","formula":"Page RPM = estimated earnings ÷ page views × 1,000."};
+export const {calculate,explain,toCsv,monetaryFields,hasMoney}=makeCalculator(spec);

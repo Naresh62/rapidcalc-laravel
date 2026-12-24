@@ -1,0 +1,15 @@
+/* Content links are distinguishable without relying only on their colour. */
+:is(.rc-guide-section,.article-section,.guide-body,.rc-guide-content) p a,
+:is(.rc-guide-section,.article-section,.guide-body,.rc-guide-content) li a{
+ text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:3px;
+}
+html:not([data-rc-theme=dark]) :is(.home-kicker,.home-page .eyebrow,.rc-hub-open,.rc-directory-heading>a){color:#275746}
+html[data-rc-theme=dark] :is(.home-kicker,.home-page .eyebrow,.rc-hub-open,.rc-directory-heading>a){color:#58e1b1}
+/* Keep the finder present before enhancement, avoiding a late search-box insertion. */
+.rc-quick-finder .rc-finder-status:empty{margin-block:0;min-height:0}
+.rc-quick-finder input:disabled{opacity:1}
+/* Keep the original image's layout box when a modern image source is used. */
+.site-header .brand picture{display:block;line-height:0}
+/* RapidCalc breadcrumb links V183 */
+.breadcrumb a{text-decoration-line:underline!important;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-skip-ink:auto}
+.breadcrumb a:hover,.breadcrumb a:focus-visible{text-decoration-thickness:2px}

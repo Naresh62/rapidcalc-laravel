@@ -1,0 +1,3 @@
+import {makeCalculator} from './cgfactoryv150-runtime.js?v=1501';
+const spec={"fields":[{"name":"previous","label":"Sales in previous period","default":80000,"min":0.01,"max":1000000000000.0,"unit":"money"},{"name":"current","label":"Sales in current period","default":100000,"min":0,"max":1000000000000.0,"unit":"money"}],"rows":[{"name":"change","label":"Absolute change in sales","expr":["-","current","previous"],"unit":"money","precision":2},{"name":"growth","label":"Sales growth percentage","expr":["*",["/","change","previous"],100],"unit":"%","precision":2}],"result":"growth","formula":"Sales growth = (current sales − previous sales) ÷ previous sales × 100."};
+export const {calculate,explain,toCsv,monetaryFields,hasMoney}=makeCalculator(spec);

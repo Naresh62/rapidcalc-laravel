@@ -1,7 +1,7 @@
 @extends('layouts.rapidcalc')
 <?php
 $seoTitle=$guide->seo_title;$seoDescription=$guide->seo_description;
-$articleSchema=['@context'=>'https://schema.org','@type'=>'Article','headline'=>$guide->title,'description'=>$guide->excerpt,'mainEntityOfPage'=>$guide->publicUrl(),'dateModified'=>$guide->updated_at->toAtomString()];
+$articleSchema=['@'.'context'=>'https://schema.org','@type'=>'Article','headline'=>$guide->title,'description'=>$guide->excerpt,'mainEntityOfPage'=>$guide->publicUrl(),'dateModified'=>$guide->updated_at->toAtomString()];
 if($guide->published_at)$articleSchema['datePublished']=$guide->published_at->toAtomString();
 if($guide->author_name)$articleSchema['author']=['@type'=>'Person','name'=>$guide->author_name];
 ?>
@@ -39,6 +39,7 @@ $readingMinutes=max(1,(int)ceil($guideWords/200));
      <h2>{{ $section['heading'] }}</h2>
      @include('guides.blocks',['sectionBody'=>$section['body'],'sectionKind'=>$kind])
     </section>
+    @if($loop->index===1 && count($guide->sections)>=4) @include('components.rapidcalc-ad',['placement'=>'guide_content']) @endif
    @endforeach
    @if($guide->sources)<section class="article-sources"><h2>Sources & further reading</h2><ul>@foreach($guide->sources as $source)<li><a href="{{ $source }}" target="_blank" rel="noopener noreferrer">{{ $source }} <span aria-hidden="true">↗</span></a></li>@endforeach</ul></section>@endif
    @if($relatedCalculator)<aside class="guide-tool-link"><div><span class="guide-kicker">READY TO TRY IT?</span><h2>{{ $relatedCalculator->title }}</h2><p>{{ $relatedCalculator->description }}</p></div><a class="primary-button" href="{{ \App\Support\RapidCalcUrl::page($relatedCalculator) }}">Open calculator →</a></aside>@endif

@@ -1,30 +1,30 @@
 /* Public calculator and learning-guide headings. No admin or engine changes. */
-.calculator-page .page-head .eyebrow,.guide-article-head .eyebrow{display:inline-flex;align-items:center;max-width:100%;border:1px solid #dcd2fc;border-radius:100px;background:#f1edff;color:#5837bf;padding:6px 11px;font-size:11px;font-weight:750;letter-spacing:.075em;line-height:1.5}
-.calculator-page .page-head h1,.guide-article-head h1{color:#19213b;font-weight:800;letter-spacing:-.035em;line-height:1.2;overflow-wrap:break-word;margin:14px 0 12px}
+.calculator-page .page-head .eyebrow,.guide-article-head .eyebrow{display:inline-flex;align-items:center;max-width:100%;border:1px solid #97e7cb;border-radius:100px;background:#d3f7eb;color:#285c4a;padding:6px 11px;font-size:11px;font-weight:750;letter-spacing:.075em;line-height:1.5}
+.calculator-page .page-head h1,.guide-article-head h1{color:#17251f;font-weight:800;letter-spacing:-.035em;line-height:1.2;overflow-wrap:break-word;margin:14px 0 12px}
 .calculator-page .page-head h1{font-size:clamp(29px,3.6vw,42px)}
-.calculator-page .page-head>p,.guide-article-head>p{max-width:75ch;color:#52617c;line-height:1.75}
-.rc-guide,.guide-body{min-width:0;color:#43536e;font-size:16px;line-height:1.85}
-.rc-guide .rc-guide-section,.guide-body .article-section{scroll-margin-top:110px;padding-top:26px;margin-top:26px;border-top:1px solid #e2e5ef}
+.calculator-page .page-head>p,.guide-article-head>p{max-width:75ch;color:#50655d;line-height:1.75}
+.rc-guide,.guide-body{min-width:0;color:#41574e;font-size:16px;line-height:1.85}
+.rc-guide .rc-guide-section,.guide-body .article-section{scroll-margin-top:110px;padding-top:26px;margin-top:26px;border-top:1px solid #dee7e4}
 .rc-guide .rc-guide-section:first-child,.guide-body .article-section:first-of-type{padding-top:0;margin-top:0;border-top:0}
-.rc-guide .rc-guide-section>h2,.guide-body .article-section>h2,.guide-body .article-sources>h2{display:block;margin:0 0 20px;padding:3px 0 3px 14px;border-left:4px solid #7451dc;color:#302259;font-size:clamp(22px,2.2vw,27px);font-weight:750;line-height:1.35;letter-spacing:-.025em;text-wrap:balance;overflow-wrap:break-word}
-.rc-guide h3,.guide-body h3{font-size:19px;color:#302259;font-weight:700;line-height:1.45;margin:24px 0 12px}
-.rc-guide .rc-guide-section>p,.guide-body .article-section>p{margin:0 0 18px;color:#43536e;line-height:1.85}
-.rc-guide .rc-guide-formula .rc-formula-note,.guide-body .article-formula{border:1px solid #ded3fb;border-left:4px solid #7046d6;background:#f2edff;border-radius:0 12px 12px 0;padding:18px 20px;color:#3c296e;font-size:16px;font-weight:650;line-height:1.8;overflow-wrap:anywhere;white-space:pre-line}
-.guide-body .article-formula p{margin:0;color:#3c296e}.guide-body .article-formula>span{display:block;color:#66499d;font-size:11px;letter-spacing:.08em;margin-bottom:8px}
-.rc-guide .rc-guide-example,.guide-body .article-section-example{border:1px solid #ded7ef;border-radius:15px;background:#fff;padding:24px;margin-block:24px;box-shadow:0 3px 12px #3b236506}
-.rc-guide .rc-guide-example>h2,.guide-body .article-section-example>h2{font-size:22px;border-left-color:#a48adf;margin-bottom:16px}
+.rc-guide .rc-guide-section>h2,.guide-body .article-section>h2,.guide-body .article-sources>h2{display:block;margin:0 0 20px;padding:3px 0 3px 14px;border-left:4px solid #2a785d;color:#193028;font-size:clamp(22px,2.2vw,27px);font-weight:750;line-height:1.35;letter-spacing:-.025em;text-wrap:balance;overflow-wrap:break-word}
+.rc-guide h3,.guide-body h3{font-size:19px;color:#193028;font-weight:700;line-height:1.45;margin:24px 0 12px}
+.rc-guide .rc-guide-section>p,.guide-body .article-section>p{margin:0 0 18px;color:#41574e;line-height:1.85}
+.rc-guide .rc-guide-formula .rc-formula-note,.guide-body .article-formula{border:1px solid #9fe7ce;border-left:4px solid #297057;background:#d4f7eb;border-radius:0 12px 12px 0;padding:18px 20px;color:#1e3b31;font-size:16px;font-weight:650;line-height:1.8;overflow-wrap:anywhere;white-space:pre-line}
+.guide-body .article-formula p{margin:0;color:#1e3b31}.guide-body .article-formula>span{display:block;color:#396153;font-size:11px;letter-spacing:.08em;margin-bottom:8px}
+.rc-guide .rc-guide-example,.guide-body .article-section-example{border:1px solid #c5e0d7;border-radius:15px;background:#fff;padding:24px;margin-block:24px;box-shadow:0 3px 12px #1a362c06}
+.rc-guide .rc-guide-example>h2,.guide-body .article-section-example>h2{font-size:22px;border-left-color:#47a986;margin-bottom:16px}
 .rc-guide .rc-guide-example>p:last-child,.guide-body .article-section-example>p:last-child{margin-bottom:0}
-.guide-body .example-label{display:block;font-size:10px;letter-spacing:.1em;color:#71569d;font-weight:750;margin-bottom:12px}
-.rc-guide .rc-faq,.guide-body .article-faq{border:1px solid #e1dcec;border-radius:12px;background:#fff;margin:12px 0;overflow:hidden}
-.rc-guide .rc-faq>summary,.guide-body .article-faq>summary{padding:16px 18px;color:#3a2a64;font-size:15px;font-weight:650;line-height:1.6;cursor:pointer;min-height:50px}
-.rc-guide .rc-faq[open]>summary,.guide-body .article-faq[open]>summary{background:#f6f2ff;border-bottom:1px solid #e7def6}
-.rc-guide .rc-faq>div,.guide-body .article-faq>div{padding:16px 18px;color:#43536e}.rc-guide .rc-faq>div p,.guide-body .article-faq>div p{margin:0;font-size:15px;line-height:1.8}
-.rc-guide-nav,.guide-toc{border:1px solid #e1daef;border-radius:14px;background:white;box-shadow:0 3px 14px #33215104}
-.rc-guide-nav .rc-guide-label,.guide-toc>strong{display:block;color:#6b4c9c;font-size:11px;font-weight:800;letter-spacing:.1em;border-bottom:1px solid #e9e3f2;padding-bottom:13px;margin-bottom:10px}
-.rc-guide-nav>a,.guide-toc>a{border-radius:8px;color:#52617a;line-height:1.6;font-size:14px;padding:9px 10px}
-.rc-guide-nav>a:hover,.guide-toc>a:hover,.rc-guide-nav>a:focus-visible,.guide-toc>a:focus-visible{background:#f3eeff;color:#5635b3}
-.rc-guide-nav>a.rc-back-tool{color:#5c38bf;font-weight:700;margin-top:12px;padding-top:14px;border-top:1px solid #e9e3f2;border-radius:0}
-.rc-guide .rc-steps,.guide-body .article-steps{line-height:1.85;color:#43536e}.rc-guide .rc-steps li,.guide-body .article-steps li{padding-left:5px;margin-bottom:10px}
-.rc-guide .rc-faq>summary:focus-visible,.guide-body .article-faq>summary:focus-visible{outline:3px solid #9271da;outline-offset:-4px}
+.guide-body .example-label{display:block;font-size:10px;letter-spacing:.1em;color:#466b5e;font-weight:750;margin-bottom:12px}
+.rc-guide .rc-faq,.guide-body .article-faq{border:1px solid #d2e2dc;border-radius:12px;background:#fff;margin:12px 0;overflow:hidden}
+.rc-guide .rc-faq>summary,.guide-body .article-faq>summary{padding:16px 18px;color:#1f3930;font-size:15px;font-weight:650;line-height:1.6;cursor:pointer;min-height:50px}
+.rc-guide .rc-faq[open]>summary,.guide-body .article-faq[open]>summary{background:#e0faf1;border-bottom:1px solid #cae9de}
+.rc-guide .rc-faq>div,.guide-body .article-faq>div{padding:16px 18px;color:#41574e}.rc-guide .rc-faq>div p,.guide-body .article-faq>div p{margin:0;font-size:15px;line-height:1.8}
+.rc-guide-nav,.guide-toc{border:1px solid #cbe2da;border-radius:14px;background:white;box-shadow:0 3px 14px #192f2704}
+.rc-guide-nav .rc-guide-label,.guide-toc>strong{display:block;color:#3c6456;font-size:11px;font-weight:800;letter-spacing:.1em;border-bottom:1px solid #d9e9e4;padding-bottom:13px;margin-bottom:10px}
+.rc-guide-nav>a,.guide-toc>a{border-radius:8px;color:#50655c;line-height:1.6;font-size:14px;padding:9px 10px}
+.rc-guide-nav>a:hover,.guide-toc>a:hover,.rc-guide-nav>a:focus-visible,.guide-toc>a:focus-visible{background:#d6f8ec;color:#265846}
+.rc-guide-nav>a.rc-back-tool{color:#295d4b;font-weight:700;margin-top:12px;padding-top:14px;border-top:1px solid #d9e9e4;border-radius:0}
+.rc-guide .rc-steps,.guide-body .article-steps{line-height:1.85;color:#41574e}.rc-guide .rc-steps li{padding-left:44px;margin-bottom:10px}.guide-body .article-steps li{padding-left:5px;margin-bottom:10px}
+.rc-guide .rc-faq>summary:focus-visible,.guide-body .article-faq>summary:focus-visible{outline:3px solid #3c9374;outline-offset:-4px}
 @media(max-width:720px){.calculator-page .page-head h1,.guide-article-head h1{font-size:30px}.calculator-page .page-head .eyebrow,.guide-article-head .eyebrow{font-size:10px;padding:5px 9px;letter-spacing:.06em}.rc-guide .rc-guide-section>h2,.guide-body .article-section>h2,.guide-body .article-sources>h2{font-size:22px;padding-left:12px;margin-bottom:16px}.rc-guide .rc-guide-example,.guide-body .article-section-example{padding:18px;margin-block:20px}.rc-guide .rc-guide-example>h2,.guide-body .article-section-example>h2{font-size:20px}.rc-guide .rc-guide-section,.guide-body .article-section{padding-top:22px;margin-top:22px;scroll-margin-top:90px}.rc-guide .rc-guide-formula .rc-formula-note,.guide-body .article-formula{padding:15px;font-size:15px}.rc-guide-nav{position:static}.rc-guide .rc-faq>summary,.guide-body .article-faq>summary{padding:14px 16px}}
 @media print{.rc-guide .rc-guide-section>h2,.guide-body .article-section>h2{break-after:avoid;color:#222;border-left-color:#777}.rc-guide .rc-guide-example,.guide-body .article-section-example{box-shadow:none}.rc-guide .rc-faq,.guide-body .article-faq{break-inside:avoid}}

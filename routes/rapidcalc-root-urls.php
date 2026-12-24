@@ -1,4 +1,6 @@
 <?php
+require __DIR__.'/rapidcalc-support.php';
+require __DIR__.'/rapidcalc-silos.php';
 use App\Models\RapidCalcPage;
 use App\Support\RapidCalcUrl;
 use App\Support\RapidCalcRegistry;

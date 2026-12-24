@@ -7,16 +7,16 @@ export function decodePreferences(text){try{return normalizePreferences(JSON.par
 export function effectiveTheme(theme,deviceDark){return theme==='dark'||(theme==='system'&&deviceDark)?'dark':'light';}
 export function readPreferences(storage){try{return decodePreferences(storage.getItem(STORAGE_KEY));}catch{return normalizePreferences(null);}}
 export function savePreferences(storage,prefs){try{storage.setItem(STORAGE_KEY,JSON.stringify(normalizePreferences(prefs)));return true;}catch{return false;}}
-export function currencyPolicy(engine,mode='',fixed=''){
+export function currencyPolicy(engine,mode='',fixed='',hasCurrencyField=false){
  if(mode==='fixed'&&CURRENCIES.includes(fixed))return {mode:'fixed',currency:fixed};
  if(Object.hasOwn(FIXED,engine))return {mode:'fixed',currency:FIXED[engine]};
- return {mode:engine==='compound'||mode==='global'?'global':'none'};
+ return {mode:engine==='compound'||mode==='global'||(!mode&&hasCurrencyField)?'global':'none'};
 }
 function init(){
  const currency=document.querySelector('#rc-global-currency'),theme=document.querySelector('#rc-global-theme');if(!currency||!theme)return;
  let storage;try{storage=window.localStorage;}catch{storage=null;}
  let state=readPreferences(storage),applying=false;const device=window.matchMedia('(prefers-color-scheme: dark)'),html=document.documentElement;
- const root=document.querySelector('#calculator-tool[data-engine]'),local=root?.querySelector('select[name="currency"]'),policy=currencyPolicy(root?.dataset.engine,root?.dataset.currencyMode,root?.dataset.fixedCurrency);
+ const root=document.querySelector('#calculator-tool[data-engine]'),local=root?.querySelector('select[name="currency"]'),policy=currencyPolicy(root?.dataset.engine,root?.dataset.currencyMode,root?.dataset.fixedCurrency,Boolean(local));
  const status=document.querySelector('#rc-preferences-status'),temporary=document.querySelector('.rc-pref-save-note');
  if(local&&policy.mode!=='none'){
   const note=document.createElement('p');note.id='rc-global-currency-note';note.className='rc-currency-note';note.textContent=policy.mode==='fixed'?`This calculator uses ${policy.currency}. Global currency applies to other supported calculators.`:'Currency is shared across supported calculators. Amounts are not converted.';

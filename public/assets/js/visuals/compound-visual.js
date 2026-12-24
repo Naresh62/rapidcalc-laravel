@@ -1,4 +1,4 @@
-import {calculate,money,toCsv} from '../shared/engines/compound.js?v=13';
+import {calculate,money,toCsv} from '../shared/engines/compound.js?v=152';
 const NS='http://www.w3.org/2000/svg';
 function node(tag,attrs={},text){const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;}
 const compact=n=>n>=1e12?`${Number((n/1e12).toPrecision(3))}T`:n>=1e9?`${Number((n/1e9).toPrecision(3))}B`:n>=1e6?`${Number((n/1e6).toPrecision(3))}M`:n>=1e3?`${Number((n/1e3).toPrecision(3))}K`:String(Number(n.toPrecision(3)));

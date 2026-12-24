@@ -1,0 +1,11 @@
+
+# RapidCalc static cache V177
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|woff|woff2|webp|png|jpg|jpeg|svg|ico)$">
+    Header set Cache-Control "public, max-age=604800, must-revalidate"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/css application/javascript text/javascript image/svg+xml
+</IfModule>
+# /RapidCalc static cache V177

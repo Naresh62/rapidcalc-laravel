@@ -31,7 +31,19 @@ export function evaluateExpression(expression){
  function power(){let value=primary();if(peek()==='^'){take('^');value=checked(value**unary());}return value;}
  function unary(){if(peek()==='+'){take('+');return unary();}if(peek()==='-'){take('-');return checked(-unary());}return power();}
  function term(){let value=unary();while(peek()==='*'||peek()==='/'){const operator=tokens[pos++].type;const right=unary();if(operator==='/'&&right===0)throw Error('Cannot divide by zero.');value=checked(operator==='*'?value*right:value/right);}return value;}
- function expressionRule(){let value=term();while(peek()==='+'||peek()==='-'){const operator=tokens[pos++].type;const right=term();value=checked(operator==='+'?value+right:value-right);}return value;}
+ // A standalone percentage on the right of + or - is relative to the left value.
+ // Multiplication/division keep mathematical fraction semantics: 200*10% = 20.
+ function relativePercent(start,end){
+  let part=tokens.slice(start,end);
+  while(part[0]?.type==='('&&part.at(-1)?.type===')'){
+   let level=0,wrap=true;for(let i=0;i<part.length;i++){if(part[i].type==='(')level++;if(part[i].type===')')level--;if(level===0&&i<part.length-1){wrap=false;break;}}
+   if(!wrap)break;part=part.slice(1,-1);
+  }
+  if(part.at(-1)?.type!=='%')return false;
+  let level=0;for(let i=0;i<part.length-1;i++){const t=part[i].type;if(t==='(')level++;else if(t===')')level--;else if(level===0&&['+','-','*','/','^'].includes(t)&&!(i===0&&['+','-'].includes(t)))return false;}
+  return true;
+ }
+ function expressionRule(){let value=term();while(peek()==='+'||peek()==='-'){const operator=tokens[pos++].type,start=pos;let right=term();if(relativePercent(start,pos))right=checked(value*right);value=checked(operator==='+'?value+right:value-right);}return value;}
  const result=expressionRule();if(pos!==tokens.length)throw Error('Add an operator between values and check parentheses.');return result;
 }
 export function displayNumber(value){if(!Number.isFinite(value))throw Error('Invalid result.');return String(Number(value.toPrecision(12)));}

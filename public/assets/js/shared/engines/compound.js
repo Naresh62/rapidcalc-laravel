@@ -2,7 +2,7 @@ export const CURRENCIES=['USD','GBP','CAD','AUD','EUR','INR','JPY'];
 export const COMPOUNDING={annually:1,semiannually:2,quarterly:4,monthly:12,daily:365,continuous:Infinity};
 export const CONTRIBUTIONS={none:0,monthly:1,quarterly:3,annually:12};
 const LABELS={annually:'Annually',semiannually:'Semiannually',quarterly:'Quarterly',monthly:'Monthly',daily:'Daily (365)',continuous:'Continuously'};
-export function money(n,currency='USD'){if(!Number.isFinite(n))throw Error('Result is outside the supported range.');if(!CURRENCIES.includes(currency))throw Error('Choose a supported currency.');return new Intl.NumberFormat('en-US',{style:'currency',currency,currencyDisplay:'code'}).format(Object.is(n,-0)?0:n);}
+export function money(n,currency='USD'){if(!Number.isFinite(n))throw Error('Result is outside the supported range.');if(!CURRENCIES.includes(currency))throw Error('Choose a supported currency.');return new Intl.NumberFormat('en-US',{style:'currency',currency,currencyDisplay:'symbol'}).format(Object.is(n,-0)?0:n);}
 function number(n,name,min,max){if(!Number.isFinite(n)||n<min||n>max)throw Error(`${name} must be between ${min} and ${max}.`);return n;}
 export function calculate(input){
  const {currency='USD',compound_frequency='monthly',contribution_frequency='monthly',contribution_timing='end'}=input;

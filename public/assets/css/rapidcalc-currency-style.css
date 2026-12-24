@@ -1,0 +1,23 @@
+/* Presentation only: retains the native currency select and its events. */
+.site-header .rc-preferences #rc-global-currency{
+ box-sizing:border-box;font-family:inherit;font-weight:600;
+ border:1px solid var(--rc-pref-border,#d2e4de);border-radius:10px;
+ background-color:var(--rc-pref-bg,#f0fcf8);color:var(--rc-pref-text,#273831);
+ box-shadow:none;cursor:pointer;outline:none;
+}
+.site-header .rc-preferences #rc-global-currency:hover{border-color:#50b18f}
+.site-header .rc-preferences #rc-global-currency:focus{outline:2px solid #3c9576;outline-offset:2px;box-shadow:none}
+@media(min-width:851px){
+ .site-header .header-inner .rc-preferences #rc-global-currency{
+  width:112px;max-width:120px;min-width:0;height:44px;min-height:44px;
+  padding:8px 8px 8px 12px;font-size:13px;line-height:1.4;
+ }
+ .site-header .header-inner .rc-theme-icon-control:focus-within{outline:2px solid #3c9576;outline-offset:2px}
+}
+html[data-rc-theme="dark"] .site-header .rc-preferences #rc-global-currency{
+ background-color:var(--rc-pref-bg,#1d2924);color:var(--rc-pref-text,#e3f2ed);border-color:var(--rc-pref-border,#364741)
+}
+@media(forced-colors:active){
+ .site-header .rc-preferences #rc-global-currency{appearance:auto;background:Canvas;color:CanvasText;border-color:ButtonText}
+ .site-header .rc-preferences #rc-global-currency:focus{outline:2px solid Highlight}
+}

@@ -1,0 +1,1 @@
+<nav class="rc-support-links shell" aria-label="Contact and feedback"><a href="{{ route('rapidcalc.support.contact') }}">Contact us</a><a href="{{ route('rapidcalc.support.bug',['page'=>request()->getPathInfo()]) }}">Report a bug</a></nav>

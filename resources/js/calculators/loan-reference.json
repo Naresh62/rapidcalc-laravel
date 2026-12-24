@@ -1,0 +1,242 @@
+[
+  {
+    "input": {
+      "principal": 100000.0,
+      "rate": 4.0,
+      "term": 360,
+      "term_unit": "months",
+      "extra": 0.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 477.42,
+    "base": {
+      "months": 360,
+      "interest": 71868.0,
+      "totalPaid": 171868.0,
+      "lastPayment": 474.22
+    },
+    "actual": {
+      "months": 360,
+      "interest": 71868.0,
+      "totalPaid": 171868.0,
+      "lastPayment": 474.22
+    }
+  },
+  {
+    "input": {
+      "principal": 250000.0,
+      "rate": 6.5,
+      "term": 360,
+      "term_unit": "months",
+      "extra": 100.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 1580.17,
+    "base": {
+      "months": 360,
+      "interest": 318861.58,
+      "totalPaid": 568861.58,
+      "lastPayment": 1580.55
+    },
+    "actual": {
+      "months": 304,
+      "interest": 260001.4,
+      "totalPaid": 510001.4,
+      "lastPayment": 909.89
+    }
+  },
+  {
+    "input": {
+      "principal": 25000.0,
+      "rate": 7.0,
+      "term": 60,
+      "term_unit": "months",
+      "extra": 100.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 495.03,
+    "base": {
+      "months": 60,
+      "interest": 4701.82,
+      "totalPaid": 29701.82,
+      "lastPayment": 495.05
+    },
+    "actual": {
+      "months": 49,
+      "interest": 3762.8,
+      "totalPaid": 28762.8,
+      "lastPayment": 201.36
+    }
+  },
+  {
+    "input": {
+      "principal": 12000.0,
+      "rate": 0.0,
+      "term": 12,
+      "term_unit": "months",
+      "extra": 100.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 1000.0,
+    "base": {
+      "months": 12,
+      "interest": 0.0,
+      "totalPaid": 12000.0,
+      "lastPayment": 1000.0
+    },
+    "actual": {
+      "months": 11,
+      "interest": 0.0,
+      "totalPaid": 12000.0,
+      "lastPayment": 1000.0
+    }
+  },
+  {
+    "input": {
+      "principal": 180000.0,
+      "rate": 6.0,
+      "term": 360,
+      "term_unit": "months",
+      "extra": 0.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 1079.19,
+    "base": {
+      "months": 360,
+      "interest": 208509.14,
+      "totalPaid": 388509.14,
+      "lastPayment": 1079.93
+    },
+    "actual": {
+      "months": 360,
+      "interest": 208509.14,
+      "totalPaid": 388509.14,
+      "lastPayment": 1079.93
+    }
+  },
+  {
+    "input": {
+      "principal": 1000000.0,
+      "rate": 0.1,
+      "term": 480,
+      "term_unit": "months",
+      "extra": 0.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 2125.36,
+    "base": {
+      "months": 480,
+      "interest": 20175.07,
+      "totalPaid": 1020175.07,
+      "lastPayment": 2127.63
+    },
+    "actual": {
+      "months": 480,
+      "interest": 20175.07,
+      "totalPaid": 1020175.07,
+      "lastPayment": 2127.63
+    }
+  },
+  {
+    "input": {
+      "principal": 100000.0,
+      "rate": 19.99,
+      "term": 60,
+      "term_unit": "months",
+      "extra": 350.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 2648.83,
+    "base": {
+      "months": 60,
+      "interest": 58930.0,
+      "totalPaid": 158930.0,
+      "lastPayment": 2649.03
+    },
+    "actual": {
+      "months": 50,
+      "interest": 47172.94,
+      "totalPaid": 147172.94,
+      "lastPayment": 230.27
+    }
+  },
+  {
+    "input": {
+      "principal": 0.03,
+      "rate": 0.0,
+      "term": 2,
+      "term_unit": "months",
+      "extra": 0.0,
+      "currency": "USD",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 0.02,
+    "base": {
+      "months": 2,
+      "interest": 0.0,
+      "totalPaid": 0.03,
+      "lastPayment": 0.01
+    },
+    "actual": {
+      "months": 2,
+      "interest": 0.0,
+      "totalPaid": 0.03,
+      "lastPayment": 0.01
+    }
+  },
+  {
+    "input": {
+      "principal": 10000000.0,
+      "rate": 2.5,
+      "term": 240,
+      "term_unit": "months",
+      "extra": 20000.0,
+      "currency": "JPY",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 52990.0,
+    "base": {
+      "months": 240,
+      "interest": 2717701.0,
+      "totalPaid": 12717701.0,
+      "lastPayment": 53091.0
+    },
+    "actual": {
+      "months": 162,
+      "interest": 1786573.0,
+      "totalPaid": 11786573.0,
+      "lastPayment": 35183.0
+    }
+  },
+  {
+    "input": {
+      "principal": 1000000000.0,
+      "rate": 1.0,
+      "term": 600,
+      "term_unit": "months",
+      "extra": 0.0,
+      "currency": "EUR",
+      "first_payment": "2026-12-31"
+    },
+    "regularPayment": 2118591.8,
+    "base": {
+      "months": 600,
+      "interest": 271155082.2,
+      "totalPaid": 1271155082.2,
+      "lastPayment": 2118594.0
+    },
+    "actual": {
+      "months": 600,
+      "interest": 271155082.2,
+      "totalPaid": 1271155082.2,
+      "lastPayment": 2118594.0
+    }
+  }
+]

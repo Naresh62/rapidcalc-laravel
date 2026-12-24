@@ -7,7 +7,7 @@
 @else
 <label for="calc-{{ $field['name'] }}">{{ $field['label'] }}</label>
 @if(($field['type'] ?? 'number')==='select')
-<select id="calc-{{ $field['name'] }}" name="{{ $field['name'] }}">@foreach($field['options'] as $value=>$label)<option value="{{ $value }}" @selected($value===$field['default'])>{{ $label }}</option>@endforeach</select>
+<select id="calc-{{ $field['name'] }}" name="{{ $field['name'] }}">@foreach($field['options'] as $value=>$label)<option value="{{ $value }}" @selected((string)$value === (string)$field['default'])>{{ $label }}</option>@endforeach</select>
 @elseif(($field['type'] ?? 'number')==='date')
 <input id="calc-{{ $field['name'] }}" name="{{ $field['name'] }}" type="date" min="0001-01-01" max="9999-12-31" value="{{ $field['default']==='today' ? '' : $field['default'] }}" @if($field['default']==='today') data-default-today @endif required>
 @else

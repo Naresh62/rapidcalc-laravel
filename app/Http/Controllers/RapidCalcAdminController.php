@@ -17,7 +17,7 @@ class RapidCalcAdminController extends Controller {
   Auth::logout(); $request->session()->invalidate(); $request->session()->regenerateToken();
   return redirect()->route('rapidcalc.admin.login');
  }
- public function index() { return view('rapidcalc-admin.index',['pages'=>RapidCalcPage::orderBy('title')->get()]); }
+ public function index() { return app(\App\Http\Controllers\RapidCalcLibraryController::class)->index(request(),'pages'); }
 
  public function create() {return view('rapidcalc-admin.edit',['page'=>null]);}
  public function store(Request $request) {
@@ -25,7 +25,7 @@ class RapidCalcAdminController extends Controller {
    'title'=>'required|string|max:200','description'=>'required|string|max:1000',
    'seo_title'=>'required|string|max:255','seo_description'=>'required|string|max:500',
    'slug'=>['required','string','max:160','regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/','unique:rapidcalc_pages,slug',\Illuminate\Validation\Rule::notIn(\App\Support\RapidCalcUrl::reserved())],
-   'category'=>['required',\Illuminate\Validation\Rule::in(['utility','math','finance','health'])],
+   'category'=>['required',\Illuminate\Validation\Rule::in(['utility','math','finance','health','everyday','construction','converters','science','sports'])],
    'engine'=>['required',\Illuminate\Validation\Rule::in(array_keys(\App\Support\RapidCalcRegistry::all()))],
    'published'=>'sometimes|boolean','sections'=>'required|array|min:1|max:15',
    'sections.*.heading'=>'required|string|max:180','sections.*.body'=>'required|string|max:12000',

@@ -1,0 +1,42 @@
+/* Responsive admin shell, libraries, login and content editors. */
+.rc-admin-menu{display:none}
+@media(max-width:900px){
+body .sidebar{position:static;inset:auto;box-sizing:border-box;width:100%;padding:12px 14px;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px;border-right:0;border-bottom:1px solid var(--border,#e2eae7)}
+body .sidebar .brand{padding:0;min-width:0;font-size:22px}body .sidebar .brand small{font-size:8px}
+body .sidebar :is(.nav-label,.sidebar-note){display:none}
+body .sidebar .side-nav a{white-space:normal;min-width:0;overflow-wrap:anywhere}
+body .sidebar .side-nav{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+body.rc-admin-mobile-enhanced .sidebar .side-nav:not(.rc-admin-nav-open){display:none}
+body .rc-admin-menu{display:inline-flex;margin-left:auto;align-items:center;justify-content:center;min-width:64px;min-height:44px;padding:8px 12px;border:1px solid var(--border,#e2eae7);border-radius:8px;background:white;color:#244137;font:inherit;font-size:14px}
+body .main-shell{margin-left:0;width:100%;min-width:0}
+body .topbar{padding:12px 14px;min-height:60px;flex-wrap:wrap;gap:8px}
+body .account{flex-wrap:wrap;gap:8px;max-width:100%}body .account-email{max-width:180px}
+body .content{width:100%;max-width:100%;padding:20px 14px 28px;min-width:0}
+body .editor-layout{grid-template-columns:minmax(0,1fr);gap:16px}body .editor-main{min-width:0;gap:16px}body .editor-aside{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;min-width:0}
+body .editor-panel{padding:18px;min-width:0}
+body .page-heading{align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+body .panel-heading{flex-wrap:wrap;gap:10px;padding:16px}
+body .filter-row{padding:0 16px 16px;flex-wrap:wrap}body .filter-select{width:auto;flex:1 1 140px}body .search-field{min-width:0;flex:2 1 220px}
+body .calculator-row{grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:16px}body .calculator-name{min-width:0}body .row-actions{grid-column:1/-1;flex-wrap:wrap}
+body .table-header{display:none}
+body :is(.page-title,.page-path,.field-help,.engine-note,.search-preview,.help-note,.alert){overflow-wrap:anywhere;min-width:0}
+body :is(.button,.password-toggle,.text-button){min-height:44px}
+body .section-controls{flex-wrap:wrap;gap:10px}
+body .savebar{padding:12px;padding-bottom:max(12px,env(safe-area-inset-bottom));gap:10px;flex-wrap:wrap;bottom:0;max-width:100%;min-width:0}
+body .savebar>span{display:block;flex:1 1 100%;overflow-wrap:anywhere}body .savebar>div{display:flex;flex:1 1 100%;flex-wrap:wrap;gap:8px}body .savebar>div>.button{flex:1 1 130px}
+body .library-bottom{flex-wrap:wrap;gap:10px}
+}
+@media(max-width:600px){
+body :is(input:not([type=checkbox]):not([type=radio]),select,textarea){font-size:16px;max-width:100%;min-width:0}
+body textarea{min-height:140px;line-height:1.65}body .password-field input{padding-right:72px}
+body .two-columns{grid-template-columns:minmax(0,1fr)}body .editor-aside{grid-template-columns:minmax(0,1fr)}body .editor-panel{padding:16px 14px}
+body .field label{flex-wrap:wrap;gap:5px;line-height:1.5}body .content-section{min-width:0;padding:14px 10px}body .content-section legend{max-width:100%;overflow-wrap:anywhere}
+body .page-heading h1{font-size:26px;letter-spacing:-.5px}body .page-heading>.button{width:100%}
+body .publish-switch{min-height:52px;align-items:center}body .publish-switch input{width:22px;height:22px;min-height:22px}
+body .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body .stats-grid.rc-library-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+body .stat{padding:14px 10px}body .stat strong{font-size:26px}body .stat small{overflow-wrap:anywhere}
+body .login-card{width:100%;max-width:100%;padding:24px 18px}body .login-wrap{width:calc(100% - 24px);max-width:460px;margin-inline:auto}body .guest-brand{padding-inline:12px}
+body .topbar .workspace-name>span{display:none}body .account-email{max-width:155px}
+body .admin-footer{padding:18px 14px;flex-wrap:wrap;gap:8px}
+body .rc-library-tabs{flex-wrap:wrap}body .rc-library-filters>div{flex-basis:140px}
+}

@@ -1,0 +1,7 @@
+/* Align both direct currency select and wrapped native theme select in mobile drawer. */
+.site-header .rc-mobile-drawer .rc-preferences{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:100%;min-width:0}
+.site-header .rc-mobile-drawer .rc-preferences .rc-pref-field{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;column-gap:12px;width:100%;min-width:0}
+.site-header .rc-mobile-drawer .rc-preferences .rc-pref-field>label{margin:0;justify-content:flex-start;font-family:inherit;font-size:13px;line-height:1.5;min-width:0}
+.site-header .rc-mobile-drawer .rc-preferences .rc-theme-icon-control{display:block;width:100%;min-width:0;margin:0}
+.site-header .rc-mobile-drawer .rc-preferences #rc-global-currency,.site-header .rc-mobile-drawer .rc-preferences #rc-global-theme{box-sizing:border-box;position:static;display:block;width:100%;min-width:0;max-width:none;min-height:46px;height:46px;margin:0;padding:8px 28px 8px 12px;opacity:1;font-family:inherit;font-size:16px;line-height:1.5}
+.site-header .rc-mobile-drawer .rc-preferences .rc-theme-icon{display:none}

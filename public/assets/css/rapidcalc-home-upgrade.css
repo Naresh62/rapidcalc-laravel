@@ -1,0 +1,23 @@
+/* Homepage calculator usability V15.7 */
+#home-calculator .hc-key{min-height:50px;height:auto;font-family:inherit;font-weight:500}
+#home-calculator .hc-head h2{font-size:16px;line-height:1.4}
+#home-calculator .hc-head button{font-family:inherit;font-size:12px;min-height:44px;max-width:46%}
+#home-calculator .hc-screen{min-height:96px;box-sizing:border-box}
+#home-calculator #hc-expression{font-size:12px;line-height:1.6;max-height:64px;overflow:auto}
+#home-calculator #hc-display{font-size:clamp(28px,7vw,40px);line-height:1.25;font-variant-numeric:tabular-nums}
+#home-calculator #hc-status{min-height:20px;margin:8px 0;font-size:12px;line-height:1.6}
+#home-calculator .hc-bottom{margin-top:12px;gap:10px;align-items:center;flex-wrap:wrap}
+#home-calculator .hc-bottom>span{font-size:11px}
+#home-calculator #hc-copy{min-height:44px;font-family:inherit}
+#home-calculator #hc-copy:disabled{opacity:.5;cursor:default}
+#home-calculator .hc-help{margin-top:8px;padding-top:10px}
+#home-calculator .hc-help summary{font-size:12px;min-height:44px;align-content:center}
+.hc-right details.hc-history>summary{cursor:pointer;font-weight:600;min-height:44px;align-content:center}
+.hc-right details.hc-history:not([open]){padding-block:12px}
+.hc-right .hc-history-count{font-size:12px;opacity:.75;font-weight:400}
+.hc-right .hc-reuse{display:flex;justify-content:space-between;align-items:start;gap:12px;min-height:44px;width:100%;padding:10px;border:1px solid var(--rc-line,#d6e4df);border-radius:8px;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.hc-right .hc-reuse span{min-width:0;overflow-wrap:anywhere}
+.hc-right .hc-reuse strong{overflow-wrap:anywhere;min-width:0;text-align:right}
+.hc-right #hc-history li{display:block}
+#home-calculator button:focus-visible,.hc-right .hc-reuse:focus-visible,.hc-right .hc-history>summary:focus-visible{outline:3px solid var(--rc-accent,#0e5745);outline-offset:3px}
+@media(max-width:720px){#home-calculator .hc-head{gap:10px;margin-bottom:12px}#home-calculator .hc-keypad{gap:8px}#home-calculator .hc-key{min-height:50px}.hc-right .hc-history ol{max-height:240px;overflow:auto}}

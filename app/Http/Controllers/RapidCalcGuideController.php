@@ -12,7 +12,7 @@ class RapidCalcGuideController extends Controller {
   $calculator=$guide->calculator()->where('published',true)->first();
   return ['guide'=>$guide,'relatedCalculator'=>$calculator,'canonicalUrl'=>$guide->publicUrl()];
  }
- public function adminIndex(){return view('rapidcalc-admin.guides.index',['guides'=>RapidCalcGuide::latest()->paginate(20)]);}
+ public function adminIndex() { return app(\App\Http\Controllers\RapidCalcLibraryController::class)->index(request(),'guides'); }
  public function create(){return view('rapidcalc-admin.guides.edit',['guide'=>null,'calculators'=>RapidCalcPage::orderBy('title')->get()]);}
  public function edit(RapidCalcGuide $guide){return view('rapidcalc-admin.guides.edit',['guide'=>$guide,'calculators'=>RapidCalcPage::orderBy('title')->get()]);}
  private function validated(Request $request,bool $creating): array {

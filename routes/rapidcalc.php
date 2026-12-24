@@ -1,4 +1,6 @@
 <?php
+require __DIR__.'/rapidcalc-ads.php';
+require __DIR__.'/rapidcalc-library.php';
 use App\Models\RapidCalcPage;
 use App\Http\Controllers\RapidCalcAdminController;
 use Illuminate\Support\Facades\Route;

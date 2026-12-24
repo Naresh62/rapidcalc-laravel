@@ -1,0 +1,17 @@
+/* V169: shared public content only; inputs/results/ads untouched. */
+.calculator-page .rc-guide-layout{margin-block:24px;gap:24px;align-items:start}
+.calculator-page .rc-guide .rc-guide-section,.guide-body .article-section{margin-top:20px;padding-top:20px}
+.calculator-page .rc-guide .rc-guide-example,.guide-body .article-section-example{border:0;border-top:1px solid #dee7e4;border-radius:0;background:transparent;box-shadow:none;padding:20px 0 0;margin-block:20px 0}
+.calculator-page .rc-guide .rc-guide-section:first-child,.guide-body .article-section:first-of-type{margin-top:0;padding-top:0;border-top:0}
+.calculator-page .rc-guide .rc-guide-section>h2,.guide-body .article-section>h2{margin-bottom:14px}
+.calculator-page .rc-guide .rc-guide-section>p,.guide-body .article-section>p{margin-bottom:14px}
+.calculator-page .rc-guide .rc-guide-section>p:last-child,.guide-body .article-section>p:last-child{margin-bottom:0}
+.calculator-page .rc-guide .rc-formula-note,.guide-body .article-formula{padding:14px 16px}
+.calculator-page .rc-guide .rc-faq,.guide-body .article-faq{margin-block:8px}
+.calculator-page .rc-guide .rc-faq>summary,.guide-body .article-faq>summary{padding:13px 16px;min-height:48px}
+.calculator-page .rc-guide .rc-faq>div,.guide-body .article-faq>div{padding:13px 16px}
+.calculator-page .rc-guide .rc-explore{margin-top:20px}
+.calculator-page .rc-silo-related.rc-related-v167{margin-block:20px;padding:20px}
+.calculator-page .rc-related-v167 .rc-related-head{margin-bottom:14px}
+html[data-rc-theme=dark] .calculator-page .rc-guide .rc-guide-example,html[data-rc-theme=dark] .guide-body .article-section-example{background:transparent;box-shadow:none;border-color:#42554d}
+@media(max-width:720px){.calculator-page .rc-guide-layout{margin-block:20px;gap:18px}.calculator-page .rc-guide .rc-guide-section,.guide-body .article-section{margin-top:18px;padding-top:18px}.calculator-page .rc-guide .rc-guide-example,.guide-body .article-section-example{margin-block:18px 0;padding:18px 0 0}.calculator-page .rc-guide .rc-guide-section>h2,.guide-body .article-section>h2{margin-bottom:12px}.calculator-page .rc-guide .rc-guide-section>p,.guide-body .article-section>p{margin-bottom:12px}.calculator-page .rc-guide .rc-guide-section:first-child,.guide-body .article-section:first-of-type{margin-top:0;padding-top:0}.calculator-page .rc-silo-related.rc-related-v167{padding:16px 14px;margin-block:18px}}
